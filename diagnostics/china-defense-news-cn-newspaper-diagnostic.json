@@ -22,8 +22,8 @@
     {
       "paper_number": "04",
       "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-11-27&paperName=zggfb&paperNumber=04",
-      "links": 51,
-      "article_links": 0
+      "links": 69,
+      "article_links": 4
     }
   ],
   "candidates": [
@@ -58,6 +58,22 @@
     {
       "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-11-27&paperNumber=02&articleid=991276",
       "anchor_title": "军地共育 以赛促学"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-11-27&paperNumber=04&articleid=991268",
+      "anchor_title": "日本“核松绑”试探持续加码"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-11-27&paperNumber=04&articleid=991269",
+      "anchor_title": "英核潜艇超长巡逻引关注"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-11-27&paperNumber=04&articleid=991270",
+      "anchor_title": "美多线加速B-21战力生成"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-11-27&paperNumber=04&articleid=991271",
+      "anchor_title": "欧洲无人潜航器研建提速"
     }
   ]
 }
