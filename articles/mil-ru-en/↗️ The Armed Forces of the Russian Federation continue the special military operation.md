@@ -1,33 +1,33 @@
 # ↗️ The Armed Forces of the Russian Federation continue the special military operation.
 
-Published: 2026-11-28 10:01:34
+Published: 2026-11-29 10:22:05
 
-Source: https://t.me/mod_russia_en/30827
+Source: https://t.me/mod_russia_en/30842
 
 The Armed Forces of the Russian Federation continue the special military operation.
 ↗️
-The units of the Sever Group of Forces improved the tactical situation.
-In Kharkov region, strikes were delivered at formations of three mechanised brigades, two assault regiments of the AFU, one territorial defence brigade, and one border detachment of the State Border Guard Service of Ukraine near Novoselovka, Khatneye, Zavadskoye, Podsredneye, Sosnovka, and Tsyrkuny (Kharkov region).
+The units of the Sever Group of Forces improved the tactical situation
+. In Kharkov region, strikes were delivered at manpower and hardware of a mechanised brigade, an assault regiment of the Armed Forces of Ukraine, a territorial defence brigade, and a national guard brigade close to Ternovaya, Sosnovka, Zhovtnevoye, and Zavadskoye (Kharkov region).
 💥
-In Sumy region,
-one mechanised brigade, one airmobile brigade of the AFU, and two territorial defence brigades have been neutralised close to Olshanka, Vakalovshchina, Vyazovoye, Velikaya Chernetchina, and Peschanoye (Sumy region).
+In Sumy region
+, a mechanised brigade, an airmobile brigade of the AFU, and two territorial defence brigades have been hit near Olshanka, Radkovka, Barilovka, and Photovizh (Sumy region).
 ▪️
-The AFU losses amounted to up to 160 troops, three armoured fighting vehicles, 12 motor vehicles, and three electronic warfare stations.
+The enemy lost up to 180 troops, an armoured fighting vehicle, 20 motor vehicles, a U.S.-made 105-mm M101 howitzer, and two electronic warfare stations.
+↗️
+The Zapad Group of Forces improved the situation along the front line
+. Manpower and hardware of five mechanised brigades, an assault brigade of the Armed Forces of Ukraine, and a territorial defence brigade have been hit near Pristen, Shevchenkovo, Peski-Radkovskiye (Kharkov region), Raygorodok, Lozovoye, and Starodubovka (Donetsk People's Republic).
+▪️
+The AFU losses amounted to up to 220 troops, three armoured fighting vehicles, 20 motor vehicles, and three field artillery guns.
 📍
-The Zapad Group of Forces improved the situation along the front line.
-Losses were inflicted on manpower and hardware of two mechanised brigades, one assault brigade of the AFU, and one territorial defence brigade near Peski-Radkovskiye (Kharkov region), Rubtsy, Starodubovka, and Raygorodok (Donetsk People's Republic).
+The Yuzhnaya Group of Forces took more advantageous lines and positions
+. Strikes were delivered at formations of six mechanised brigades, a mountain assault brigade, an airmobile brigade, and two assault regiments of the Armed Forces of Ukraine close to Kramatorsk, Slavyansk, Druzhkovka, Nikolayevka, Vysokoivanovka, and Cherevkovka (Donetsk People's Republic).
 ▪️
-The AFU losses amounted to over 210 troops, two armoured fighting vehicles, ten motor vehicles, one field artillery gun, and one MLRS vehicle.
-⏩
-The Yuzhnaya Group of Forces took more advantageous lines and positions.
-The Group's units hit formations of three mechanised brigades, one motorised infantry brigade, one mountain assault brigade, and one airmobile brigade of the AFU near Kramatorsk, Slavyansk, Druzhkovka, and Nikolayevka (Donetsk People's Republic).
+The AFU lost more than 175 troops, one infantry fighting vehicle, three armoured fighting vehicles, 15 motor vehicles, and three artillery guns.
+↗️
+The Tsentr Group's units continued to carry out active offensive operations
+. Manpower and hardware of two mechanised brigades, an airborne brigade, four assault regiments of the Armed Forces of Ukraine, four marine brigades, four national guard brigades, and the Azov Special Forces Brigade have been hit near Raypole (Dnepropetrovsk region), Novopavlovka, Verovka, Novoviktorovka, Rayskoye, and Kalinino (Donetsk People's Republic).
 ▪️
-The AFU losses amounted to up to 175 troops, one armoured fighting vehicle, 16 motor vehicles, and three artillery guns.
-📍
-The Tsentr Group's units continued to carry out active offensive operations.
-They inflicted losses on manpower and hardware of two mechanised brigades of the AFU, one marine brigade, three national guard brigades, and one special operations brigade close to Andreyevka, Novopavlovka, Starorayskoye, Kuritsyno (Donetsk People's Republic) and Raypole (Dnepropetrovsk region).
-▪️
-The AFU losses amounted to more than 340 troops, five armoured fighting vehicles, five motor vehicles, and one MLRS vehicle.
+The AFU losses amounted to up to 350 troops, one infantry fighting vehicle, three armoured personnel carriers, eight armoured fighting vehicles, five motor vehicles, a U.S.-made 155-mm Paladin self-propelled artillery system, and one electronic warfare station.
 👉
 See
 Part 2
