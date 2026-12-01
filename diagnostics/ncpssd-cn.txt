@@ -86,10 +86,10 @@ https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=22683
   习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电
+https://www.ncpssd.cn/message?id=22724
+  习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地
 https://www.ncpssd.cn/message?id=18580
   国家哲学社会科学文献中心为贵阳市“两会”提供学术资源服务
-https://www.ncpssd.cn/message?id=22681
-  习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电
 https://www.ncpssd.cn/message?id=22723
   习近平向联合国教科文组织第21届非遗大会致贺信
 https://www.ncpssd.cn/message?id=19563
@@ -106,6 +106,8 @@ https://www.ncpssd.cn/sso/getTokenCurrentUser?ssoClient=wxEN
   getTokenCurrentUser
 https://www.ncpssd.cn/Literature/ancientbooklistNew?nav=5
   ancientbooklistNew
+https://www.ncpssd.cn/message?id=22725
+  习近平对法治宣传教育工作作出重要指示
 https://www.ncpssd.cn/js/jquery.hiSlider.js
   jquery.hiSlider.js
 https://www.ncpssd.cn/js/sensorsdata.min.js
@@ -114,8 +116,6 @@ https://www.ncpssd.cn/Literature/ancientbooklistNew
   ancientbooklistNew
 https://www.ncpssd.cn/message?id=22682
   习近平对党内法规工作作出重要指示
-https://www.ncpssd.cn/js/jquery.base64.js
-  jquery.base64.js
 
 === ALL DISCOVERED LINKS ===
 
@@ -159,16 +159,16 @@ https://www.ncpssd.cn/messages
 https://www.ncpssd.cn/message?id=22673
 https://www.ncpssd.cn/message?id=22515
 https://www.ncpssd.cn/message?id=22436
+https://www.ncpssd.cn/message?id=22725
+  习近平对法治宣传教育工作作出重要指示
+https://www.ncpssd.cn/message?id=22724
+  习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地
 https://www.ncpssd.cn/message?id=22723
   习近平向联合国教科文组织第21届非遗大会致贺信
 https://www.ncpssd.cn/message?id=22683
   习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电
 https://www.ncpssd.cn/message?id=22682
   习近平对党内法规工作作出重要指示
-https://www.ncpssd.cn/message?id=22681
-  习近平向“声援巴勒斯坦人民国际日”纪念大会致贺电
-https://www.ncpssd.cn/message?id=22679
-  习近平会见马来西亚总理安瓦尔
 https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=19563
