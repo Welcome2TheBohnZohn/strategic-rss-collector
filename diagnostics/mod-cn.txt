@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 243
+All links discovered: 244
 
 === MATCHED CANDIDATES ===
 
@@ -16,30 +16,34 @@ http://www.mod.gov.cn/gfbw/jsxd/16502077.html
   中柬“金龙-2026”联合演习开始
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
-http://www.mod.gov.cn/gfbw/gffw/16497951.html
-  云南省军地开展“为困难退役军人送温暖”帮扶活动——关怀送上门 情暖老兵心
+http://www.mod.gov.cn/gfbw/sy/rt/16503176.html
+  习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
+http://www.mod.gov.cn/gfbw/qwfb/16503155.html
+  习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
+http://www.mod.gov.cn/gfbw/qwfb/16503187.html
+  经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》
 http://www.mod.gov.cn/gfbw/jswj/16502495.html
   共探脑智前沿 共筑合作之基——第二届中国—拉美和加勒比军事医学论坛综述
 http://www.mod.gov.cn/gfbw/qwfb/16501865.html
   中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》
-http://www.mod.gov.cn/gfbw/qwfb/16502119.html
-  中国海军将举办2026年西太海军论坛人道主义救援减灾研讨与桌面推演
-http://www.mod.gov.cn/gfbw/qwfb/16501919.html
-  习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16503134.html
+  中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16503174.html
+  中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16502144.html
   国防部介绍全军学习贯彻党的二十届五中全会精神宣讲团巡回宣讲情况
 http://www.mod.gov.cn/gfbw/jsxd/16502634.html
   "吉祥方舟"号医院船同中国第34批援赤几医疗队联合开展诊疗
-http://www.mod.gov.cn/gfbw/qwfb/16502905.html
-  《使互联网成为思想引领、道德培育、文化传承的重要阵地》
 http://www.mod.gov.cn/gfbw/jswj/16502494.html
   第二届中国—拉美和加勒比军事医学论坛将在军事科学院举办
-http://www.mod.gov.cn/gfbw/gffw/16469120.html
-  速览！2026年军校招生政策解读，你想知道的都在这里→
 http://www.mod.gov.cn/gfbw/gfdy/16503042.html
   新疆和田地区征兵办依托地方文旅商贸场所开展征兵宣传活动
-http://www.mod.gov.cn/gfbw/gfdy/16502649.html
-  城舰携手续新篇，江苏省丰县与海军徐州舰签订双拥共建协议
+http://www.mod.gov.cn/gfbw/jmsd/16503321.html
+  学习贯彻党的二十届五中全会精神丨赓续共产党人精神血脉
+http://www.mod.gov.cn/gfbw/jmsd/16503320.html
+  “用中华优秀传统文化涵养党性”丨尚气节，锻造铮铮风骨
+http://www.mod.gov.cn/gfbw/jmsd/16503319.html
+  “会来事”不如“会干事”，事业向前推进需要的是实干家
 http://www.mod.gov.cn/gfbw/jswj/16502877.html
   中国海军第49批护航编队岳阳舰抵达埃及进行友好访问
 http://www.mod.gov.cn/gfbw/wzll/16502595.html
@@ -48,68 +52,64 @@ http://www.mod.gov.cn/gfbw/xwfyr/16502159.html
   空军33型60余件装备体系化参加第十六届中国航展
 http://www.mod.gov.cn/gfbw/gfjy_index/16502800.html
   踏访甘肃会宁红军会师旧址，感悟长征胜利的力量源泉
-http://www.mod.gov.cn/gfbw/gfjy_index/16503032.html
-  强军进行时·军士院校巡礼丨逐梦强军路，我们等你来
-http://www.mod.gov.cn/gfbw/qwfb/16502929.html
-  习近平向联合国教科文组织第21届非遗大会致贺信
+http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
+  习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
+http://www.mod.gov.cn/gfbw/qwfb/16503217.html
+  习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/jsxd/16501820.html
   中柬“金龙-2026”联合演习筹备工作稳步推进
 http://www.mod.gov.cn/gfbw/xwfyr/16502165.html
   中国军队卫生代表团参加第46届世界军事医学大会
+http://www.mod.gov.cn/gfbw/gfjy_index/16503308.html
+  北京市国防动员宣传教育馆丰富互动体验活动受欢迎
 http://www.mod.gov.cn/gfbw/spbb_214126/16495168.html
   赴山河 从头越——追随统帅回望长征之路丨接力
 http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
   赴山河 从头越——追随统帅回望长征之路丨本色
-http://www.mod.gov.cn/gfbw/gfdy/16502650.html
-  四川省理塘县人武部助力高海拔帮扶村发展养殖业
-http://www.mod.gov.cn/gfbw/tp_214132/16501055.html
-  第76集团军某旅组织火炮分队开展实弹射击训练
 http://www.mod.gov.cn/gfbw/wzll/16502332.html
   陆军多款现役主战装备将亮相第十六届中国航展
-http://www.mod.gov.cn/gfbw/jmsd/16502837.html
-  强军论坛丨纠正作风问题“小节论”“特殊论”
-http://www.mod.gov.cn/gfbw/gfjy_index/16503030.html
-  礼赞最美军校人｜转型路上，三代教员接力奋斗
-http://www.mod.gov.cn/gfbw/sy/rt/16501704.html
-  神舟二十四号载人飞行任务航天员与记者见面
+http://www.mod.gov.cn/gfbw/gffw/16503301.html
+  江苏省张家港市实施现役军人父母优待关爱行动
+http://www.mod.gov.cn/gfbw/gfjy_index/16503304.html
+  烟台科技学院构建“线上+线下”国防教育网络
 http://www.mod.gov.cn/gfbw/qwfb/16502206.html
   2026年11月国防部例行记者会文字实录
 http://www.mod.gov.cn/gfbw/qwfb/16502132.html
   中国国防部长访问意大利、英国深化战略互信
-http://www.mod.gov.cn/gfbw/qwfb/16502114.html
-  中国国防部将在国防大学举办国际问题研讨班
 http://www.mod.gov.cn/gfbw/jswj/16502840.html
   外国军人眼中的长征丨长征精神不只属于历史
 http://www.mod.gov.cn/gfbw/wzll/16502995.html
   海军某基地校准政绩观提高飞行人才培养质效
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
+http://www.mod.gov.cn/gfbw/gffw/16503313.html
+  河南省临颍县设立“老兵之家”保障优抚对象
 http://www.mod.gov.cn/gfbw/gfjy_index/16503019.html
   “时代楷模”王戟同志先进事迹巡回报告综述
 http://www.mod.gov.cn/gfbw/wzll/16502491.html
   信息支援部队某部探索建立个性化保障模式
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16502928.html
+http://www.mod.gov.cn/gfbw/qwfb/16503142.html
   习近平对法治宣传教育工作作出重要指示
-http://www.mod.gov.cn/gfbw/jmsd/16502849.html
-  八一锐评丨党员干部要善于说“群众话”
+http://www.mod.gov.cn/gfbw/gffw/16503311.html
+  陕西省富平县依托辖区医院深化医疗拥军
+http://www.mod.gov.cn/gfbw/gfdy/16503306.html
+  探索预征预储新兴领域通用装备有效方法
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16500819.html
   第77集团军某旅组织实弹射击训练
-http://www.mod.gov.cn/gfbw/sy/rt/16501080.html
-  习近平会见澳大利亚总理阿尔巴尼斯
 http://www.mod.gov.cn/gfbw/qwfb/16502902.html
   《求是》发表习近平总书记重要文章
 http://www.mod.gov.cn/gfbw/gffw/16498801.html
   新时代征兵工作阔步迈向高质量发展
 http://www.mod.gov.cn/gfbw/fgwx/16448582.html
   中华人民共和国民族团结进步促进法
-http://www.mod.gov.cn/gfbw/jmsd/16502997.html
-  八一锐评丨讲好新时代中国法治故事
 http://www.mod.gov.cn/gfbw/gfdy/16503044.html
   贵州省军区助力帮扶村发展黔绣产业
+http://www.mod.gov.cn/gfbw/tp_214132/16502643.html
+  陆军某边防连官兵踏雪执行巡逻任务
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,42 +298,44 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16500819.html
   第77集团军某旅组织实弹射击训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16498721.html
   空军某部组织飞行训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16502928.html
-  习近平对法治宣传教育工作作出重要指示
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16503134.html
+  中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16503137.html
+  全文
+http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
+  习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
+http://www.mod.gov.cn/gfbw/sy/rt/16503174.html
+  中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16503176.html
+  习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
 http://www.mod.gov.cn/gfbw/sy/rt/16501102.html
   习近平会见马来西亚总理安瓦尔
 http://www.mod.gov.cn/gfbw/sy/rt/16501100.html
   习近平会见泰国总理阿努廷
-http://www.mod.gov.cn/gfbw/sy/rt/16501079.html
-  习近平会见新加坡总理黄循财
-http://www.mod.gov.cn/gfbw/sy/rt/16501080.html
-  习近平会见澳大利亚总理阿尔巴尼斯
-http://www.mod.gov.cn/gfbw/sy/rt/16501704.html
-  神舟二十四号载人飞行任务航天员与记者见面
-http://www.mod.gov.cn/gfbw/qwfb/16502929.html
-  习近平向联合国教科文组织第21届非遗大会致贺信
-http://www.mod.gov.cn/gfbw/qwfb/16501919.html
-  习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电
+http://www.mod.gov.cn/gfbw/qwfb/16503334.html
+  习近平复信“读懂中国之友”
+http://www.mod.gov.cn/gfbw/qwfb/16503217.html
+  习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
+http://www.mod.gov.cn/gfbw/qwfb/16503155.html
+  习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
 http://www.mod.gov.cn/gfbw/qwfb/16502902.html
   《求是》发表习近平总书记重要文章
 http://www.mod.gov.cn/gfbw/qwfb/16502905.html
-  《使互联网成为思想引领、道德培育、文化传承的重要阵地》
+  全文
+http://www.mod.gov.cn/gfbw/qwfb/16503142.html
+  习近平对法治宣传教育工作作出重要指示
+http://www.mod.gov.cn/gfbw/qwfb/16502206.html
+  2026年11月国防部例行记者会文字实录
+http://www.mod.gov.cn/gfbw/qwfb/16503187.html
+  经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》
 http://www.mod.gov.cn/gfbw/qwfb/16501865.html
   中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》
 http://www.mod.gov.cn/gfbw/qwfb/16501866.html
   答记者问
 http://www.mod.gov.cn/gfbw/qwfb/16502144.html
   国防部介绍全军学习贯彻党的二十届五中全会精神宣讲团巡回宣讲情况
-http://www.mod.gov.cn/gfbw/qwfb/16502206.html
-  2026年11月国防部例行记者会文字实录
 http://www.mod.gov.cn/gfbw/qwfb/16502132.html
   中国国防部长访问意大利、英国深化战略互信
-http://www.mod.gov.cn/gfbw/qwfb/16502226.html
-  中俄两军举行战略磋商
-http://www.mod.gov.cn/gfbw/qwfb/16502114.html
-  中国国防部将在国防大学举办国际问题研讨班
-http://www.mod.gov.cn/gfbw/qwfb/16502119.html
-  中国海军将举办2026年西太海军论坛人道主义救援减灾研讨与桌面推演
 http://www.mod.gov.cn/gfbw/jswj/16502877.html
   中国海军第49批护航编队岳阳舰抵达埃及进行友好访问
 http://www.mod.gov.cn/gfbw/jswj/16502840.html
@@ -385,14 +387,14 @@ http://www.81.cn/rmjz_203219/jsjz/index.html
   军事记者
 http://cbs.81.cn/
 https://weibo.com/u/5611549371
-http://www.mod.gov.cn/gfbw/gffw/16469120.html
-  速览！2026年军校招生政策解读，你想知道的都在这里→
+http://www.mod.gov.cn/gfbw/gffw/16503301.html
+  江苏省张家港市实施现役军人父母优待关爱行动
+http://www.mod.gov.cn/gfbw/gffw/16503313.html
+  河南省临颍县设立“老兵之家”保障优抚对象
+http://www.mod.gov.cn/gfbw/gffw/16503311.html
+  陕西省富平县依托辖区医院深化医疗拥军
 http://www.mod.gov.cn/gfbw/gffw/16498801.html
   新时代征兵工作阔步迈向高质量发展
-http://www.mod.gov.cn/gfbw/gffw/16497951.html
-  云南省军地开展“为困难退役军人送温暖”帮扶活动——关怀送上门 情暖老兵心
-http://www.mod.gov.cn/gfbw/gffw/16497943.html
-  “军属的难题马上解决”
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
@@ -403,30 +405,30 @@ http://www.mod.gov.cn/gfbw/fgwx/16448582.html
   中华人民共和国民族团结进步促进法
 http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
-http://www.mod.gov.cn/gfbw/jmsd/16502997.html
-  八一锐评丨讲好新时代中国法治故事
-http://www.mod.gov.cn/gfbw/jmsd/16502849.html
-  八一锐评丨党员干部要善于说“群众话”
-http://www.mod.gov.cn/gfbw/jmsd/16502837.html
-  强军论坛丨纠正作风问题“小节论”“特殊论”
-http://www.mod.gov.cn/gfbw/jmsd/16502626.html
-  强军论坛丨抓安全只有“进行时”
+http://www.mod.gov.cn/gfbw/jmsd/16503322.html
+  坚持和完善“第一议题”制度
+http://www.mod.gov.cn/gfbw/jmsd/16503321.html
+  学习贯彻党的二十届五中全会精神丨赓续共产党人精神血脉
+http://www.mod.gov.cn/gfbw/jmsd/16503320.html
+  “用中华优秀传统文化涵养党性”丨尚气节，锻造铮铮风骨
+http://www.mod.gov.cn/gfbw/jmsd/16503319.html
+  “会来事”不如“会干事”，事业向前推进需要的是实干家
 http://www.mod.gov.cn/gfbw/gfdy/16503044.html
   贵州省军区助力帮扶村发展黔绣产业
+http://www.mod.gov.cn/gfbw/gfdy/16503306.html
+  探索预征预储新兴领域通用装备有效方法
+http://www.mod.gov.cn/gfbw/gfdy/16503305.html
+  推进全链路阳光征兵
 http://www.mod.gov.cn/gfbw/gfdy/16503042.html
   新疆和田地区征兵办依托地方文旅商贸场所开展征兵宣传活动
-http://www.mod.gov.cn/gfbw/gfdy/16502649.html
-  城舰携手续新篇，江苏省丰县与海军徐州舰签订双拥共建协议
-http://www.mod.gov.cn/gfbw/gfdy/16502650.html
-  四川省理塘县人武部助力高海拔帮扶村发展养殖业
 http://www.mod.gov.cn/gfbw/gfjy_index/16502800.html
   踏访甘肃会宁红军会师旧址，感悟长征胜利的力量源泉
+http://www.mod.gov.cn/gfbw/gfjy_index/16503308.html
+  北京市国防动员宣传教育馆丰富互动体验活动受欢迎
+http://www.mod.gov.cn/gfbw/gfjy_index/16503304.html
+  烟台科技学院构建“线上+线下”国防教育网络
 http://www.mod.gov.cn/gfbw/gfjy_index/16503019.html
   “时代楷模”王戟同志先进事迹巡回报告综述
-http://www.mod.gov.cn/gfbw/gfjy_index/16503032.html
-  强军进行时·军士院校巡礼丨逐梦强军路，我们等你来
-http://www.mod.gov.cn/gfbw/gfjy_index/16503030.html
-  礼赞最美军校人｜转型路上，三代教员接力奋斗
 http://www.81.cn/zt/2026nzt/zmxsdgmjr_252984/index.html
   最美新时代革命军人
 http://www.81.cn/zt/2026nzt/lyyxfcl/index.html
@@ -451,16 +453,16 @@ http://www.mod.gov.cn/gfbw/tp_214132/jsjs/index.html
   军事纪实
 http://www.mod.gov.cn/gfbw/tp_214132/tsjs/index.html
   图说军史
+http://www.mod.gov.cn/gfbw/tp_214132/16503315.html
+  海军航空大学某部开展飞行训练
+http://www.mod.gov.cn/gfbw/tp_214132/16503316.html
+  武警新疆总队某支队组织机动训练
 http://www.mod.gov.cn/gfbw/tp_214132/16502643.html
   陆军某边防连官兵踏雪执行巡逻任务
 http://www.mod.gov.cn/gfbw/tp_214132/16502642.html
   空军某部组织飞行训练
 http://www.mod.gov.cn/gfbw/tp_214132/16502510.html
   陆军某部开展实弹射击训练
-http://www.mod.gov.cn/gfbw/tp_214132/16502507.html
-  北部战区海军某大队组织训练
-http://www.mod.gov.cn/gfbw/tp_214132/16501055.html
-  第76集团军某旅组织火炮分队开展实弹射击训练
 http://www.gfbzb.gov.cn/
   全国征兵网
 http://www.xinhuanet.com/
@@ -505,18 +507,18 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/11/28/16502508_02674d5b
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/11/19/16500817_463d5f9a9f19933775147bc1653c6ce4.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/11/19/16500819_837ceef87550635f838b5d83435ff645.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/11/08/16498721_0a348cef1ad3aac1ddf439202247cec6.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503185_35c4384de30692754f967f3e83e9f48d.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503174_0ca9aa8b301da9b6025cd777f7bac787.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503176_666f13925f88f1dd4fa1cc7a0c310d92.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/11/20/16501102_65f24deaade169ba883223647bd2ce14.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/11/20/16501100_be6958504a4a3f43ae58a82b0362288b.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/11/20/16501079_2ea59e74b6a63f7f751bb109ed5a41ca.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/11/20/16501080_d4ce196e03dbef8cfd929f1e483bde1e.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/11/24/16501704_5fa993ab301d5efbc2e4beae8ea41a58.jpg
 http://www.mod.gov.cn/gfbw/jswj/_attachment/2026/11/30/16502877_167aa9abf485cb2a6be7c65cbec50dfc.jpg
 http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/11/29/16502595_cdc4682a8f05e01c464b226d32b9cb97.jpg
 http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/11/26/16502077_2dcb60398959d3e6227bc38381a38398.jpg
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/_attachment/2026/11/27/16502340_b4500982e95aa13f5f1a94331a23527b.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd172560b04f0f1c3c562d47bb.png
 http://www.mod.gov.cn/template/tenant207/t179/img/brief.jpg
-http://www.plapic.com.cn/jfjhb/wqhg/_attachment/2026/10/21/16495113_636a0dfec28c3c0344dacfe3b2f350de.jpg
+http://www.plapic.com.cn/jfjhb/wqhg/_attachment/2026/12/01/16503063_0ce9662d23ad73c4355804b641099be5.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/gfb.jpg
 http://www.81.cn/rmjz_203219/jsjz/_attachment/2026/10/19/16494642_a9749e5bc31967671696854c0dfbaee6.jpg
 http://www.81.cn/rmjz_203219/zgmb/_attachment/2026/11/18/16500365_9ef9b680885bfc30f1e8c91371f23c35.jpg
@@ -524,17 +526,17 @@ http://www.81.cn/rmjz_203219/gfjy_203685/_attachment/2026/11/19/16500689_0dfe6a3
 http://www.mod.gov.cn/template/tenant207/t179/img/jfjcc.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/jfjbcbs.png
 http://www.mod.gov.cn/template/tenant207/t179/img/weibo.jpg
-http://www.mod.gov.cn/gfbw/gffw/_attachment/2026/06/23/16469120_2c1b5255a439fe6918704199b50df0e3.jpg
+http://www.mod.gov.cn/gfbw/gffw/_attachment/2026/12/02/16503301_9cb7d487deed489181cefc00c9fdb2dd.jpg
 http://www.mod.gov.cn/gfbw/fgwx/_attachment/2026/08/29/16482045_39fe87031f5e43b702cd40c766cbb855.jpg
-http://www.mod.gov.cn/gfbw/jmsd/_attachment/2023/09/01/16502997_3569fcc1d5cabc6422c78af6db93519f.jpg
+http://www.mod.gov.cn/gfbw/jmsd/_attachment/2024/01/14/16503322_a7ac3192b91f5184f0524fe0737a8315.jpg
 http://www.mod.gov.cn/gfbw/gfdy/_attachment/2026/12/01/16503044_6a6141dc34382221b7c778d732f0c226.jpg
 http://www.mod.gov.cn/gfbw/gfjy_index/_attachment/2026/11/30/16502800_5b51321ae20f39e6cf242e0314b6d143.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/02/16503315_9420d5f25f9b8e5109c7aa81f146ec64.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/02/16503316_4451d793d74bd507d5d995f63f70a754.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/29/16502643_28e1ce71310085172483e9a4c739f01b.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/29/16502642_f5032da7104f03150c746843981b7f90.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/28/16502510_c978a7740f4fb09d0a3d065b6943e449.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/28/16502507_db04c01e2d2700bc317b517d3d73fd1c.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/20/16501055_0d181a6d487b29eda8a3f83ec2ab548f.jpg
 http://www.81.cn/page/report.htm
 http://www.mod.gov.cn/template/tenant207/t179/js/javascript.js?v=20224291
 http://www.mod.gov.cn/material/js/jquery.s2t.js?v=2022

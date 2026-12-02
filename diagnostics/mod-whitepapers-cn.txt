@@ -6,7 +6,7 @@ Include regex: /gfbw/fgwx/bps/
 Include text regex: 
 
 Candidate links: 28
-All links discovered: 180
+All links discovered: 179
 
 === MATCHED CANDIDATES ===
 
@@ -293,20 +293,18 @@ http://www.mod.gov.cn/gfbw/fgwx/bps/4850789.html
   《平等 发展 共享：新中国70年妇女事业的发展与进步》白皮书发表 2019-09-20 10:34
 http://www.mod.gov.cn/gfbw/fgwx/bps/4846424.html
   《新时代的中国国防》白皮书（全文） 2019-07-24 11:24
-http://www.mod.gov.cn/gfbw/qwfb/16502929.html
-  习近平向联合国教科文组织第21届非遗大会致贺信
-http://www.mod.gov.cn/gfbw/qwfb/16501919.html
-  习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电
+http://www.mod.gov.cn/gfbw/qwfb/16503334.html
+  习近平复信“读懂中国之友”
+http://www.mod.gov.cn/gfbw/qwfb/16503217.html
+  习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
+http://www.mod.gov.cn/gfbw/qwfb/16503155.html
+  习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
 http://www.mod.gov.cn/gfbw/qwfb/16502902.html
   《求是》发表习近平总书记重要文章
 http://www.mod.gov.cn/gfbw/qwfb/16502905.html
-  《使互联网成为思想引领、道德培育、文化传承的重要阵地》
-http://www.mod.gov.cn/gfbw/qwfb/16501865.html
-  中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》
-http://www.mod.gov.cn/gfbw/qwfb/16501866.html
-  答记者问
-http://www.mod.gov.cn/gfbw/qwfb/16502144.html
-  国防部介绍全军学习贯彻党的二十届五中全会精神宣讲团巡回宣讲情况
+  全文
+http://www.mod.gov.cn/gfbw/qwfb/16503142.html
+  习近平对法治宣传教育工作作出重要指示
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/spbb_214126/16495225.html
@@ -315,14 +313,14 @@ http://www.mod.gov.cn/gfbw/spbb_214126/16495168.html
   赴山河 从头越——追随统帅回望长征之路丨接力
 http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
   赴山河 从头越——追随统帅回望长征之路丨本色
+http://www.mod.gov.cn/gfbw/tp_214132/16503315.html
+  海军航空大学某部开展飞行训练
+http://www.mod.gov.cn/gfbw/tp_214132/16503316.html
+  武警新疆总队某支队组织机动训练
 http://www.mod.gov.cn/gfbw/tp_214132/16502643.html
   陆军某边防连官兵踏雪执行巡逻任务
 http://www.mod.gov.cn/gfbw/tp_214132/16502642.html
   空军某部组织飞行训练
-http://www.mod.gov.cn/gfbw/tp_214132/16502510.html
-  陆军某部开展实弹射击训练
-http://www.mod.gov.cn/gfbw/tp_214132/16502507.html
-  北部战区海军某大队组织训练
 http://www.81.cn/zt/2026nzt/zmxsdgmjr_252984/index.html
   最美新时代革命军人
 http://www.81.cn/zt/2026nzt/lyyxfcl/index.html
@@ -365,10 +363,10 @@ http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd1
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495225_03ad201e897eb6bc107fd826c071a411.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495168_e53f9f1e19c0a2534a048cf37bba1f22.png
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495158_b6d0e92c6023d975bfe0b6c75949eb96.png
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/02/16503315_9420d5f25f9b8e5109c7aa81f146ec64.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/02/16503316_4451d793d74bd507d5d995f63f70a754.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/29/16502643_28e1ce71310085172483e9a4c739f01b.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/29/16502642_f5032da7104f03150c746843981b7f90.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/28/16502510_c978a7740f4fb09d0a3d065b6943e449.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/11/28/16502507_db04c01e2d2700bc317b517d3d73fd1c.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479152_e288fd2a49976c3aa3a1cb924e979e1f.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479153_4879da2b5c1eb6346b673dd88c16f8c6.jpg

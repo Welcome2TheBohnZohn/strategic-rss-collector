@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 01 Dec 2026 02:25:04 +0000</lastBuildDate><item><title>CNNVD-2026-15017974 - Google Application Integration 反序列化注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-15017974</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-15017974</guid><description>Google Application Integration 反序列化注入漏洞
-危害等级: 超危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-15017974</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-15017974&lt;/p&gt;&lt;pre&gt;Google Application Integration 反序列化注入漏洞
-危害等级: 超危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-15017974&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75096473 - WordPress Business Directory Plugin 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75096473</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75096473</guid><description>WordPress Business Directory Plugin 授权问题漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 02 Dec 2026 02:51:21 +0000</lastBuildDate><item><title>CNNVD-2026-88158324 - Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324</guid><description>Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-75096473</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75096473&lt;/p&gt;&lt;pre&gt;WordPress Business Directory Plugin 授权问题漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
+CNNVD编号: CNNVD-2026-88158324</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324&lt;/p&gt;&lt;pre&gt;Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-75096473&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-95997907 - Sneeit Framework 代码注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95997907</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95997907</guid><description>Sneeit Framework 代码注入漏洞
-危害等级: 超危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-95997907</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95997907&lt;/p&gt;&lt;pre&gt;Sneeit Framework 代码注入漏洞
-危害等级: 超危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:39
-CNNVD编号: CNNVD-2026-95997907&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-93231363 - SMSEagle RCDevs OpenOTP SMS integration connector 加密问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-93231363</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-93231363</guid><description>SMSEagle RCDevs OpenOTP SMS integration connector 加密问题漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-93231363</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-93231363&lt;/p&gt;&lt;pre&gt;SMSEagle RCDevs OpenOTP SMS integration connector 加密问题漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-93231363&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-42841621 - WordPress Forminator Forms 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42841621</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42841621</guid><description>WordPress Forminator Forms 权限许可和访问控制问题漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
+CNNVD编号: CNNVD-2026-88158324&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-76549761 - 0957822 reserve-system 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761</guid><description>0957822 reserve-system 输入验证错误漏洞
 危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-42841621</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42841621&lt;/p&gt;&lt;pre&gt;WordPress Forminator Forms 权限许可和访问控制问题漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
+CNNVD编号: CNNVD-2026-76549761</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761&lt;/p&gt;&lt;pre&gt;0957822 reserve-system 输入验证错误漏洞
 危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-42841621&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27236435 - WordPress Easy Google Maps by Supsystic 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27236435</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27236435</guid><description>WordPress Easy Google Maps by Supsystic 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-27236435</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27236435&lt;/p&gt;&lt;pre&gt;WordPress Easy Google Maps by Supsystic 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:38
-CNNVD编号: CNNVD-2026-27236435&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-81408527 - Tokyo Fire Department Official App 路径遍历漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81408527</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81408527</guid><description>Tokyo Fire Department Official App 路径遍历漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
+CNNVD编号: CNNVD-2026-76549761&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-23739531 - Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531</guid><description>Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞
 危害等级: 低危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-81408527</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81408527&lt;/p&gt;&lt;pre&gt;Tokyo Fire Department Official App 路径遍历漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-23739531</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531&lt;/p&gt;&lt;pre&gt;Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞
 危害等级: 低危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-81408527&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-86443252 - Sebastien MALOT PDF parser 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86443252</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86443252</guid><description>Sebastien MALOT PDF parser 资源管理错误漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-23739531&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18223416 - D-Link R15 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416</guid><description>D-Link R15 输入验证错误漏洞
 危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-86443252</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86443252&lt;/p&gt;&lt;pre&gt;Sebastien MALOT PDF parser 资源管理错误漏洞
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-18223416</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416&lt;/p&gt;&lt;pre&gt;D-Link R15 输入验证错误漏洞
 危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-86443252&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-69062814 - WordPress WP-Lister Lite for eBay 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69062814</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69062814</guid><description>WordPress WP-Lister Lite for eBay 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-69062814</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69062814&lt;/p&gt;&lt;pre&gt;WordPress WP-Lister Lite for eBay 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-69062814&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-88961305 - WordPress WP Telegram Widget and Join Link 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88961305</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88961305</guid><description>WordPress WP Telegram Widget and Join Link 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-88961305</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88961305&lt;/p&gt;&lt;pre&gt;WordPress WP Telegram Widget and Join Link 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-11-30 | 更新时间: 2026-11-30 16:04:37
-CNNVD编号: CNNVD-2026-88961305&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-18223416&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-72176756 - Tenda AX9 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756</guid><description>Tenda AX9 命令注入漏洞
+危害等级: 超危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-72176756</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756&lt;/p&gt;&lt;pre&gt;Tenda AX9 命令注入漏洞
+危害等级: 超危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
+CNNVD编号: CNNVD-2026-72176756&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-10665323 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323</guid><description>youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-10665323</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-10665323&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-69173404 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404</guid><description>youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-69173404</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-69173404&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-29265878 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878</guid><description>youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-29265878</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
+CNNVD编号: CNNVD-2026-29265878&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-43141163 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163</guid><description>youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
+CNNVD编号: CNNVD-2026-43141163</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
+CNNVD编号: CNNVD-2026-43141163&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27778714 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714</guid><description>youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
+CNNVD编号: CNNVD-2026-27778714</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
+危害等级: 低危
+发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
+CNNVD编号: CNNVD-2026-27778714&lt;/pre&gt;</content:encoded></item></channel></rss>
