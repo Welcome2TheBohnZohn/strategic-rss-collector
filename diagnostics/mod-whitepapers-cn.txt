@@ -6,7 +6,7 @@ Include regex: /gfbw/fgwx/bps/
 Include text regex: 
 
 Candidate links: 28
-All links discovered: 179
+All links discovered: 178
 
 === MATCHED CANDIDATES ===
 
@@ -293,18 +293,16 @@ http://www.mod.gov.cn/gfbw/fgwx/bps/4850789.html
   《平等 发展 共享：新中国70年妇女事业的发展与进步》白皮书发表 2019-09-20 10:34
 http://www.mod.gov.cn/gfbw/fgwx/bps/4846424.html
   《新时代的中国国防》白皮书（全文） 2019-07-24 11:24
-http://www.mod.gov.cn/gfbw/qwfb/16503334.html
+http://www.mod.gov.cn/gfbw/qwfb/16503332.html
   习近平复信“读懂中国之友”
+http://www.mod.gov.cn/gfbw/qwfb/16503367.html
+  中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16503217.html
   习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/qwfb/16503155.html
   习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
-http://www.mod.gov.cn/gfbw/qwfb/16502902.html
-  《求是》发表习近平总书记重要文章
-http://www.mod.gov.cn/gfbw/qwfb/16502905.html
-  全文
-http://www.mod.gov.cn/gfbw/qwfb/16503142.html
-  习近平对法治宣传教育工作作出重要指示
+http://www.mod.gov.cn/gfbw/qwfb/16503593.html
+  中央军委印发《关于加强和改进选人用人工作的若干措施》
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/spbb_214126/16495225.html

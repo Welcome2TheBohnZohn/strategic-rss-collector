@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 02 Dec 2026 02:51:21 +0000</lastBuildDate><item><title>CNNVD-2026-88158324 - Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324</guid><description>Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Thu, 03 Dec 2026 07:43:15 +0000</lastBuildDate><item><title>CNNVD-2026-38051277 - Elastic Agent 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38051277</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38051277</guid><description>Elastic Agent 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
-CNNVD编号: CNNVD-2026-88158324</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88158324&lt;/p&gt;&lt;pre&gt;Anshika Sharma Blood-Bank-Management-System 信息泄露漏洞
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-38051277</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38051277&lt;/p&gt;&lt;pre&gt;Elastic Agent 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
-CNNVD编号: CNNVD-2026-88158324&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-76549761 - 0957822 reserve-system 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761</guid><description>0957822 reserve-system 输入验证错误漏洞
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-38051277&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18771703 - Elasticsearch 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18771703</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18771703</guid><description>Elasticsearch 资源管理错误漏洞
 危害等级: 中危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
-CNNVD编号: CNNVD-2026-76549761</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76549761&lt;/p&gt;&lt;pre&gt;0957822 reserve-system 输入验证错误漏洞
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-18771703</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18771703&lt;/p&gt;&lt;pre&gt;Elasticsearch 资源管理错误漏洞
 危害等级: 中危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:35
-CNNVD编号: CNNVD-2026-76549761&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-23739531 - Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531</guid><description>Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-23739531</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23739531&lt;/p&gt;&lt;pre&gt;Lakshyajeet Singh Goyal College Management System 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-23739531&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18223416 - D-Link R15 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416</guid><description>D-Link R15 输入验证错误漏洞
-危害等级: 高危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-18223416</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18223416&lt;/p&gt;&lt;pre&gt;D-Link R15 输入验证错误漏洞
-危害等级: 高危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-18223416&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-72176756 - Tenda AX9 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756</guid><description>Tenda AX9 命令注入漏洞
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-18771703&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-77012690 - Elasticsearch 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77012690</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77012690</guid><description>Elasticsearch 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-77012690</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77012690&lt;/p&gt;&lt;pre&gt;Elasticsearch 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:15
+CNNVD编号: CNNVD-2026-77012690&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-62236428 - 3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol SQL注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-62236428</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-62236428</guid><description>3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol SQL注入漏洞
 危害等级: 超危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-72176756</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72176756&lt;/p&gt;&lt;pre&gt;Tenda AX9 命令注入漏洞
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-62236428</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-62236428&lt;/p&gt;&lt;pre&gt;3K Yazılım ve Bilişim Sistemleri Smart Mite Web Konsol SQL注入漏洞
 危害等级: 超危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:34
-CNNVD编号: CNNVD-2026-72176756&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-10665323 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323</guid><description>youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-10665323</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10665323&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-10665323&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-69173404 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404</guid><description>youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-69173404</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-69173404&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-69173404&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-29265878 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878</guid><description>youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-29265878</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29265878&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:33
-CNNVD编号: CNNVD-2026-29265878&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-43141163 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163</guid><description>youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
-CNNVD编号: CNNVD-2026-43141163</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-43141163&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
-CNNVD编号: CNNVD-2026-43141163&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27778714 - youseries UReport 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714</guid><description>youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
-CNNVD编号: CNNVD-2026-27778714</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27778714&lt;/p&gt;&lt;pre&gt;youseries UReport 跨站脚本漏洞
-危害等级: 低危
-发布时间：2026-12-01 | 更新时间: 2026-12-01 17:11:32
-CNNVD编号: CNNVD-2026-27778714&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-62236428&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-77528561 - Farmatech Corp Radmin 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77528561</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77528561</guid><description>Farmatech Corp Radmin 权限许可和访问控制问题漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-77528561</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77528561&lt;/p&gt;&lt;pre&gt;Farmatech Corp Radmin 权限许可和访问控制问题漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-77528561&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-71279253 - Adam Weston Filament Curator 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-71279253</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-71279253</guid><description>Adam Weston Filament Curator 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-71279253</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-71279253&lt;/p&gt;&lt;pre&gt;Adam Weston Filament Curator 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-71279253&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-41553838 - Apache NiFi 处理逻辑错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41553838</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41553838</guid><description>Apache NiFi 处理逻辑错误漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-41553838</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41553838&lt;/p&gt;&lt;pre&gt;Apache NiFi 处理逻辑错误漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-41553838&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-38543415 - Apache NiFi 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38543415</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38543415</guid><description>Apache NiFi 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-38543415</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38543415&lt;/p&gt;&lt;pre&gt;Apache NiFi 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-38543415&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-17773207 - Zephyr Project Zephyr 异常处理不当漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17773207</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17773207</guid><description>Zephyr Project Zephyr 异常处理不当漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-17773207</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17773207&lt;/p&gt;&lt;pre&gt;Zephyr Project Zephyr 异常处理不当漏洞
+危害等级: 中危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:14
+CNNVD编号: CNNVD-2026-17773207&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-60889789 - HCL BigFix Service Management 服务端请求伪造漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60889789</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60889789</guid><description>HCL BigFix Service Management 服务端请求伪造漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:13
+CNNVD编号: CNNVD-2026-60889789</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60889789&lt;/p&gt;&lt;pre&gt;HCL BigFix Service Management 服务端请求伪造漏洞
+危害等级: 高危
+发布时间：2026-12-03 | 更新时间: 2026-12-03 15:29:13
+CNNVD编号: CNNVD-2026-60889789&lt;/pre&gt;</content:encoded></item></channel></rss>
