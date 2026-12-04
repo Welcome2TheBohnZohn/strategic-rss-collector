@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-04 08:13:38 UTC
+Generated: 2026-12-04 21:05:55 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 533
+  Links discovered: 532
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -135,7 +135,7 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 15
+  Attempted items/articles: 17
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -149,7 +149,7 @@ FAILED = Source could not be retrieved
   Start URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
   Resolved URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
   HTTP: 200
-  Attempted items/articles: 14
+  Attempted items/articles: 12
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -329,10 +329,10 @@ Call log:
   HTTP: 200
   Links discovered: 1988
   Candidate links/items: 50
-  Attempted items/articles: 13
-  Items/articles with text: 12
-  Items/articles with dates: 8
-  RSS feed items: 12
+  Attempted items/articles: 50
+  Items/articles with text: 3
+  Items/articles with dates: 3
+  RSS feed items: 3
   SSL verification: OFF
   Request timeout: 12s
   Max retries: 1
