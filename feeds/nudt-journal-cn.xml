@@ -1,5 +1,31 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>National University of Defense Technology Journal</title><link>https://journal.nudt.edu.cn/</link><description>Generated RSS feed for National University of Defense Technology Journal</description><language>zh-CN</language><lastBuildDate>Fri, 04 Dec 2026 21:03:48 +0000</lastBuildDate><item><title>多传感器信息融合理论在无人机相对导航中的应用</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705015?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705015?tab=abstract</guid><pubDate>Mon, 20 Jun 2016 00:00:00 +0000</pubDate><description>为提升无人机的作战效能和作战指标，提升无人机的相对导航精度和导航系统可靠性，以无人机编队的相对导航系统为研究背景，基于容积卡尔曼滤波算法和信息滤波算法，研究容积信息滤波算法。此外，还采用多传感器信息融合理论，利用分布式信息融合结构构建了无人机相对导航滤波器，对来自惯导、视觉和卫星的信息进行融合，获取无人机间的相对位置、速度和姿态信息。该方法提升了无人机相对导航的导航精度、导航可靠性和滤波稳定性，容积信息滤波算法的应用避免了传统滤波算法在高维系统中出现的数值不稳定以及精度降低等问题。数学仿真结果表明，该方法提高了无人机编队之间相对导航的精度和可靠性，证明了算法的有效性。
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>National University of Defense Technology Journal</title><link>https://journal.nudt.edu.cn/</link><description>Generated RSS feed for National University of Defense Technology Journal</description><language>zh-CN</language><lastBuildDate>Sat, 05 Dec 2026 08:03:01 +0000</lastBuildDate><item><title>多核数字信号处理器矩阵乘卷积算法性能评测</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/202301009?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/202301009?tab=abstract</guid><pubDate>Mon, 24 Jan 2022 00:00:00 +0000</pubDate><description>(1. 国防科技大学 计算机学院, 湖南 长沙 410073;2. 国防科技大学 并行与分布处理国防科技重点实验室, 湖南 长沙 410073)
+
+王庆林(1987—),男,贵州思南人,副研究员,博士,硕士生导师,E-mail:wangqinglin_thu@163.com; 裴向东(通信作者),男,山西长治人,博士研究生,E-mail:18903588277@163.com
+
+(1. College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China;2. Science and Technology on Parallel and Distributed Processing Laboratory, National University of Defense Technology, Changsha 410073, China)
+
+矩阵乘卷积算法能够为各种卷积配置提供高性能基础实现,是面向给定芯片进行卷积性能优化的首要选择。针对国防科技大学自主研制的飞腾异构多核数字信号处理器(digital signal processor, DSP)芯片的特征以及矩阵乘卷积算法自身的特点,提出了一种面向多核DSP架构的高性能并行矩阵乘卷积实现算法ftmEConv。该算法由输入特征图转换、卷积核转换、矩阵乘以及输出特征图转换这四个均运行在通用多核DSP上的并行化部分构成,通过有效挖掘通用DSP核中功能单元的潜力来提升各个部分的性能。实验结果表明,ftmEConv实现了高达42.90%的计算效率,与芯片上的其他矩阵乘卷积算法实现相比,获得了高达7.79倍的性能加速。
+
+The matrix multiplication-based convolutional algorithm, which can efficiently implement convolutions with different parameters, is the first choice of convolution performance optimization for a given chip. Based on the architecture of Phytium heterogeneous multi-core DSPs(digital signal processors) developed by National University of Defense Technology and the characteristic of the matrix multiplication-based convolutional algorithm, a parallel implementation of the matrix multiplication-based convolutional algorithm (called ftmEConv) for different convolutions on multi-core DSPs was proposed. The ftmEConv consists of four parallelized parts(input feature maps transformation, filter transformation, matrix multiplication, an</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/202301009?tab=abstract&lt;/p&gt;&lt;pre&gt;(1. 国防科技大学 计算机学院, 湖南 长沙 410073;2. 国防科技大学 并行与分布处理国防科技重点实验室, 湖南 长沙 410073)
+
+王庆林(1987—),男,贵州思南人,副研究员,博士,硕士生导师,E-mail:wangqinglin_thu@163.com; 裴向东(通信作者),男,山西长治人,博士研究生,E-mail:18903588277@163.com
+
+(1. College of Computer Science and Technology, National University of Defense Technology, Changsha 410073, China;2. Science and Technology on Parallel and Distributed Processing Laboratory, National University of Defense Technology, Changsha 410073, China)
+
+矩阵乘卷积算法能够为各种卷积配置提供高性能基础实现,是面向给定芯片进行卷积性能优化的首要选择。针对国防科技大学自主研制的飞腾异构多核数字信号处理器(digital signal processor, DSP)芯片的特征以及矩阵乘卷积算法自身的特点,提出了一种面向多核DSP架构的高性能并行矩阵乘卷积实现算法ftmEConv。该算法由输入特征图转换、卷积核转换、矩阵乘以及输出特征图转换这四个均运行在通用多核DSP上的并行化部分构成,通过有效挖掘通用DSP核中功能单元的潜力来提升各个部分的性能。实验结果表明,ftmEConv实现了高达42.90%的计算效率,与芯片上的其他矩阵乘卷积算法实现相比,获得了高达7.79倍的性能加速。
+
+The matrix multiplication-based convolutional algorithm, which can efficiently implement convolutions with different parameters, is the first choice of convolution performance optimization for a given chip. Based on the architecture of Phytium heterogeneous multi-core DSPs(digital signal processors) developed by National University of Defense Technology and the characteristic of the matrix multiplication-based convolutional algorithm, a parallel implementation of the matrix multiplication-based convolutional algorithm (called ftmEConv) for different convolutions on multi-core DSPs was proposed. The ftmEConv consists of four parallelized parts(input feature maps transformation, filter transformation, matrix multiplication, and output feature maps transformation), all of which were optimized for multi-core DSPs, and the performance of each part was improved by effectively exploiting the potential of all functional units in DSP cores. The experimental results demonstrate that ftmEConv achieves computational efficiency of up to 42.90%. Compared with other implementations of the matrix multiplication-based convolutional algorithm on heterogeneous chips, ftmEConv gets a speedup of up to 7.79 times.
+
+王庆林，裴向东，廖林玉，等.多核数字信号处理器矩阵乘卷积算法性能评测[J].国防科技大学学报,2023,45(1):86-94. WANG Qinglin, PEI Xiangdong, LIAO Linyu, et al. Evaluating matrix multiplication-based convolution algorithm on multi-core digital signal processors[J]. Journal of National University of Defense Technology,2023,45(1):86-94.&lt;/pre&gt;</content:encoded></item><item><title>北斗全球系统导航信号恒包络调制和复用技术</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705002?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705002?tab=abstract</guid><pubDate>Fri, 08 Jul 2016 00:00:00 +0000</pubDate><description>出于以导频通道为代表的北斗全球导航卫星系统现代化信号结构升级以及后向兼容的需求，北斗系统近几年提出了多种新型恒包络调制和复用技术，包括适用于北斗系统B1频点的正交复用二进制偏移载波（QMBOC）调制和非对称双正交相移键控（ADualQPSK）调制，适用于B2频点的时分复用AltBOC（TD-AltBOC）调制与非对称恒包络二进制偏移载波（ACE-BOC）调制，适用于B3频点的双正交相移键控（DualQPSK）调制，适用于双边带任意信号路数、任意功率配比的广义恒包络二进制偏移载波（GCE-BOC）调制。本文系统性地论述了北斗全球系统中提出的多种新型恒包络调制和复用技术，在此基础上基于GCE-BOC调制总结出了一种恒包络调制的统一解析表示形式，对全面理解北斗全球系统信号设计思路及在此基础上发展设计新型的恒包络调制和复用技术均能提供重要的借鉴。
+
+For the demand of structural enhancement and backwards compatibility of modern BDS navigation signal which is represented by the pilot channel, BDS has proposed several new constant envelope modulations recently, including QMBOC and ADualQPSK modulations applied to B1 band, TD-AltBOC and ACE-BOC modulations applied to B2 band, DualQPSK modulation applied to B3 band, GCE-BOC modulation that multiplexes arbitrary signals at two different carrier frequencies. All the new modulations were systematically analyzed and a unified analytical expression of constant envelope modulation and multiplexing was summarized on the basis of the GCE-BOC modulation, which can provide an important reference for the comprehensive understanding of the signal design of the BDS global navigation satellite system and the development of new type of constant envelope modulation and multiplexing technology on this basis.
+
+朱祥维，黄新明，宿晨庚，等.北斗全球系统导航信号恒包络调制和复用技术[J].国防科技大学学报,2017,39(5):6-13. ZHU Xiangwei, HUANG Xinming, SU Chengeng, et al. Constant envelope modulation and multiplexing technologies for BDS global navigation signals[J]. Journal</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705002?tab=abstract&lt;/p&gt;&lt;pre&gt;出于以导频通道为代表的北斗全球导航卫星系统现代化信号结构升级以及后向兼容的需求，北斗系统近几年提出了多种新型恒包络调制和复用技术，包括适用于北斗系统B1频点的正交复用二进制偏移载波（QMBOC）调制和非对称双正交相移键控（ADualQPSK）调制，适用于B2频点的时分复用AltBOC（TD-AltBOC）调制与非对称恒包络二进制偏移载波（ACE-BOC）调制，适用于B3频点的双正交相移键控（DualQPSK）调制，适用于双边带任意信号路数、任意功率配比的广义恒包络二进制偏移载波（GCE-BOC）调制。本文系统性地论述了北斗全球系统中提出的多种新型恒包络调制和复用技术，在此基础上基于GCE-BOC调制总结出了一种恒包络调制的统一解析表示形式，对全面理解北斗全球系统信号设计思路及在此基础上发展设计新型的恒包络调制和复用技术均能提供重要的借鉴。
+
+For the demand of structural enhancement and backwards compatibility of modern BDS navigation signal which is represented by the pilot channel, BDS has proposed several new constant envelope modulations recently, including QMBOC and ADualQPSK modulations applied to B1 band, TD-AltBOC and ACE-BOC modulations applied to B2 band, DualQPSK modulation applied to B3 band, GCE-BOC modulation that multiplexes arbitrary signals at two different carrier frequencies. All the new modulations were systematically analyzed and a unified analytical expression of constant envelope modulation and multiplexing was summarized on the basis of the GCE-BOC modulation, which can provide an important reference for the comprehensive understanding of the signal design of the BDS global navigation satellite system and the development of new type of constant envelope modulation and multiplexing technology on this basis.
+
+朱祥维，黄新明，宿晨庚，等.北斗全球系统导航信号恒包络调制和复用技术[J].国防科技大学学报,2017,39(5):6-13. ZHU Xiangwei, HUANG Xinming, SU Chengeng, et al. Constant envelope modulation and multiplexing technologies for BDS global navigation signals[J]. Journal of National University of Defense Technology,2017,39(5):6-13.&lt;/pre&gt;</content:encoded></item><item><title>多传感器信息融合理论在无人机相对导航中的应用</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705015?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201705015?tab=abstract</guid><pubDate>Mon, 20 Jun 2016 00:00:00 +0000</pubDate><description>为提升无人机的作战效能和作战指标，提升无人机的相对导航精度和导航系统可靠性，以无人机编队的相对导航系统为研究背景，基于容积卡尔曼滤波算法和信息滤波算法，研究容积信息滤波算法。此外，还采用多传感器信息融合理论，利用分布式信息融合结构构建了无人机相对导航滤波器，对来自惯导、视觉和卫星的信息进行融合，获取无人机间的相对位置、速度和姿态信息。该方法提升了无人机相对导航的导航精度、导航可靠性和滤波稳定性，容积信息滤波算法的应用避免了传统滤波算法在高维系统中出现的数值不稳定以及精度降低等问题。数学仿真结果表明，该方法提高了无人机编队之间相对导航的精度和可靠性，证明了算法的有效性。
 
 In order to improve the operational effectiveness and operational indicators of the UAV (unmanned aerial vehicle), and to enhance the accuracy and reliability of the UAV relative navigation system, a novel relative navigation method was proposed. Under the background of relative navigation system, the cubature information filter based on the cubature Kalman filter and information filter was studied. Moreover, an INS/GPS/VisNav relative navigation filter was designed by making use of the multi-sensor information fusion theory and distributed information fusion structure to fuse the information from INS, VisNav and GPS, and then the relative position, velocity and attitude were obtained. By making use of this algorithm, the accuracy, reliability and stability of the reliability navigation system were all improved. In addition, the accuracy decrease and numerical instability which often occur to traditional filter were avoided by cubature information filter. Mathematical simulation results indicate that the method can improve the accuracy and reliability of the UAV relative navigation system, and the proposed algorithm is verified.
 
@@ -7,7 +33,15 @@ In order to improve the operational effectiveness and operational indicators of 
 
 In order to improve the operational effectiveness and operational indicators of the UAV (unmanned aerial vehicle), and to enhance the accuracy and reliability of the UAV relative navigation system, a novel relative navigation method was proposed. Under the background of relative navigation system, the cubature information filter based on the cubature Kalman filter and information filter was studied. Moreover, an INS/GPS/VisNav relative navigation filter was designed by making use of the multi-sensor information fusion theory and distributed information fusion structure to fuse the information from INS, VisNav and GPS, and then the relative position, velocity and attitude were obtained. By making use of this algorithm, the accuracy, reliability and stability of the reliability navigation system were all improved. In addition, the accuracy decrease and numerical instability which often occur to traditional filter were avoided by cubature information filter. Mathematical simulation results indicate that the method can improve the accuracy and reliability of the UAV relative navigation system, and the proposed algorithm is verified.
 
-金红新，杨涛，王小刚，等.多传感器信息融合理论在无人机相对导航中的应用[J].国防科技大学学报,2017,39(5):90-95. JIN Hongxin, YANG Tao, WANG Xiaogang, et al. Application of multisensor information fusion in UAV relative navigation method[J]. Journal of National University of Defense Technology,2017,39(5):90-95.&lt;/pre&gt;</content:encoded></item><item><title>用于减少远程Cache访问延迟的最后一次写访问预测方法</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201501003?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201501003?tab=abstract</guid><pubDate>Wed, 11 Jun 2014 00:00:00 +0000</pubDate><description>国家自然科学基金资助项目（61202119）；国家863计划资助项目(2013AA014301)
+金红新，杨涛，王小刚，等.多传感器信息融合理论在无人机相对导航中的应用[J].国防科技大学学报,2017,39(5):90-95. JIN Hongxin, YANG Tao, WANG Xiaogang, et al. Application of multisensor information fusion in UAV relative navigation method[J]. Journal of National University of Defense Technology,2017,39(5):90-95.&lt;/pre&gt;</content:encoded></item><item><title>高超声速飞行器滑翔制导方法综述</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201703003?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201703003?tab=abstract</guid><pubDate>Sun, 10 Jan 2016 00:00:00 +0000</pubDate><description>阐明高超声速飞行器滑翔制导的基本问题，分析滑翔制导过程面临的复杂多约束、机动任务要求、参数扰动等研究难点；分别就国内外标准轨迹制导方法和预测-校正制导方法相关研究现状展开综述，指出了这两类方法中存在的问题。在此基础上，提出高超声速飞行器滑翔制导研究中亟待解决的关键问题，并指出未来滑翔制导方法的研究热点。
+
+The basic problem of gliding guidance for hypersonic vehicles was proposed, and the difficulties of complicated multiple constraints, maneuver requirements, and parameter perturbation in the course of gliding guidance were analyzed. The corresponding research status at home and abroad was surveyed, and the problems were also pointed out. On this basis, the key problems required to be solved at present in the research of gliding guidance for hypersonic vehicles were presented, and the research hotspots in the methods of future gliding guidance were also pointed out. 
+
+潘亮，谢愈，彭双春，等.高超声速飞行器滑翔制导方法综述[J].国防科技大学学报,2017,39(3):15-22. PAN Liang, XIE Yu, PENG Shuangchun, et al. A survey of gliding guidance methods for hypersonic vehicles[J]. Journal of National University of Defense Technology,2017,39(3):15-22.</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201703003?tab=abstract&lt;/p&gt;&lt;pre&gt;阐明高超声速飞行器滑翔制导的基本问题，分析滑翔制导过程面临的复杂多约束、机动任务要求、参数扰动等研究难点；分别就国内外标准轨迹制导方法和预测-校正制导方法相关研究现状展开综述，指出了这两类方法中存在的问题。在此基础上，提出高超声速飞行器滑翔制导研究中亟待解决的关键问题，并指出未来滑翔制导方法的研究热点。
+
+The basic problem of gliding guidance for hypersonic vehicles was proposed, and the difficulties of complicated multiple constraints, maneuver requirements, and parameter perturbation in the course of gliding guidance were analyzed. The corresponding research status at home and abroad was surveyed, and the problems were also pointed out. On this basis, the key problems required to be solved at present in the research of gliding guidance for hypersonic vehicles were presented, and the research hotspots in the methods of future gliding guidance were also pointed out. 
+
+潘亮，谢愈，彭双春，等.高超声速飞行器滑翔制导方法综述[J].国防科技大学学报,2017,39(3):15-22. PAN Liang, XIE Yu, PENG Shuangchun, et al. A survey of gliding guidance methods for hypersonic vehicles[J]. Journal of National University of Defense Technology,2017,39(3):15-22.&lt;/pre&gt;</content:encoded></item><item><title>用于减少远程Cache访问延迟的最后一次写访问预测方法</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201501003?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201501003?tab=abstract</guid><pubDate>Wed, 11 Jun 2014 00:00:00 +0000</pubDate><description>国家自然科学基金资助项目（61202119）；国家863计划资助项目(2013AA014301)
 
 为减少远程Cache访问延迟，提高共享存储系统的性能，提出了一种新的基于程序内在写突发特性的最后一次写访问预测方法，并对一个具体的目录协议进行了改造，以支持该预测方法。通过预测Cache块的最后一次写访问并提前对其进行降级，处理器能直接从主存中读取数据，从而减少了远程Cache访问所需的一个网络跳步数。与当前基于指令的预测方法相比，该方法能极大减少存储开销。基准测试程序的评测结果表明，该方法能获得83.1%的预测准确率，并且能提高8.57%的程序执行性能，同时与基于指令的预测方法相比，该方法能分别减少历史踪迹表69%的存储开销和签名表36%的存储开销。
 
@@ -27,4 +61,4626 @@ The storage and access of massive small files are one of the challenges in the d
 
 The storage and access of massive small files are one of the challenges in the design of DFS(Distributed file system). Most of the DFSs, such as GFS and HDFS, are designed for handling massive big files. The performance of DFSs decreases greatly when accessing massive small files without special optimization for small files. This research focuses on the optimizing of the performance of data server in handling massive small files, and presents a Flat Lightweight File System called FlatLFS in which the user data are managed flat in disks. FlatLFS is supposed to substitute the traditional file system when accessing user data for upper DFSs. With the improvement of the performance of small data block processing on data servers by FlatLFS, the performance of the whole DFSs is greatly improved. The effectiveness of FlatLFS is proved with intensive experiments: when the size of data block is 1M, the performance of random read of FlatLFS is 135%, 112% and 122% higher than ext 3 ,ext4 and reiserfs respectively. 
 
-付松龄，廖湘科，黄辰林，等. FlatLFS:一种面向海量小文件处理优化的轻量级文件系统[J].国防科技大学学报,2013,35(2):120-126. FU Songling, LIAO Xiangke, HUANG Chenlin, et al. FlatLFS: a lightweight file system for optimizing the performance of accessing massive small files[J]. Journal of National University of Defense Technology,2013,35(2):120-126.&lt;/pre&gt;</content:encoded></item></channel></rss>
+付松龄，廖湘科，黄辰林，等. FlatLFS:一种面向海量小文件处理优化的轻量级文件系统[J].国防科技大学学报,2013,35(2):120-126. FU Songling, LIAO Xiangke, HUANG Chenlin, et al. FlatLFS: a lightweight file system for optimizing the performance of accessing massive small files[J]. Journal of National University of Defense Technology,2013,35(2):120-126.&lt;/pre&gt;</content:encoded></item><item><title>网络舆情中一种基于OLDA的在线话题演化方法</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201201029?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201201029?tab=abstract</guid><pubDate>Tue, 30 Aug 2011 00:00:00 +0000</pubDate><description>研究网络舆情分析中话题演化方法。首先分析网络舆情信息的特点；在此基础上，建立网络舆情信息模型，基于话题模型抽象描述文本内容的隐含语义，进而建立文本流在时间序列上的关联模型；进一步，提出基于OLDA的话题演化方法，针对舆情信息的特点，建立不同时间片话题间的关联。实验结果表明，该方法能够有效检测话题演化，为网络舆情分析提供了有效途径。
+
+The topic evolution was investigated for network public opinion analysis. The properties of network public opinion information were analyzed firstly. Based on the properties, the latent semantics of textual data for network public opinion was described by using the topic model, and the text streams are modeled with a consideration of time for online analysis. Furthermore, a topic evolution method based on OLDA was proposed by incorporating the correlation of topics among time slices. The proposed method was experimentally verified to be efficient for detecting topic evolution of network public opinion. 
+
+胡艳丽，白亮，张维明.网络舆情中一种基于OLDA的在线话题演化方法[J].国防科技大学学报,2012,34(1):150-154. HU Yanli, BAI Liang, ZHANG Weiming. OLDA-based method for online topic evolution  in network public opinion analysis[J]. Journal of National University of Defense Technology,2012,34(1):150-154.</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201201029?tab=abstract&lt;/p&gt;&lt;pre&gt;研究网络舆情分析中话题演化方法。首先分析网络舆情信息的特点；在此基础上，建立网络舆情信息模型，基于话题模型抽象描述文本内容的隐含语义，进而建立文本流在时间序列上的关联模型；进一步，提出基于OLDA的话题演化方法，针对舆情信息的特点，建立不同时间片话题间的关联。实验结果表明，该方法能够有效检测话题演化，为网络舆情分析提供了有效途径。
+
+The topic evolution was investigated for network public opinion analysis. The properties of network public opinion information were analyzed firstly. Based on the properties, the latent semantics of textual data for network public opinion was described by using the topic model, and the text streams are modeled with a consideration of time for online analysis. Furthermore, a topic evolution method based on OLDA was proposed by incorporating the correlation of topics among time slices. The proposed method was experimentally verified to be efficient for detecting topic evolution of network public opinion. 
+
+胡艳丽，白亮，张维明.网络舆情中一种基于OLDA的在线话题演化方法[J].国防科技大学学报,2012,34(1):150-154. HU Yanli, BAI Liang, ZHANG Weiming. OLDA-based method for online topic evolution  in network public opinion analysis[J]. Journal of National University of Defense Technology,2012,34(1):150-154.&lt;/pre&gt;</content:encoded></item><item><title>高超声速滑翔飞行器气动性能的数值模拟研究</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201204005?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201204005?tab=abstract</guid><pubDate>Sun, 01 May 2011 00:00:00 +0000</pubDate><description>国家自然科学基金资助项目(90916016);湖南省研究生科研创新及国防科技大学优秀研究生创新资助项目(B110102)
+
+由于具有高的升阻比，乘波构型被认为是高超声速滑翔飞行器的重点参考外形。考虑到高超声速条件下严重的气动加热问题，乘波构型的尖锐前缘需要进行钝化处理，其表面流动特征及气动性能也随之发生变化。基于参考弹道，本文分析了高超声速滑翔飞行器沿飞行轨迹的表面流场特征，并对其在典型飞行工况下的气动性能开展了数值模拟研究。结果表明：对于采用乘波布局设计的高超声速滑翔飞行器，其驻点流动存在三维效应，不能简单视为球头或圆柱绕流；钝化可以缓和严峻的受热形势，同时对其气动力性能造成影响：在2cm钝化半径条件下，其升阻比下降12.34%；高超声速滑翔飞行器的表面受热存在明显的分区特征，不同区域可采用不同的防热处理方法。
+
+The waverider is considered as an important candidate for the configuration of hypersonic glide vehicle (HGV) in terms of its high lift-to-drag ratio. Due to the severe aerodynamic heating, the sharp leading edge of waverider need be blunted, and the flow characteristics and the aerodynamic performance along the trajectory will change. In the current research, the flow characteristic of a HGV was studied based on a reference trajectory, and a numerical simulation was carried out to evaluate the performance of HGV with a blunt leading edge under a typical condition. The result indicates that the flow near the stagnation point exhibits three-dimensionality which cannot be approximated as a flow around a sphere or cylinder; the heat flux can be reduced and the aerodynamic performance of HGV may decrease as well when the leading edge is blunted: under the condition of 2 cm radii, the lift-to-drag ratio reduces by 12.34%, and different thermal protection methods can be used in different places of HGV.
+
+刘建霞，侯中喜，陈小庆，等.高超声速滑翔飞行器气动性能的数值模拟研究[J].国防科技大学学报,2012,34(4):22-27. LIU Jianxia, HOU Zhongxi, CHEN Xiaoqing, et al. Numerical </description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/abstract/201204005?tab=abstract&lt;/p&gt;&lt;pre&gt;国家自然科学基金资助项目(90916016);湖南省研究生科研创新及国防科技大学优秀研究生创新资助项目(B110102)
+
+由于具有高的升阻比，乘波构型被认为是高超声速滑翔飞行器的重点参考外形。考虑到高超声速条件下严重的气动加热问题，乘波构型的尖锐前缘需要进行钝化处理，其表面流动特征及气动性能也随之发生变化。基于参考弹道，本文分析了高超声速滑翔飞行器沿飞行轨迹的表面流场特征，并对其在典型飞行工况下的气动性能开展了数值模拟研究。结果表明：对于采用乘波布局设计的高超声速滑翔飞行器，其驻点流动存在三维效应，不能简单视为球头或圆柱绕流；钝化可以缓和严峻的受热形势，同时对其气动力性能造成影响：在2cm钝化半径条件下，其升阻比下降12.34%；高超声速滑翔飞行器的表面受热存在明显的分区特征，不同区域可采用不同的防热处理方法。
+
+The waverider is considered as an important candidate for the configuration of hypersonic glide vehicle (HGV) in terms of its high lift-to-drag ratio. Due to the severe aerodynamic heating, the sharp leading edge of waverider need be blunted, and the flow characteristics and the aerodynamic performance along the trajectory will change. In the current research, the flow characteristic of a HGV was studied based on a reference trajectory, and a numerical simulation was carried out to evaluate the performance of HGV with a blunt leading edge under a typical condition. The result indicates that the flow near the stagnation point exhibits three-dimensionality which cannot be approximated as a flow around a sphere or cylinder; the heat flux can be reduced and the aerodynamic performance of HGV may decrease as well when the leading edge is blunted: under the condition of 2 cm radii, the lift-to-drag ratio reduces by 12.34%, and different thermal protection methods can be used in different places of HGV.
+
+刘建霞，侯中喜，陈小庆，等.高超声速滑翔飞行器气动性能的数值模拟研究[J].国防科技大学学报,2012,34(4):22-27. LIU Jianxia, HOU Zhongxi, CHEN Xiaoqing, et al. Numerical simulation on the aerodynamic performance of hypersonic glide vehicle[J]. Journal of National University of Defense Technology,2012,34(4):22-27.&lt;/pre&gt;</content:encoded></item><item><title>采用碰振吸振子的高速机翼气动弹性系统阵风响应减缓</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260519?st=search&amp;tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260519?st=search&amp;tab=abstract</guid><description>采用碰振吸振子的高速机翼气动弹性系统阵风响应减缓
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260519?st=search&amp;amp;tab=abstract&lt;/p&gt;&lt;pre&gt;采用碰振吸振子的高速机翼气动弹性系统阵风响应减缓
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English&lt;/pre&gt;</content:encoded></item><item><title>考虑配合误差的无人机渐开线花键磨损和疲劳分析</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260524?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260524?tab=abstract</guid><description>考虑配合误差的无人机渐开线花键磨损和疲劳分析
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+引用本文:
+侯凯鸿, 范政伟, 陈循, 等. 考虑配合误差的无人机渐开线花键磨损和疲劳分析[J]. 国防科技大学学报, 2026, 48(5): 251-266.
+Citation:
+Hou Kaihong, Fan Zhengwei, Chen Xun, et al. Wear and fatigue analysis of UAV involute spline couplings considering the fitting error[J]. Journal of National University of Defense Technology, 2026, 48(5): 251-266.
+考虑配合误差的无人机渐开线花键磨损和疲劳分析
+doi:
+10.11887/j.issn.1001-2486.24040010
+侯凯鸿
+角色:
+第一作者
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+邮箱:
+2538247946@qq.com
+简介:
+侯凯鸿，（1997—），男，湖南衡阳人，博士研究生，E-mail：2538247946@qq.com。
+，
+ 范政伟
+角色:
+通信作者
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+邮箱:
+fanzhengwei@nudt.edu.cn
+简介:
+范政伟，（1993—），男，安徽界首人，副研究员，博士，硕士生导师，E-mail：fanzhengwei@nudt.edu.cn。
+，
+ 陈循
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 张书锋
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 郁殿龙
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 汪亚顺
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+基金项目:
+国家自然科学基金资助项目（52505163，52275166）；国防科技大学青年自主创新科学基金资助项目(ZK23-29)；装备状态感知与敏捷保障重点实验室开放课题资助项目（ZZKY202552904）；电子元器件可靠性技术全国重点实验室基金资助项目（JWS262800300）；湖南省研究生科研创新资助项目（CX20230020）
+详细信息
+收起信息
+作者简介
+侯凯鸿，（1997—），男，湖南衡阳人，博士研究生，E-mail：2538247946@qq.com。
+通信作者
+范政伟，（1993—），男，安徽界首人，副研究员，博士，硕士生导师，E-mail：fanzhengwei@nudt.edu.cn。
+中图分类号:
+TH131
+文献标志码:
+A
+文章编号:
+1001-</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260524?tab=abstract&lt;/p&gt;&lt;pre&gt;考虑配合误差的无人机渐开线花键磨损和疲劳分析
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+引用本文:
+侯凯鸿, 范政伟, 陈循, 等. 考虑配合误差的无人机渐开线花键磨损和疲劳分析[J]. 国防科技大学学报, 2026, 48(5): 251-266.
+Citation:
+Hou Kaihong, Fan Zhengwei, Chen Xun, et al. Wear and fatigue analysis of UAV involute spline couplings considering the fitting error[J]. Journal of National University of Defense Technology, 2026, 48(5): 251-266.
+考虑配合误差的无人机渐开线花键磨损和疲劳分析
+doi:
+10.11887/j.issn.1001-2486.24040010
+侯凯鸿
+角色:
+第一作者
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+邮箱:
+2538247946@qq.com
+简介:
+侯凯鸿，（1997—），男，湖南衡阳人，博士研究生，E-mail：2538247946@qq.com。
+，
+ 范政伟
+角色:
+通信作者
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+邮箱:
+fanzhengwei@nudt.edu.cn
+简介:
+范政伟，（1993—），男，安徽界首人，副研究员，博士，硕士生导师，E-mail：fanzhengwei@nudt.edu.cn。
+，
+ 陈循
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 张书锋
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 郁殿龙
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+，
+ 汪亚顺
+机构:
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+国防科技大学 智能科学学院 装备状态感知与敏捷保障全国重点实验室, 湖南 长沙 410073
+基金项目:
+国家自然科学基金资助项目（52505163，52275166）；国防科技大学青年自主创新科学基金资助项目(ZK23-29)；装备状态感知与敏捷保障重点实验室开放课题资助项目（ZZKY202552904）；电子元器件可靠性技术全国重点实验室基金资助项目（JWS262800300）；湖南省研究生科研创新资助项目（CX20230020）
+详细信息
+收起信息
+作者简介
+侯凯鸿，（1997—），男，湖南衡阳人，博士研究生，E-mail：2538247946@qq.com。
+通信作者
+范政伟，（1993—），男，安徽界首人，副研究员，博士，硕士生导师，E-mail：fanzhengwei@nudt.edu.cn。
+中图分类号:
+TH131
+文献标志码:
+A
+文章编号:
+1001-2486(2026)05-251-16
+Wear and fatigue analysis of UAV involute spline couplings considering the fitting error
+Hou Kaihong
+Role:
+First Author
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+Email:
+2538247946@qq.com
+，
+ Fan Zhengwei
+Role:
+Corresponding Author
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+Email:
+fanzhengwei@nudt.edu.cn
+，
+ Chen Xun
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+，
+ Zhang Shufeng
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+，
+ Yu Dianlong
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+，
+ Wang Yashun
+Affiliation:
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+National Key Laboratory of Equipment State Sensing and Smart Support, College of Intelligence Science and Technology, National University of Defense Technology, Changsha 410073, China
+摘要
+HTML全文
+图(19)表(5)
+参考文献
+相似文献
+出版信息
+访问统计
+资源附件
+摘要
+基于Archard 磨损理论，利用Abaqus子程序Umeshmotion和拉格朗日-欧拉自适应网格技术对准静态条件下的轴不对中配合、角向偏心配合及不对称角向偏心配合的花键副齿面的磨损机制进行了研究，通过SWT(Smith-Watson-Topper)临界平面疲劳寿命模型和线性损伤累积模型实现了对不同配合状态下花键疲劳寿命的预估和失效点的定位，并通过灰色关联算法明确了不同配合参数与齿面磨损的关联度。研究结果表明：花键的失效点集中于键齿的端面和底部，花键疲劳寿命的下降速率随配合误差的增大而增大，极大加速了花键的疲劳失效；其中，轴不对中度
+e
+与齿面磨损量关联度最大，关联度均在0.85以上，当
+x
+/
+L
+=0.5时，轴向偏量
+d
+与磨损量的关联度平均比角向偏量
+β
+高0.1，这说明由轴向偏移
+d
+引发的齿面不对称角向偏心配合会加剧齿面的磨损。
+关键词
+渐开线花键副
+/
+磨损
+/
+疲劳
+/
+配合误差
+Abstract
+Based on Archard wear theory, Abaqus subroutine Umeshmotion and Lagrange-Euler adaptive mesh technique were used to study the wear mechanism of spline couplings under static conditions of axis misalignment (
+e
+), angular eccentricity (
+β
+) and asymmetric angular eccentricity (
+β
+-
+d
+) fit. SWT(Smith-Watson-Topper) critical plane fatigue life model and linear damage accumulation model were used to estimate the fatigue life of splines under different fitting conditions and locate the failure points, and the correlation degrees of
+e
+,
+β
+and
+d
+with the spline surface wear were analyzed based on grey correlation algorithm. Results show that the failure point of spline is concentrated on the end face and bottom of the spline, and the fatigue life of spline decreases with the increase of fitting error, which greatly accelerates the fatigue failure of spline. The correlation degree between
+e
+and surface wear is the largest, which are all above 0.85. When
+x
+/
+L
+=0.5, the correlation degree between
+d
+and surface wear is 0.1 higher than that between
+β
+, which indicates that the asymmetric angular eccentricity will exacerbate the wear of spline.
+Keywords
+involute spline couplings
+/
+wear
+/
+fatigue
+/
+fitting error
+1 花键磨损与疲劳损伤模型
+1.1 Archard磨损模型
+1.2 疲劳寿命预测方法
+2 仿真、试验对比验证及灰度关联分析
+2.1 花键磨损仿真
+2.2 试验验证
+2.3 配合参数-磨损的灰度关联分析
+3 结果分析
+3.1 轴不对中分析
+3.2 角向偏移分析
+3.3 不对称角向偏移分析
+3.4 配合参数-磨损灰度关联分析
+3.5 不同配合条件下花键疲劳寿命预测
+4 结论
+随着航空航天技术的发展
+[
+1
+]
+，无人机技术在各领域得到了广泛的应用
+[
+2
+-
+3
+]
+。然而，无人机技术仍有许多问题亟待解决，传动系统花键副的可靠性问题就是其中之一。渐开线花键几何复杂，在服役过程中受到周期性的轴向力、弯矩等复杂载荷
+[
+4
+]
+的影响。花键的配合误差使花键承受额外的弯矩，导致各键齿所承受的载荷严重不均匀，而内外花键齿间的相互挤压和微小往复滑动，则会加剧齿面的磨损、腐蚀和疲劳断裂
+[
+5
+]
+。据统计，渐开线花键的失效约90%由磨损所致
+[
+6
+-
+7
+]
+。因此，深入研究花键的磨损机理对保障花键的可靠性具有重大意义。
+为准确检测花键的磨损行为，学术界和工程界相继提出了大量的磨损检测与预测方法。文献[8-10]针对不同工况下的花键提出了对应的磨损检测方法，提高了花键服役的安全性。欧阳可平等
+[
+11
+]
+及郑维彤等
+[
+12
+]
+分别基于样件剖面采样法和能量耗散法提出了针对无规则花键磨损状态的检测方法。薛向珍等
+[
+13
+]
+和Zhao等
+[
+14
+]
+分析了航空渐开线花键副轴向载荷的分布规律。Xue等
+[
+15
+-
+16
+]
+提出了一种航空发动机渐开线花键副微动磨损疲劳寿命的预估方法。文献[17-19]基于磨损理论推算出了振动条件下的航空花键齿面间的相对位移准则，实现了对花键磨损的预测。薛向珍等基于SWT(Smith-Watson-Topper)法则
+[
+20
+]
+、半解析法
+[
+21
+]
+及非线性分析
+[
+22
+]
+提出了花键副损伤累积的计算方法，并预估了航空花键副微动磨损疲劳寿命。综上所述，大部分花键磨损检测和预测方法都基于微动磨损理论，并利用Ruiz参数、载荷分布、齿面配合间隙、齿面滑移及接触应力等参数来表征齿面的微动疲劳、微动磨损等行为，进而实现对花键寿命的预测评估。
+为明晰花键的磨损机制，许多研究从微观角度对花键的磨损行为进行了探究。Xue等
+[
+23
+]
+表明花键齿面的磨损机制是由氧化磨损、黏着磨损、磨粒磨损等磨损形式交织而成的复杂磨损机制。Zhang等
+[
+24
+]
+的研究表明花键磨损过程中磨损表面会出现粘连、变形、氧化和开裂等现象。Wu等
+[
+25
+]
+基于微观表征技术观察到花键副材料中脆性氧化物和纳米薄片内部形成的裂纹是微动磨损产生的主要原因。王重阳
+[
+26
+]
+则揭示了花键副表面磨损与接触特性之间的关系，为动态条件下齿面磨损预估提供了新的方法和思路。综上所述，大部分关于花键磨损机制的研究都是利用微观表征手段对磨损的齿面材料组织的演变进行观察，并总结出相应的演变规律，以此揭示花键齿面的磨损机理。
+随着制造工艺的日益成熟，越来越多的因素会对花键的磨损机理产生不可忽视的影响。磨损模型方面，Ding等
+[
+27
+]
+通过圆球-平面的磨损测试校准了不同材料、不同工况下的磨损系数。孙绪聪
+[
+28
+]
+则获取了花键磨损量与不对中量、扭矩、振幅、硬度等因素的映射关系。Xue等
+[
+29
+-
+30
+]
+确立了花键副的静摩擦系数、动摩擦系数和微动摩擦系数之间的关系。文献[31-32]分析了扭矩、载荷波动、花键材料、摩擦系数、轴向不对中以及角向偏心对浮动花键磨损的影响。工作与环境参数方面，高林峰等
+[
+33
+]
+分析了传动轴当量夹角、润滑条件
+[
+34
+]
+、表面处理技术
+[
+35
+]
+以及轴向载荷
+[
+36
+]
+对花键磨损分布及服役寿命的影响。齿形齿面参数方面，Xiao等
+[
+37
+]
+提出了基于键齿修形、表面强化、润滑设计及键齿修鼓
+[
+38
+]
+等措施来提高花键副耐磨性的解决方案。蒋理宽
+[
+39
+]
+和于司泰
+[
+40
+]
+通过微动磨损试验研究了齿面形貌对花键副的磨损影响。Xue等
+[
+41
+]
+和朱孝录等
+[
+42
+]
+表明渗碳处理可有效减缓花键齿面磨损。配合参数方面，文献[43-45]分析了轴线不对中和角向偏心对花键齿面接触压力、磨损分布的影响。Qureshi等
+[
+46
+]
+建立了神经网络用以预测花键副的微动磨损。霍启新
+[
+47
+]
+基于动力学方法研究了航空渐开线花键副在不对中情况下啮合力、啮合力矩的变化情况。陈元等
+[
+48
+-
+49
+]
+通过引入摩擦功的概念分析了轴向不对中对齿面摩擦磨损特性的影响。谭援强等
+[
+50
+]
+研究了配合误差及过盈条件
+[
+51
+]
+对齿面接触压力的分布，为花键的制造装配提供一定的指导意义。综上所述，大部分研究基于实验与仿真相结合的方法探究了花键的工作参数、环境参数、齿形齿面与配合方式等因素对其磨损行为的影响，从而为花键的制造、安装及工作环境的配置提供一定的理论依据。
+目前，关于花键配合参数对花键磨损行为的研究大多只关注轴不对中度与角向偏角两个方面。实际上，由于制造误差和装配误差的存在，角向偏心配合实际上是不对称角向偏心配合的粗略近似，因而传统的分析方法在评估预测高精度、高性能、高服役时长的航空花键的磨损行为时存在较大的局限性。本研究基于Archard磨损模型，通过仿真与试验相结合的手段在准静态条件下对花键副的磨损行为进行了研究，揭示了轴向不对中、角向偏心及不对称角向偏心对花键磨损和疲劳寿命的影响。在此基础上，利用灰色关联算法探究了花键配合参数与齿面不同位置磨损量的关联度，为分析花键磨损、强化齿面及提高花键可靠性提供了一定的参考和借鉴。
+1 花键磨损与疲劳损伤模型
+1.1 Archard磨损模型
+本研究采用的Archard磨损模型
+[
+52
+]
+为：
+q
+˙
+=
+k
+H
+P
+A
+γ
+˙
+（1）
+式中，
+为材料体积磨损率，
+k
+为无量纲磨损系数，
+H
+为材料硬度，
+P
+为法向接触压力，
+A
+为接触面积，
+为滑移率，
+描述了摩擦能量耗散率。式(1)两边除以面积
+A
+则有：
+h
+˙
+=
+k
+H
+P
+γ
+˙
+（2）
+式中，
+为材料厚度磨损率。令
+k
+=
+ωH
+，
+ω
+为与材料种类相关的磨损因子，式(2)可改写为：
+h
+˙
+=
+ω
+P
+γ
+˙
+（3）
+于是，花键齿面磨损率可以用以齿面滑移率
+和法向接触压力
+P
+定义的函数来描述：
+h
+˙
+=
+ω
+P
+γ
+˙
+1
+2
++
+γ
+˙
+2
+2
+（4）
+式中，
+和
+为滑移点所在局部坐标系下的两个相互正交的滑移矢量大小。
+花键表面微动磨损的模拟由Abaqus子程序Umeshmotion实现。通过定义子程序完成对花键齿面状态参数（如相对滑移、接触应力等）的提取，并基于Archard磨损模型计算不同载荷步下的磨损增量，最后利用任意拉格朗日-欧拉(arbitrary Lagrangian-Eulerian，ALE) 自适应网格技术来实现对齿廓节点的更新。
+1.2 疲劳寿命预测方法
+本文采用SWT临界平面疲劳寿命模型
+[
+53
+]
+及线性损伤累积原则
+[
+54
+]
+来对渐开线花键的疲劳寿命进行计算预估。首先，基于Abaqus提取齿面的应力应变，再将其导入MATLAB，并利用雨流计数法获得应变幅值及对应次数，进而基于SWT寿命模型计算每个应变幅值下所对应的疲劳寿命。SWT参数寿命方程为：
+σ
+max
+Δ
+ε
+2
+=
+(
+σ
+f
+′
+)
+2
+E
+(
+2
+N
+f
+)
+2
+b
++
+σ
+f
+′
+ε
+f
+′
+(
+2
+N
+f
+)
+b
++
+c
+（5）
+式中：
+σ
+max
+和
+为某一平面的最大正应力和正应变幅值；
+N
+f
+为疲劳寿命；
+和
+b
+是疲劳强度系数及强度指数；
+和
+c
+是疲劳延性系数及延性因子，
+E
+为弹性模量。
+由于渐开线花键齿面在实际服役过程中承受的载荷并非恒值，因此，需对不同服役环境下的载荷幅值与循环次数折算成对应的损伤因子，当累积损伤达到1时，花键表面则失效。M-P（Miner-Palmgren)线性累积法则为：
+D
+=
+∑
+Δ
+D
+i
+=
+∑
+i
+=
+1
+N
+Δ
+N
+Δ
+N
+N
+i
+（6）
+式中，
+D
+为疲劳累积损伤值，Δ
+D
+i
+是在微动状态
+i
+下的损伤值，
+N
+i
+为在微动状态
+i
+的预测寿命。由Miner疲劳理论可知，当损伤累积值
+D
+&amp;gt;1时发生裂纹成核，即发生疲劳破坏。
+2 仿真、试验对比验证及灰度关联分析
+2.1 花键磨损仿真
+本研究中内外花键材料均为18CrNi4A，弹性模量
+E
+=210 GPa，泊松比
+υ
+=0.3，密度
+ρ
+=7 800 kg/m
+3
+。内外花键表面硬度分别为HRC40和HRC43。
+图1
+为渐开线花键副三维模型，齿号按顺时针方向标注，转矩𝑇(
+x
+) 逆时针作用于内花键，大小为2 500 N·m。花键副轴向啮合长度为
+L
+，啮合高度为
+a
+，本文规定花键上任意一点沿轴向与端面的距离记为
+x
+，齿廓方向上任意一点与啮合起始点的距离记为
+y
+，渐开线花键副的其他参数如
+表1
+所示。
+图
+1
+渐开线花键副三维模型
+Fig.
+1
+Three-dimensional model of involute spline pairs
+表
+1
+渐开线花键副的基本参数
+Tab.
+1
+Basic parameters of involute spline pairs
+为探究不同配合方式对花键磨损分布和疲劳寿命的影响，本研究定义了如
+图2
+所示的四种配合方式，分别为对中配合、轴不对中配合、角向偏心配合以及不对称角向偏心配合。本文规定，内花键局部坐标系
+o
+-
+x
+i
+y
+i
+z
+i
+的原点与内花键轴线的中点重合，
+z
+i
+轴与内花键轴线重合，内花键的空间位置恒定不变。通过调整外花键局部坐标系与内花键局部坐标系
+o
+-
+x
+i
+y
+i
+z
+i
+的位置关系可获得不同的配合方式。不同配合方式的示意图和变换过程如
+图2
+所示，具体可描述为：
+图
+2
+不同配合关系的变换过程示意图
+Fig.
+2
+Schematic diagram of transformation process under different misalignment conditions
+1）对中配合：外花键局部坐标系与
+o
+-
+x
+i
+y
+i
+z
+i
+重合，记为
+o
+-
+x
+0
+y
+0
+z
+0
+。
+2）轴不对中配合：在对中配合的基础上，将外花键沿
+y
+0
+轴正向偏移距离
+e
+获得外花键局部坐标系
+o
+-
+x
+i
+y
+i
+z
+i
+，外花键与其局部坐标系相对位置关系不变。
+3）角向偏心配合：在对中配合的基础上，将外花键绕
+x
+0
+轴逆时针旋转角度
+β
+获得外花键局部坐标系
+o
+-
+x
+2
+y
+2
+z
+2
+，外花键与局部坐标系相对位置关系不变。
+4）不对称角向偏心配合：在对中配合的基础上，
+o
+-
+x
+0
+y
+0
+z
+0
+先独立于外花键沿
+z
+0
+轴负方向偏移距离
+d
+，再绕
+x
+0
+轴逆时针旋转角度
+β
+（旋转过程中外花键与局部坐标系相对位置关系不变）获得局部坐标系
+o
+-
+x
+3
+y
+3
+z
+3
+。
+基于不同配合方式，本文设置了10个实验方案，分别是对中配合方案1、轴不对中配合方案2~4、角向偏心配合方案5~7以及不对称角向偏心配合方案8~10，对应的配合参数
+e
+、
+β
+和
+d
+可见
+表2
+。本文中，内花键齿面为主面，外花键齿面为从面。齿面法向接触属性定义为硬接触，切向接触的摩擦系数为0.28，采用有限滑移算法。由于内外花键的相对运动关系保持不变，则花键副的刚旋转可视为准静态过程
+[
+55
+]
+。仅释放内外花键绕轴线旋转的自由度，对内花键施加大小为11.7 N·m的转矩。模型计算网格类型均采用C3D8R，全局网格尺寸为1 mm，花键配合齿的网格尺寸细化为0.3 mm。
+表
+2
+渐开线花键副的基本参数
+Tab.
+2
+Basic parameters of the involute spline pair
+2.2 试验验证
+为验证上述计算方法的可行性，通过搭建航空渐开线花键转子试验台来对计算结果进行标定和验证。渐开线花键转子试验台如
+图3
+所示，主要由驱动系统、航空渐开线花键、转子、轴承、减速器、磁粉制动器和测试系统组成。其中，驱动系统由伺服电机和控制器组成，电机与转子由渐开线花键连接，转子由两个滚动轴承和轴承座支撑，轴承座安装在轴承调节导轨上，转子与磁粉制动器之间通过减速器和联轴器连接。该试验台可模拟旋转机械在升降速瞬态过程和稳态运行工况下的振动状态。同时，可以自由配置振动、转速、位移等机械参数的传感器，用以分析多种常见的旋转机械故障特征。
+图
+3
+渐开线花键转子试验台
+Fig.
+3
+Involute spline rotor test rig
+渐开线花键轴不对中度的设置是通过调节两个轴承座上的不对中旋钮而实现的。本试验针对上述三种不对中配合（
+e
+为0.01 mm/0.03 mm/0.05mm）下的运行状态进行测试。电机转速设置为1 200 r/min，负载扭矩设置为2 500 N·m，振动信号采样频率设置为8 192 Hz。
+图4
+展示了三种轴不对中条件下的花键磨损情况。从花键外观来看，三种条件下的区别不是很明显。从齿面局部磨损来看，轴不对中度为0.01 mm时齿面磨损相对轻微；而当轴不对中度升高至0.03 mm时，齿面磨损的均匀度开始降低；当轴不对中度为0.05 mm时，可以清晰地看到分布于齿面的磨损沟壑，这在一定程度上验证了轴不对中度会加剧齿面的磨损。为进一步量化轴不对中度对齿面磨损的影响，分别提取了不同配合误差下花键副的振动信号。
+图
+4
+花键全局磨损及局部磨损放大图
+Fig.
+4
+Global wear of spline under different misalignment conditions and its local wear magnified views
+渐开线花键三种轴不对中条件下的振动加速度信号如
+图5~7
+所示。由
+图5
+可知，渐开线花键在轴不对中度为0.01 mm时，振动加速度信号时域波形幅值较大，并伴随一定的冲击现象。在频域图中，整体频域幅值较低，并出现320 Hz幅值。在包络谱图中，整体幅值有所增加，4、5阶倍频的出现亦表明轴不对中引起了花键传动系统的非线性振动。
+图
+5
+渐开线花键轴不对中度为0.01 mm配合下振动加速度信号
+Fig.
+5
+Vibration acceleration signals of involute spline shaft under 0.01 mm misalignment
+由
+图6
+可知，渐开线花键在轴不对中度为0.03 mm时，振动加速度信号时域波形幅值进一步增大，冲击现象显著加重。在频域图中，整体频域幅值有所增大，尤其以320 Hz幅值的增加更为明显。在包络谱图中，整体幅值有所增加，并且出现高阶（6~9阶）倍频。
+图
+6
+渐开线花键轴不对中度为0.03 mm配合下振动加速度信号
+Fig.
+6
+Vibration acceleration signals of involute spline shaft under 0.03 mm misalignment
+由
+图7
+可知，渐开线花键在轴不对中度为0.05 mm时，振动加速度信号时域波形幅值显著增大，冲击现象非常明显。在频域图中，整体频域幅值进一步增大，320 Hz幅值增加程度和在频谱中的占比均有所上升。在包络谱图中，整体幅值有所增加，尤其2倍频幅值增加明显。
+图
+7
+渐开线花键轴不对中度为0.05 mm配合下振动加速度信号
+Fig.
+7
+Vibration acceleration signals of involute spline shaft under 0.05 mm misalignment
+通过提取同等轴不对中条件下花键加速度信号幅值（均方根值、320 Hz幅值以及2倍频幅值）的仿真计算结果，并与上述试验结果进行对比（见
+表3
+）。由
+表3
+可知，随着渐开线花键轴不对中度值的增大，不同信号幅值的试验值和仿真值均呈现增大的趋势，这表明计算方法的合理性；同时，通过对比各种幅值参数的试验-仿真误差，可以看到误差值均控制在5%以下，这也验证了本文所采用的计算方法的精准性。
+表
+3
+花键不对中配合下加速度信号幅值试验-仿真对比
+Tab.
+3
+Comparison of acceleration signal amplitudes between experiment and simulation under spline misalignment conditions
+2.3 配合参数-磨损的灰度关联分析
+为探究不同配合参数对花键副的磨损影响，本文通过灰色关联算法
+[
+56
+]
+建立配合参数
+e
+、
+β
+和
+d
+与齿面磨损量之间的定量关系，为明晰配合参数对花键磨损行为的影响机制提供依据。在灰色关联算法中，称自变量为子序列、因变量为母序列，各序列所对应的参数个数称为序列的维度，对应的子序列矩阵和母序列矩阵可表示为：
+（7）
+式中，
+X
+表示子序列矩阵，子序列数为
+n
+，
+Y
+表示母序列矩阵，母序列数为
+m
+，子序列和母序列的维度均为
+l
+。
+（8）
+式中，
+x
+ij
+定义为子序列第
+i
+行的第
+j
+维参数，
+y
+uv
+定义为母序列第
+u
+行的第
+v
+维参数。为去除参数量纲对分析结果的影响，需对参数进行去量纲化处理，使其统一到近似的范围以便分析。
+（9）
+式中，
+X
+(
+i
+)′和
+Y
+(
+u
+)′为去量纲化后的子序列和母序列。基于去量纲序列可以求得母序列
+Y
+(
+u
+)′关于子序列
+X
+(
+i
+)′（
+i
+=1,···,
+n
+）的绝对值矩阵
+A
+u
+为：
+（10）
+令
+A
+u
+_max
+=max{
+A
+u
+}，
+A
+u
+_min
+=min{
+A
+u
+}，则灰色关联矩阵可以表示为
+B
+ui
+：
+B
+u
+i
+=
+A
+u
+_min
++
+η
+A
+u
+_min
+A
+u
++
+η
+A
+u
+_max
+（11）
+式中，
+η
+为控制区分度的分辨系数，本文取值为0.5。那么，母序列
+Y
+(
+u
+)关于子序列
+X
+(
+i
+)(
+i
+=1,···,
+n
+)的灰色关联度为：
+ζ
+u
+=
+∑
+i
+=
+1
+m
+B
+u
+i
+m
+（12）
+那么，母序列矩阵
+Y
+关于子序列矩阵
+X
+的灰色关联矩阵可表述为：
+ζ
+=
+[
+ζ
+1
+,
+ζ
+2
+,
+⋯
+,
+ζ
+u
+,
+⋯
+,
+ζ
+m
+]
+（13）
+本研究中，子序列矩阵为
+X
+和母序列矩阵为
+Y
+分别表示为：
+（14）
+式中，齿面位置
+u
+由轴向位置
+x
+/
+L
+和齿高位置
+y
+/
+a
+定义，具体如
+图8
+所示。
+x
+ij
+和
+y
+uv
+所对应的下标
+i
+、
+j
+、
+u
+及
+v
+的取值如
+表4
+所示。
+图
+8
+下标
+u
+取值示意图
+Fig.
+8
+Schematic diagram of subscript
+u
+表
+4
+子序列与母序列下标定义
+Tab.
+4
+Definitions of subscripts for subsequences and parent sequences
+3 结果分析
+图9
+为对中配合情况下，16个键齿齿面在
+x
+/
+L
+=0、
+x
+/
+L
+=0.5以及
+x
+/
+L
+=1截面沿周向的接触压力分布。当
+x
+/
+L
+=0或1时，各键齿的最大接触压力均在113 MPa左右；当
+x
+/
+L
+=0.5时，各循环最大接触压力在106 MPa上下浮动。这说明在对中配合下，各键齿承担的载荷的波动较小，花键副具有较高的均匀稳定性。
+图
+9
+对中配合中不同轴向截面的周向接触压力分布
+Fig.
+9
+Circumferential contact pressure distribution at different axial cross-sections under aligned condition
+3.1 轴不对中分析
+图 10
+为轴不对中配合下，齿面在
+x
+/
+L
+=0.5端面的最大接触压力分布。相较于对中配合，各键齿间的接触压力波动幅度较大，且波动幅度随轴不对中度
+e
+的增大而增大。当
+e
+=0.01 mm时，各齿面的最大接触压力变化相对较为平缓，波动幅值为414 MPa；当
+e
+=0.03 mm时，对应的波动幅值为1 153 MPa；当
+e
+=0.05 mm时，波动幅值为1 963 MPa。由于轴不对中矢量指向外花键局部坐标系
+y
+1
+轴正向，故最大接触压力出现在1号齿，而最小接触压力则在与1号齿对立的9号齿附近，9~10号齿最大接触压力几乎为零，这表明轴不对中配合下，齿间载荷分布极不均匀。
+图
+10
+轴不对中配合下花键各齿面最大接触压力
+Fig.
+10
+Maximum contact stress on each tooth surface of spline under shaft misalignment
+图11
+为轴不对中配合下1号齿面接触压力分布。整体而言，齿面接触压力沿轴线方向呈“弧顶”形分布，键齿中间接触压力大而两端面较小，齿顶接触压力大而齿底较小，齿面接触压力的波动幅值随轴不对中量的增大而增大。沿轴向方向：当
+y
+/
+a
+=0时，
+e
+=0.03 mm和
+e
+=0.05 mm对应的最大接触压力较
+e
+=0.01 mm分别高出213.99%和422.21%；当
+y
+/
+a
+=0.5时，
+e
+=0.03 mm和
+e
+=0.05 mm的最大接触压力较
+e
+=0.01 mm分别高出135.86%和286.06%；当
+y
+/
+a
+=1时，
+e
+=0.03 mm和
+e
+=0.05 mm的最大接触压力较
+e
+=0.01 mm则分别高出253.00%和513.38%。沿齿高方向：当
+x
+/
+L
+=0.5且
+e
+=0.01 mm时，
+y
+/
+a
+=0处的接触压力与
+y
+/
+a
+=0.5处大致相同，而比
+y
+/
+a
+=1处略小13.77%；当
+x
+/
+L
+=0.5且
+e
+=0.03 mm时，
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处的接触压力比
+y
+/
+a
+=0处分别高出24.73%和70.28%；当
+x
+/
+L
+=0.5且
+e
+=0.05
+mm
+时，
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处的接触压力则比
+y
+/
+a
+=0处分别高出26.73%和80.76%。
+图
+11
+轴不对中配合下1号齿面接触压力分布
+Fig.
+11
+Contact stress distribution on tooth surface No.1 under shaft misalignment
+图 12
+（a）为轴不对中配合下 1 号齿面的滑移分布。整体而言，齿面滑移沿轴线方向呈“浴盆”形，滑移处于微米量级，最大滑移为8.76 μm。键齿两端面的滑移剧烈而中间相对轻微，键齿底相对齿顶具有更大的滑移，且滑移随偏移量的增大而增大。基于 Archard 磨损理论，可通过齿面接触压力和滑移分布求得齿面磨损分布。通过对齿面磨损分布进行归一化处理，可得到如
+图 12
+（b）所示的标准齿面磨损分布图。不难看出，齿面在
+x
+/
+L
+取0~0.1和
+x
+/
+L
+取0.9~1 时（尤其是键齿端面）的磨损最为剧烈，而在
+x
+/
+L
+=0.1~0.9 区间的磨损相对平稳且处于相对较低的水平。整体而言，
+e
+=0.03 mm 和
+e
+=0.05 mm 的相对磨损量远高于
+e
+=0.01 mm。当
+x
+/
+L
+=0时，
+e
+=0.05 mm 在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5 和
+y
+/
+a
+=1 处的相对磨损量比
+e
+=0.03 mm 分别高出188.21%、180.11%和157.67%。这说明在轴不对中配合下，偏移与磨损量之间并不是简单的线性关系。当偏移量高于一定值时，磨损量会急剧上升，进而导致齿面快速失效，这对花键副装配及养护具有一定的启示意义。
+图
+12
+轴不对中配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+12
+Slip distribution and relative wear distribution on tooth surface No. 1 under shaft misalignment
+3.2 角向偏移分析
+图13
+为角向偏心配合下齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力分布。同样，相较于对中配合，键齿间的接触压力也存在较大的波动，且波动的幅值随着角向偏角
+β
+的增大而增大。当
+β
+=0.01°时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力变化较为平缓，对应的波动幅值分别为60.69 MPa和58.52 MPa；当
+β
+=0.05°时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力波动幅值分别为199.06 MPa和197.25 MPa；当
+β
+=0.1°时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力波动幅值分别为360.02 MPa和359.50 MPa。在
+x
+/
+L
+=0端面，最大接触压力分布在4号齿和14号齿，而最小接触压力则出现在8号齿和9号齿；在
+x
+/
+L
+=1端面，最大接触压力分布在6号齿和11号齿，而最小接触压力则出现在1号齿和16号齿。从各键齿的接触压力分布来看，
+x
+/
+L
+=0和
+x
+/
+L
+=1端面上键齿受力分布呈现以
+o
+−
+x
+2
+y
+2
+为基准面的反对称关系。
+图
+13
+角向偏心配合下花键各齿面最大接触压力
+Fig.
+13
+Maximum contact stress on each tooth surface of spline under angular eccentricity
+图 14
+为角向偏心配合下1号齿面接触压力分布。接触压力峰值出现在
+x
+/
+L
+=0.1处，角向偏角越大，接触压力峰值越高，接触压力沿轴线衰减的速率也越高。沿轴向方向：当
+y
+/
+a
+=0时，齿面接触压力以
+x
+/
+L
+=0.5截面呈反对称分布，
+β
+=0.05°和
+β
+=0.1°的最大接触压力较
+β
+=0.01°分别高出66.93%和147.13%；当
+y
+/
+a
+=0.5时，
+β
+=0.05°和
+β
+=0.1°的最大接触压力较
+β
+=0.01°分别高出426.75%和992.80%，且接触压力均在
+x
+/
+L
+=0.5处衰减至近乎零；当
+y
+/
+a
+=1时，
+β
+=0.05°和
+β
+=0.1°的最大接触压力远高于
+β
+=0.01°，且接触压力均在
+x
+/
+L
+=0.4处衰减至近乎零。沿齿高方向：一方面，
+β
+=0.1°在
+y
+/
+a
+=0与
+y
+/
+a
+=0.5处的最大齿面接触压力均在250 MPa左右，略小于
+y
+/
+a
+=1对应的310 MPa；另一方面，齿面接触压力沿轴线衰减的速率由齿底向齿顶逐渐增大，
+β
+=0.1°在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5及
+y
+/
+a
+=1的接触压力衰减至近乎零所对应的位置分别为
+x
+/
+L
+=0.68、
+x
+/
+L
+=0.55和
+x
+/
+L
+=0.45，这导致齿面有效受力区间逐渐减小。
+图
+14
+角向偏心配合下1号齿面接触压力分布
+Fig.
+14
+Contact stress distribution on tooth surface No.1 under angular eccentricity
+图15
+（a）为角向偏心配合下1号齿面的滑移分布。
+y
+/
+a
+=0.5或1时，齿面滑移沿轴线逐渐减小；
+y
+/
+a
+=0时，齿面滑移沿轴线先减小再增大，随后迅速减小至近乎零，对应的最大滑移为1.71 μm。整体而言，齿面在
+x
+/
+L
+=0端面的滑移较为剧烈，而在
+x
+/
+L
+=1端面附近几乎为零，齿底相对齿顶具有更大的滑移，且滑移量随角向偏角的增大而增大。
+图 15
+（b）为角向偏心配合下的标准齿面磨损分布。齿面在
+x
+/
+L
+=0端面磨损最剧烈，并沿轴向逐渐减缓，在
+x
+/
+L
+=0.5之后几乎为零，这很好地解释了
+x
+/
+L
+=0和
+x
+/
+L
+=1端面上的受力分布以
+o
+−
+x
+2
+y
+2
+为基准面呈反对称关系的现象。整体而言，
+β
+=0.05°和
+β
+=0.1°的相对磨损量远高于
+β
+=0.01°。当
+x
+/
+L
+=0时，
+β
+=0.1°在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处的相对磨损量比
+β
+=0.05°分别高出157.17%、232.58%和219.09%。这说明在角向偏心配合下，偏移角与磨损的关系同样也不遵循线性关系。随着偏移角的逐渐增大，磨损量会以数量级上升，导致靠近端面的键齿齿面的快速失效。
+图
+15
+角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+15
+Slip distribution and relative wear distribution on tooth surface No.1 under angular eccentricity
+3.3 不对称角向偏移分析
+图 16
+为不对称角向偏心（
+β
+=0.05°）配合下齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力分布。相较于角向偏心配合（
+d
+=0 mm），不对称角向偏心配合下的各齿面接触压力波动幅度略大，并随轴向偏量
+d
+的增大而增大。当
+d
+=0.1 mm时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力波动幅值分别为200.90 MPa和195.39 MPa；当
+d
+=0.5 mm时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力波动幅值分别为208.26 MPa和187.96 MPa；当
+d
+=1 mm时，各齿面在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面的最大接触压力波动幅值分别为217.49 MPa和178.77 MPa。在
+x
+/
+L
+=0端面，最大接触压力分布在4号齿和14号齿，最小接触压力则出现在8号齿和9号齿；在
+x
+/
+L
+=1端面，最大接触压力分布在6号齿和11号齿，而最小接触压力则出现在1号齿和16号齿，这与角向偏心配合下的情况大致相同。
+图
+16
+不对称角向偏心配合下花键各齿面最大接触压力
+Fig.
+16
+Maximum contact stress on each tooth surface of spline under asymmetric angular eccentricity
+图17
+为不对称角向偏心配合下，1号齿面接触压力分布。相较于角向偏心配合，不对称角向偏心配合下的接触压力峰值位置发生了偏移且沿齿高方向变化。轴向偏量越大，接触压力峰值越高。当
+d
+=1 mm，峰值在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5和
+y
+/
+a
+=1出现的位置分别为
+x
+/
+L
+=0.09、
+x
+/
+L
+=0.06和
+x
+/
+L
+=0.04，对应的峰值分别为179.23 MPa、133.86 MPa和155.44 MPa。沿轴向方向：齿面接触压力分布趋势与
+β
+=0.05°时的角向偏心配合相同。不同轴向偏量下齿面接触压力沿轴线衰减的速率几乎相同，但接触压力衰减至近乎零的位置随轴向偏量的增大而向
+x
+/
+L
+=1端面偏移。当
+y
+/
+a
+=0时，
+d
+=0.5 mm和
+d
+=1 mm的最大接触压力较
+d
+=0.1 mm分别高出3.10%和6.95%；当
+y
+/
+a
+=0.5时，
+d
+=0.5 mm和
+d
+=1 mm的最大接触压力较
+d
+=0.1 mm分别高出5.87%和13.31%；当
+y
+/
+a
+=1时，
+d
+=0.5 mm和
+d
+=1 mm的最大接触压力较
+d
+=0.1 mm分别高出7.78%和17.54%。沿齿高方向：一方面，当
+d
+=1 mm，在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处所对应的最大接触压力依次为179.23 MPa、133.86 MPa和154.44 MPa；另一方面，齿面接触压力沿轴线衰减的速率由齿底向齿顶逐渐增大，当
+d
+=0.1 mm时，接触压力在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处衰减至近乎零的位置分别
+x
+/
+L
+=0.88、
+x
+/
+L
+=0.64和
+x
+/
+L
+=0.43。
+图
+17
+不对称角向偏心配合下1号齿面接触压力分布
+Fig.
+17
+Contact stress distribution on tooth surface No.1 under asymmetric angular eccentricity
+图 18
+（a）为不对称角向偏心配合下1号齿面的滑移分布。
+y
+/
+a
+=0.5或1时，齿面滑移沿轴线方向逐渐减小；
+y
+/
+a
+=0时，齿面滑移沿轴线先减小再增大，随后迅速减小至近乎零，最大滑移为1.17 μm。键齿在
+x
+/
+L
+=0端面的滑移较为剧烈，而在
+x
+/
+L
+=1端面附近几乎为零，齿底相对齿顶具有更大的滑移，滑移随轴向偏移量的增大而增大。
+图18
+（b）为不对称角向偏心配合下的标准齿面磨损分布。一方面，齿面在
+x
+/
+L
+=0端面磨损最剧烈，且沿轴向逐渐减缓。另一方面，齿面磨损由齿顶向齿底逐渐沿轴向扩展，当
+d
+=1 mm时，相对磨损量在
+y
+/
+a
+=0、
+y
+/
+a
+=0.5和
+y
+/
+a
+=1处衰减至近乎零的位置分别为
+x
+/
+L
+=0.95、
+x
+/
+L
+=0.55和
+x
+/
+L
+=0.45，这与角向偏心配合存在显著的区别。整体而言，相对磨损量与轴向偏移量呈线性关系。当
+x
+/
+L
+=0时，
+d
+=0.5 mm 和
+d
+=1 mm在
+y
+/
+a
+=0时的相对磨损量比
+d
+=0.1 mm分别高出6.73%和15.20%，在
+y
+/
+a
+=0.5时的相对磨损量分别高出9.39%和21.48%，在
+y
+/
+a
+=1时的相对磨损量分别高出9.93%和22.64%。这说明在不对称角向偏心配合下，轴向偏移的增大不会造成磨损量的急剧上升。但是，轴向偏移的增大会加剧齿面磨损的不均匀性，导致齿面在特定区域的集中磨损，从而间接加快了齿面的失效。
+图
+18
+不对称角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+18
+Slip distribution and relative wear distribution on tooth surface No.1 under asymmetric angular eccentricity
+3.4 配合参数-磨损灰度关联分析
+图19
+为基于灰色关联算法所求得的配合参数
+e
+、
+β
+和
+d
+与1号键齿齿面各位置磨损量的关联度。整体而言，轴不对中度
+e
+与齿面各位置磨损量的关联度最大，而后是轴向偏量
+d
+和角向偏量
+β
+。沿轴向方向：可以看到，
+x
+/
+L
+=0.5时，轴不对中度
+e
+与三个齿面位置磨损量的关联度均保持在0.9以上，略大于
+x
+/
+L
+=0和
+x
+/
+L
+=1所对应的值。这是由于键齿端面处于轮廓界面交界处，较大的集中应力参与了磨损过程，因而降低了轴不对中度
+e
+与齿面磨损量的关联度，但花键端面的绝对磨损值远高于齿面中间部分。与之相反，角向偏量
+β
+和轴向偏量
+d
+与齿面磨损量在
+x
+/
+L
+=0.5截面的关联度则最小。在角向偏移过程中，花键偏心轴处于
+x
+/
+L
+=0.5截面，这意味着齿面在
+x
+/
+L
+=0.5截面上的接触关系保持不变，而在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面则发生剧烈变化，进而导致磨损行为的变化，这很好地解释了角向偏量
+β
+与齿面磨损的关联度在
+x
+/
+L
+=0.5处偏低而在
+x
+/
+L
+=0和
+x
+/
+L
+=1处趋高的现象。在轴向偏量
+d
+的作用下，花键偏心轴偏离
+x
+/
+L
+=0.5截面，使角向偏心呈现不对称状态，进而改变了齿面在
+x
+/
+L
+=0.5截面上的接触关系和磨损行为，故轴向偏量
+d
+在
+x
+/
+L
+=0.5截面上与磨损量的关联度比角向偏量
+β
+要高。相应地，在
+x
+/
+L
+=0和
+x
+/
+L
+=1端面，由于轴向偏量
+d
+的作用，齿面接触磨损行为产生了更复杂的变化，轴向偏量
+d
+在
+x
+/
+L
+=0和
+x
+/
+L
+=1截面上与磨损量的关联度也比角向偏量
+β
+高。沿齿高方向：在
+x
+/
+L
+=0和
+x
+/
+L
+=1截面上，角向偏量
+β
+和轴向偏量
+d
+与磨损量的关联度由齿底向齿顶呈升高趋势，而轴不对中度
+e
+与磨损的关联度由齿底向齿顶降低；在
+x
+/
+L
+=0.5截面上，
+β
+和
+d
+与磨损量的最大关联度出现在齿中位置，而后是齿底，最小关联度则对应齿顶位置。相反，轴不对中度
+e
+与磨损的最大关联度出现在齿顶位置，而后是齿底，最小关联度则对应齿中位置。综合以上分析，可以看到轴不对中度
+e
+与齿面磨损的关联度最大，因此，在花键制造装配过程中，首先，应严格把控花键轮廓尺寸、减小轴不对中误差，从而最大限度地减小齿面的磨损。其次，应避免角向偏心配合的不对称度，降低齿面由于不对称角向偏心带来的不均匀磨损与失效。
+图
+19
+配合参数影响因子关联度
+Fig.
+19
+Correlation degrees of influencing factors of misalignment parameters
+3.5 不同配合条件下花键疲劳寿命预测
+基于Miner准则，可以计算不同配合状态下渐开线花键齿面各点的疲劳寿命，并实现对齿面危险点的定位。
+表5
+列出了不同配合参数下渐开线花键的失效位置和疲劳寿命。从失效位置上来看，失效点绝大部分集中于花键的端面和齿底位置。从疲劳寿命分布来看，其疲劳寿命随配合误差的增大而显著降低。当轴不对中度从0.01 mm提高至0.03 mm时，花键疲劳寿命的下降率为3.26×10
+8
+循环/mm，低于轴不对中度从0.03 mm增大至0.05 mm时所对应的4.09×10
+8
+循环/mm；当角向偏心从0.01°增大至0.05°时，疲劳寿命的下降率为5.2×10
+7
+循环/（°），低于角向偏心从0.05°提高至0.1°时所对应的9.92×10
+7
+循环/（°）；当轴向偏量从0.1 mm增大至0.5 mm时，疲劳寿命的下降率为2.47×10
+6
+循环/mm，低于轴向偏移从0.5 mm增大至1 mm所对应的6.76×10
+5
+循环/mm。因此，可以看到，随着配合误差的增大，疲劳寿命的下降率也随之增大，花键疲劳寿命急剧下降，加速了花键的疲劳失效。
+表
+5
+花键副寿命预估
+Tab.
+5
+Life prediction of the spline pair
+4 结论
+1）轴不对中配合下键齿中部的接触压力高于两端面；角向偏角配合下键齿端面的接触压力分布以
+o
+−
+x
+2
+y
+2
+为基准面呈反对称关系；不对称角向偏心配合下齿面接触压力在
+x
+/
+L
+=0.1附近出现峰值，且峰值位置沿齿顶方向往
+x
+/
+L
+=0端面偏移。
+2）轴不对中配合下齿面磨损整体呈“浴盆”形分布。角向偏心配合下齿面磨损由
+x
+/
+L
+=0端面沿轴向减缓，至
+x
+/
+L
+=0.5之后几乎无磨损。不对称角向偏心配合下齿面磨损由齿顶向齿底沿轴向逐渐扩展至整个齿面。
+3）轴不对中度
+e
+与齿面磨损量关联度最大，关联度均在0.85以上；当
+x
+/
+L
+=0.5时，轴向偏量
+d
+与磨损量的关联度平均比角向偏量
+β
+高约0.1。
+4）花键的失效点集中于键齿端面和底部，花键疲劳寿命的下降速率随配合误差的增大而增大，这极大地加速了花键的疲劳失效。
+图
+1
+渐开线花键副三维模型
+Fig.
+1
+Three-dimensional model of involute spline pairs
+下载:
+全尺寸图片
+图
+2
+不同配合关系的变换过程示意图
+Fig.
+2
+Schematic diagram of transformation process under different misalignment conditions
+下载:
+全尺寸图片
+图
+3
+渐开线花键转子试验台
+Fig.
+3
+Involute spline rotor test rig
+下载:
+全尺寸图片
+图
+4
+花键全局磨损及局部磨损放大图
+Fig.
+4
+Global wear of spline under different misalignment conditions and its local wear magnified views
+下载:
+全尺寸图片
+图
+5
+渐开线花键轴不对中度为0.01 mm配合下振动加速度信号
+Fig.
+5
+Vibration acceleration signals of involute spline shaft under 0.01 mm misalignment
+下载:
+全尺寸图片
+图
+6
+渐开线花键轴不对中度为0.03 mm配合下振动加速度信号
+Fig.
+6
+Vibration acceleration signals of involute spline shaft under 0.03 mm misalignment
+下载:
+全尺寸图片
+图
+7
+渐开线花键轴不对中度为0.05 mm配合下振动加速度信号
+Fig.
+7
+Vibration acceleration signals of involute spline shaft under 0.05 mm misalignment
+下载:
+全尺寸图片
+图
+8
+下标
+u
+取值示意图
+Fig.
+8
+Schematic diagram of subscript
+u
+下载:
+全尺寸图片
+图
+9
+对中配合中不同轴向截面的周向接触压力分布
+Fig.
+9
+Circumferential contact pressure distribution at different axial cross-sections under aligned condition
+下载:
+全尺寸图片
+图
+10
+轴不对中配合下花键各齿面最大接触压力
+Fig.
+10
+Maximum contact stress on each tooth surface of spline under shaft misalignment
+下载:
+全尺寸图片
+图
+11
+轴不对中配合下1号齿面接触压力分布
+Fig.
+11
+Contact stress distribution on tooth surface No.1 under shaft misalignment
+下载:
+全尺寸图片
+图
+12
+轴不对中配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+12
+Slip distribution and relative wear distribution on tooth surface No. 1 under shaft misalignment
+下载:
+全尺寸图片
+图
+13
+角向偏心配合下花键各齿面最大接触压力
+Fig.
+13
+Maximum contact stress on each tooth surface of spline under angular eccentricity
+下载:
+全尺寸图片
+图
+14
+角向偏心配合下1号齿面接触压力分布
+Fig.
+14
+Contact stress distribution on tooth surface No.1 under angular eccentricity
+下载:
+全尺寸图片
+图
+15
+角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+15
+Slip distribution and relative wear distribution on tooth surface No.1 under angular eccentricity
+下载:
+全尺寸图片
+图
+16
+不对称角向偏心配合下花键各齿面最大接触压力
+Fig.
+16
+Maximum contact stress on each tooth surface of spline under asymmetric angular eccentricity
+下载:
+全尺寸图片
+图
+17
+不对称角向偏心配合下1号齿面接触压力分布
+Fig.
+17
+Contact stress distribution on tooth surface No.1 under asymmetric angular eccentricity
+下载:
+全尺寸图片
+图
+18
+不对称角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+18
+Slip distribution and relative wear distribution on tooth surface No.1 under asymmetric angular eccentricity
+下载:
+全尺寸图片
+图
+19
+配合参数影响因子关联度
+Fig.
+19
+Correlation degrees of influencing factors of misalignment parameters
+下载:
+全尺寸图片
+表
+1
+渐开线花键副的基本参数
+Tab.
+1
+Basic parameters of involute spline pairs
+下载:
+全尺寸图片
+表
+2
+渐开线花键副的基本参数
+Tab.
+2
+Basic parameters of the involute spline pair
+下载:
+全尺寸图片
+表
+3
+花键不对中配合下加速度信号幅值试验-仿真对比
+Tab.
+3
+Comparison of acceleration signal amplitudes between experiment and simulation under spline misalignment conditions
+下载:
+全尺寸图片
+表
+4
+子序列与母序列下标定义
+Tab.
+4
+Definitions of subscripts for subsequences and parent sequences
+下载:
+全尺寸图片
+表
+5
+花键副寿命预估
+Tab.
+5
+Life prediction of the spline pair
+下载:
+全尺寸图片
+图
+1
+渐开线花键副三维模型
+Fig.
+1
+Three-dimensional model of involute spline pairs
+图
+2
+不同配合关系的变换过程示意图
+Fig.
+2
+Schematic diagram of transformation process under different misalignment conditions
+图
+3
+渐开线花键转子试验台
+Fig.
+3
+Involute spline rotor test rig
+图
+4
+花键全局磨损及局部磨损放大图
+Fig.
+4
+Global wear of spline under different misalignment conditions and its local wear magnified views
+图
+5
+渐开线花键轴不对中度为0.01 mm配合下振动加速度信号
+Fig.
+5
+Vibration acceleration signals of involute spline shaft under 0.01 mm misalignment
+图
+6
+渐开线花键轴不对中度为0.03 mm配合下振动加速度信号
+Fig.
+6
+Vibration acceleration signals of involute spline shaft under 0.03 mm misalignment
+图
+7
+渐开线花键轴不对中度为0.05 mm配合下振动加速度信号
+Fig.
+7
+Vibration acceleration signals of involute spline shaft under 0.05 mm misalignment
+图
+8
+下标
+u
+取值示意图
+Fig.
+8
+Schematic diagram of subscript
+u
+图
+9
+对中配合中不同轴向截面的周向接触压力分布
+Fig.
+9
+Circumferential contact pressure distribution at different axial cross-sections under aligned condition
+图
+10
+轴不对中配合下花键各齿面最大接触压力
+Fig.
+10
+Maximum contact stress on each tooth surface of spline under shaft misalignment
+图
+11
+轴不对中配合下1号齿面接触压力分布
+Fig.
+11
+Contact stress distribution on tooth surface No.1 under shaft misalignment
+图
+12
+轴不对中配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+12
+Slip distribution and relative wear distribution on tooth surface No. 1 under shaft misalignment
+图
+13
+角向偏心配合下花键各齿面最大接触压力
+Fig.
+13
+Maximum contact stress on each tooth surface of spline under angular eccentricity
+图
+14
+角向偏心配合下1号齿面接触压力分布
+Fig.
+14
+Contact stress distribution on tooth surface No.1 under angular eccentricity
+图
+15
+角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+15
+Slip distribution and relative wear distribution on tooth surface No.1 under angular eccentricity
+图
+16
+不对称角向偏心配合下花键各齿面最大接触压力
+Fig.
+16
+Maximum contact stress on each tooth surface of spline under asymmetric angular eccentricity
+图
+17
+不对称角向偏心配合下1号齿面接触压力分布
+Fig.
+17
+Contact stress distribution on tooth surface No.1 under asymmetric angular eccentricity
+图
+18
+不对称角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+18
+Slip distribution and relative wear distribution on tooth surface No.1 under asymmetric angular eccentricity
+图
+19
+配合参数影响因子关联度
+Fig.
+19
+Correlation degrees of influencing factors of misalignment parameters
+表
+1
+渐开线花键副的基本参数
+Tab.
+1
+Basic parameters of involute spline pairs
+表
+2
+渐开线花键副的基本参数
+Tab.
+2
+Basic parameters of the involute spline pair
+表
+3
+花键不对中配合下加速度信号幅值试验-仿真对比
+Tab.
+3
+Comparison of acceleration signal amplitudes between experiment and simulation under spline misalignment conditions
+表
+4
+子序列与母序列下标定义
+Tab.
+4
+Definitions of subscripts for subsequences and parent sequences
+表
+5
+花键副寿命预估
+Tab.
+5
+Life prediction of the spline pair
+PDF下载
+XML下载
+导出引用
+引用提醒
+图(19)
+/
+表(5)
+手机扫码阅读
+引用本文
+侯凯鸿, 范政伟, 陈循, 等. 考虑配合误差的无人机渐开线花键磨损和疲劳分析[J]. 国防科技大学学报, 2026, 48(5): 251-266.
+复制
+Hou Kaihong, Fan Zhengwei, Chen Xun, et al. Wear and fatigue analysis of UAV involute spline couplings considering the fitting error[J]. Journal of National University of Defense Technology, 2026, 48(5): 251-266.
+Copy
+计量
+文章访问量:
+HTML全文浏览量:
+PDF下载量:
+被引次数:
+图
+1
+渐开线花键副三维模型
+Fig.
+1
+Three-dimensional model of involute spline pairs
+图
+2
+不同配合关系的变换过程示意图
+Fig.
+2
+Schematic diagram of transformation process under different misalignment conditions
+图
+3
+渐开线花键转子试验台
+Fig.
+3
+Involute spline rotor test rig
+图
+4
+花键全局磨损及局部磨损放大图
+Fig.
+4
+Global wear of spline under different misalignment conditions and its local wear magnified views
+图
+5
+渐开线花键轴不对中度为0.01 mm配合下振动加速度信号
+Fig.
+5
+Vibration acceleration signals of involute spline shaft under 0.01 mm misalignment
+图
+6
+渐开线花键轴不对中度为0.03 mm配合下振动加速度信号
+Fig.
+6
+Vibration acceleration signals of involute spline shaft under 0.03 mm misalignment
+图
+7
+渐开线花键轴不对中度为0.05 mm配合下振动加速度信号
+Fig.
+7
+Vibration acceleration signals of involute spline shaft under 0.05 mm misalignment
+图
+8
+下标
+u
+取值示意图
+Fig.
+8
+Schematic diagram of subscript
+u
+图
+9
+对中配合中不同轴向截面的周向接触压力分布
+Fig.
+9
+Circumferential contact pressure distribution at different axial cross-sections under aligned condition
+图
+10
+轴不对中配合下花键各齿面最大接触压力
+Fig.
+10
+Maximum contact stress on each tooth surface of spline under shaft misalignment
+图
+11
+轴不对中配合下1号齿面接触压力分布
+Fig.
+11
+Contact stress distribution on tooth surface No.1 under shaft misalignment
+图
+12
+轴不对中配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+12
+Slip distribution and relative wear distribution on tooth surface No. 1 under shaft misalignment
+图
+13
+角向偏心配合下花键各齿面最大接触压力
+Fig.
+13
+Maximum contact stress on each tooth surface of spline under angular eccentricity
+图
+14
+角向偏心配合下1号齿面接触压力分布
+Fig.
+14
+Contact stress distribution on tooth surface No.1 under angular eccentricity
+图
+15
+角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+15
+Slip distribution and relative wear distribution on tooth surface No.1 under angular eccentricity
+图
+16
+不对称角向偏心配合下花键各齿面最大接触压力
+Fig.
+16
+Maximum contact stress on each tooth surface of spline under asymmetric angular eccentricity
+图
+17
+不对称角向偏心配合下1号齿面接触压力分布
+Fig.
+17
+Contact stress distribution on tooth surface No.1 under asymmetric angular eccentricity
+图
+18
+不对称角向偏心配合下1号齿面的滑移分布和相对磨损分布
+Fig.
+18
+Slip distribution and relative wear distribution on tooth surface No.1 under asymmetric angular eccentricity
+图
+19
+配合参数影响因子关联度
+Fig.
+19
+Correlation degrees of influencing factors of misalignment parameters
+表
+1
+渐开线花键副的基本参数
+Tab.
+1
+Basic parameters of involute spline pairs
+表
+2
+渐开线花键副的基本参数
+Tab.
+2
+Basic parameters of the involute spline pair
+表
+3
+花键不对中配合下加速度信号幅值试验-仿真对比
+Tab.
+3
+Comparison of acceleration signal amplitudes between experiment and simulation under spline misalignment conditions
+表
+4
+子序列与母序列下标定义
+Tab.
+4
+Definitions of subscripts for subsequences and parent sequences
+表
+5
+花键副寿命预估
+Tab.
+5
+Life prediction of the spline pair
+沈海军. 无人机的发展与应用[J]. 科学新闻, 2023, 25(1): 42-45.
+Shen Haijun. The development and application of UAV [J]. Science News, 2023, 25(1): 42-45. (in Chinese)
+金钰, 谷全祥. 2023年国外军用无人机装备技术发展综述[J]. 战术导弹技术, 2024(1): 33-47.
+Jin Yu, Gu Quanxiang. Overview of the development of foreign military UAV systems and technology in 2023[J]. Tactical Missile Technology, 2024(1): 33-47. (in Chinese)
+薛德鑫, 单涛, 徐宁骏, 等. 军用作战无人机未来发展研究[J]. 指挥控制与仿真, 2022, 44(6): 1-6.
+Xue Dexin, Shan Tao, Xu Ningjun, et al. Research on the future development of military combat UAV[J]. Command Control &amp;amp; Simulation, 2022, 44(6): 1-6. (in Chinese)
+王俊凯. 植保无人机在现代农业生产中的应用分析[J]. 南方农机, 2024, 55(14): 29-34.
+Wang Junkai. Application analysis of plant protection UAV in modern agricultural production[J]. China Southern Agricultural Machinery, 2024, 55(14): 29-34. (in Chinese)
+胡义强, 杨骥, 荆文龙, 等. 基于无人机遥感的海岸带生态环境监测研究综述[J]. 测绘通报, 2022(6): 18-24.
+Hu Yiqiang, Yang Ji, Jing Wenlong, et al. Review of coastal ecological environment monitoring based on unmanned aerial vehicle remote sensing[J]. Bulletin of Surveying and Mapping, 2022(6): 18-24. (in Chinese)
+薛向珍. 航空渐开线花键副微动磨损机理及磨损量预估方法研究[D]. 西安: 西北工业大学, 2017.
+Xue Xiangzhen. Investigation on mechanism and prediction method of fretting wear in aero-engine involute spline coupling[D]. Xi′an: Northwestern Polytechnical University, 2017. (in Chinese)
+王永亮, 赵广, 孙绪聪, 等. 航空花键研究综述[J]. 航空制造技术, 2017(3): 91-100.
+Wang Yongliang, Zhao Guang, Sun Xucong, et al. Review on research of aviation spline[J]. Aeronautical Manufacturing Technology, 2017(3): 91-100. (in Chinese)
+周卫, 张志杰, 陈杰, 等. 一种盘式制动器中摩擦盘的花键齿的磨损检测方法: CN202211525211. 8[P]. 2023-01-13.
+Zhou Wei, Zhang Zhijie, Chen Jie, et al. A method for wear detection of friction disc spline teeth in disc brakes: CN202211525211. 8[P]. 2023-01-13. (in Chinese)
+Curà F, Mura A. Evaluation of the fretting wear damage on crowned splined couplings[J]. Procedia Structural Integrity, 2017, 5: 1393-1400.
+Qureshi W, Cura F, Mura A. Characterization of fretting wear experiments on spline couplings by principal component analysis[J]. Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology, 2017, 231(7): 860-868.
+欧阳可平, 汪永琴, 许鹏, 等. 一种直升机减速器齿轮内花键磨损量的检测方法: CN202211219680. 7[P]. 2022-11-29.
+Ouyang Keping, Wang Yongqin, Xu Peng, et al. A method for detecting wear of internal spline of helicopter reducer gear: CN202211219680. 7[P]. 2022-11-29. (in Chinese)
+郑维彤, 王三民, 颉晓欣, 等. 渐开线花键副微动磨损分析的能量耗散法[J]. 中国机械工程, 2017, 28(18): 2171-2176.
+Zheng Weitong, Wang Sanmin, Xie Xiaoxin, et al. Dissipated energy method for fretting wear analysis of involute splines[J]. China Mechanical Engineering, 2017, 28(18): 2171-2176. (in Chinese)
+薛向珍, 霍启新, 郑甲红, 等. 基于齿向修形的航空渐开线花键副抗微动磨损研究[J]. 中国机械工程, 2019, 30(20): 2447-2455, 2479.
+Xue Xiangzhen, Huo Qixin, Zheng Jiahong, et al. Investigation on improving fretting wears of aeroengine involute spline couplings based on tooth profile modification[J]. China Mechanical Engineering, 2019, 30(20): 2447-2455, 2479. (in Chinese)
+Zhao Qingyan, Yu Tianxiang, Pang Tianyang, et al. Spline wear life prediction considering multiple errors[J]. Engineering Failure Analysis, 2022, 131: 105804.
+Xue Xiangzhen, Huo Qixin, Hong Lin. Fretting wear-fatigue life prediction for aero-engine′s involute spline couplings based on Abaqus[J]. Journal of Aerospace Engineering, 2019, 32(6): 04019081.
+Xue Xiangzhen, Wang Sanmin, Li Bo. Modification methodology of fretting wear in involute spline[J]. Wear, 2016, 368/369: 435-444.
+赵广, 李盛翔, 郭梅, 等. 航空花键振动磨损预测与实验[J]. 航空动力学报, 2018, 33(12): 2958-2964.
+Zhao Guang, Li Shengxiang, Guo Mei, et al. Prediction and experiment of vibration wear of aviation spline[J]. Journal of Aerospace Power, 2018, 33(12): 2958-2964. (in Chinese)
+余媛媛, 胡玉梅, 戴兴梦, 等. 花键副微动磨损分析及参数优化[J]. 机械科学与技术, 2021, 40(6): 828-834.
+Yu Yuanyuan, Hu Yumei, Dai Xingmeng, et al. Fretting wear analysis and parameter optimization of spline pairs[J]. Mechanical Science and Technology for Aerospace Engineering, 2021, 40(6): 828-834. (in Chinese)
+董庆兵, 汪汉明, 何东, 等. 一种基于ABAQUS二次开发的花键磨损与疲劳寿命仿真方法: CN202111621879. 8[P]. 2022-06-17.
+Dong Qingbing, Wang Hanming, He Dong, et al. A method for simulating spline wear and fatigue life based on ABAQUS secondary development: CN202111621879. 8[P]. 2022-06-17. (in Chinese)
+薛向珍, 王三民, 袁茹. 渐开线花键副微动磨损疲劳寿命预估[J]. 哈尔滨工业大学学报, 2016, 48(1): 141-145.
+Xue Xiangzhen, Wang Sanmin, Yuan Ru. Fretting wear-fatigue predictions in a spline couplings[J]. Journal of Harbin Institute of Technology, 2016, 48(1): 141-145. (in Chinese)
+杜一煊. 渐开线花键的半解析法接触建模与分析[D]. 大连: 大连理工大学, 2022.
+Du Yixuan. Semi-analytical contact modeling and analysis of involute splines[D]. Dalian: Dalian University of Technology, 2022. (in Chinese)
+胡正根. 航空渐开线花键副微动损伤研究[D]. 南京: 南京航空航天大学, 2013.
+Hu Zhenggen. Research on fretting damage of aviation involute spline couplings[D]. Nanjing: Nanjing University of Aeronautics and Astronautics, 2013. (in Chinese)
+Xue Xiangzhen, Liu Jian, Jia Jipeng, et al. Prediction and experimental validation of aviation floating involute spline[J]. Lubricants, 2022, 10(10): 270.
+Zhang Fengtai, Liang Yilong, Wu Yuzhong, et al. Microstructure evolution of a drive shaft spline from an aero-engine fuel pump during fretting wear[J]. Materials Research Express, 2022, 9(4): 046513.
+Wu Yuzhong, Liang Yilong, Yin Cunhong, et al. Analysis of factors affecting the wear failure of an aeroengine spline pair and evolution mechanism of the tribolayer[J]. Engineering Failure Analysis, 2023, 146: 107113.
+王重阳. 航空花键接触与磨损特性研究[D]. 大连: 大连理工大学, 2021.
+Wang Chongyang. Research on contact and wear characteristics of aviation spline[D]. Dalian: Dalian University of Technology, 2021. (in Chinese)
+Ding J, McColl I R, Leen S B. The application of fretting wear modelling to a spline coupling[J]. Wear, 2007, 262(9/10): 1205-1216.
+孙绪聪. 航空花键振动磨损仿真与实验研究[D]. 大连: 大连理工大学, 2016.
+Sun Xucong. Simulation and experiment study on vibration and wear of aircraft spline[D]. Dalian: Dalian University of Technology, 2016. (in Chinese)
+Xue Xiangzhen, Jia Jipeng, Huo Qixin, et al. Experimental investigation and prediction method of fretting wear in rack-plane spline couplings[J]. Proceedings of the Institution of Mechanical Engineers, Part J: Journal of Engineering Tribology, 2021, 235(5): 1025-1037.
+Xue Xiangzhen, Wang Sanmin, Yu Jie, et al. Wear characteristics of the material specimen and method of predicting wear in floating spline couplings of aero-engine[J]. International Journal of Aerospace Engineering, 2017, 2017(1): 1859167.
+肖立, 徐颖强, 陈智勇, 等. 直升机浮动渐开线花键微动磨损影响因素分析[J]. 航空动力学报, 2021, 36(4): 751-766.
+Xiao Li, Xu Yingqiang, Chen Zhiyong, et al. Analysis of influencing factors of fretting wear with helicopter floating involute spline[J]. Journal of Aerospace Power, 2021, 36(4): 751-766. (in Chinese)
+谭援强, 蒋理宽, 姜胜强, 等. 渐开线花键副微动摩擦接触分析[J]. 机械工程学报, 2018, 54(7): 123-130.
+Tan Yuanqiang, Jiang Likuan, Jiang Shengqiang, et al. The fretting frictional contact analysis of involute spline coupling[J]. Journal of Mechanical Engineering, 2018, 54(7): 123-130. (in Chinese)
+高林峰, 冯冠华, 张思明, 等. 变速器输出轴花键磨损原因分析[J]. 商用汽车, 2022(7): 81-83.
+Gao Linfeng, Feng Guanhua, Zhang Siming, et al. Analysis on the reasons for spline wear of transmission output shaft[J]. Commercial Vehicle, 2022(7): 81-83. (in Chinese)
+丰雷, 冯健, 叶辉, 等. 某船用摩擦离合器油路密封对花键失效影响的仿真模拟研究[J]. 重庆理工大学学报(自然科学), 2022, 36(6): 149-155.
+Feng Lei, Feng Jian, Ye Hui, et al. Simulation research on the influence of oil seal of a marine friction clutch on spline failure[J]. Journal of Chongqing University of Technology (Natural Science), 2022, 36(6): 149-155. (in Chinese)
+唐钰婧, 孟俊杰, 夏富春. 润滑及表面处理对直升机减速器花键副磨损的影响分析[J]. 机械研究与应用, 2021, 34(1): 60-62.
+Tang Yujing, Meng Junjie, Xia Fuchun. Influence analysis of lubrication and surface treatment on the wear of helicopter reducer spline pair[J]. Mechanical Research &amp;amp; Application, 2021, 34(1): 60-62. (in Chinese)
+贾继鹏, 任工昌, 薛向珍. 航空浮动渐开线花键副轴向载荷分析[J]. 装备机械, 2021(4): 51-56, 77.
+Jia Jipeng, Ren Gongchang, Xue Xiangzhen. Analysis of axial load of aviation floating involute spline pair[J]. The Magazine on Equipment Machinery, 2021(4): 51-56, 77. (in Chinese)
+Xiao Li, Xu Yingqiang, Sun Xiewen, et al. Experimental investigation on the effect of misalignment on the wear failure for spline couplings[J]. Engineering Failure Analysis, 2022, 131: 105755.
+胡娟娟, 胡检发, 谭援强, 等. 渐开线花键副齿廓修形研究[J]. 机械强度, 2018, 40(1): 138-144.
+Hu Juanjuan, Hu Jianfa, Tan Yuanqiang, et al. Research on profile modification of involute spline coupling[J]. Journal of Mechanical Strength, 2018, 40(1): 138-144. (in Chinese)
+蒋理宽. 浮动渐开线花键副微动磨损研究[D]. 湘潭: 湘潭大学, 2018.
+Jiang Likuan. Research on fretting wear of floating involute spline coupling[D]. Xiangtan: Xiangtan University, 2018. (in Chinese)
+于司泰. 航空渐开线花键涂层抗微动磨损的仿真模拟[D]. 北京: 北京交通大学, 2021.
+Yu Sitai. Simulation of fretting wear resistance of aviation involute spline coatings[D]. Beijing: Beijing Jiaotong University, 2021. (in Chinese)
+Xue Xiangzhen, Liu Jian, Jia Jipeng, et al. Simulation and verification of involute spline tooth surface wear before and after carburizing based on energy dissipation method[J]. Machines, 2023, 11(1): 78.
+朱孝录, 胡炜, 薄文丽, 等. 花键过度磨损原因分析[J]. 失效分析与预防, 2020, 15(6): 388-392.
+Zhu Xiaolu, Hu Wei, Bo Wenli, et al. Cause analysis for excessive wear of splines[J]. Failure Analysis and Prevention, 2020, 15(6): 388-392. (in Chinese)
+Qureshi W, Cura F, Mura A. Experimental characterization of roughness parameters for fretting wear in spline couplings[J]. Meccanica, 2017, 52: 1975-1984.
+Xue Xiangzhen, Huo Qixin, Liu Jian. Nonlinear vibration characteristics of the involute spline coupling in aeroengine with the parallel misalignment[J]. International Journal of Aerospace Engineering, 2021, 2021(1): 6689442.
+肖立, 徐颖强, 陈智勇, 等. 浮动渐开线花键微动损伤及磨损疲劳预测[J]. 西北工业大学学报, 2022, 40(3): 549-559.
+Xiao Li, Xu Yingqiang, Chen Zhiyong, et al. Prediction of fretting damage and wear fatigue of floating involute spline couplings[J]. Journal of Northwestern Polytechnical University, 2022, 40(3): 549-559. (in Chinese)
+Qureshi W, Cura F, Mura A. Prediction of fretting wear in aero-engine spline couplings made of 42CrMo
+4
+[J]. Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science, 2017, 231(24): 4684-4692.
+霍启新. 考虑不对中的航空渐开线花键副非线性动态啮合力研究[D]. 西安: 陕西科技大学, 2020.
+Huo Qixin. Study on nonlinear dynamic meshing force of involute spline couplings in aero-engine with misalignment[D]. Xi′an: Shaanxi University of Science &amp;amp; Technology, 2020. (in Chinese)
+陈元. 轴向不对中和弯曲对航空渐开线花键副摩擦磨损特性影响研究[D]. 南京: 南京航空航天大学, 2015.
+Chen Yuan. Research on friction and wear characteristic of aviation involute spline couplings under axis deviation and bending stress[D]. Nanjing: Nanjing University of Aeronautics and Astronautics, 2015. (in Chinese)
+陈元, 朱如鹏, 靳广虎. 航空渐开线花键副齿面摩擦功分析[J]. 机械传动, 2015, 39(8): 119-121.
+Chen Yuan, Zhu Rupeng, Jin Guanghu. Analysis of tooth surface friction work of aviation involute spline pair[J]. Journal of Mechanical Transmission, 2015, 39(8): 119-121. (in Chinese)
+谭援强, 胡检发, 姜胜强, 等. 基于有限元法渐开线花键副不对中载荷分布研究[J]. 机械传动, 2016, 40(9): 110-113.
+Tan Yuanqiang, Hu Jianfa, Jiang Shengqiang, et al. Research of misaligned load distribution of involute spline pair based on finite element method[J]. Journal of Mechanical Transmission, 2016, 40(9): 110-113. (in Chinese)
+胡平果, 刘凯, 陈晓峰, 等. 渐开线花键副齿侧过盈配合分析与试验验证[J]. 振动、测试与诊断, 2022, 42(5): 1022-1028, 1041.
+Hu Pingguo, Liu Kai, Chen Xiaofeng, et al. Analysis and experimental verification of involute spline pair tooth flank interference fit[J]. Journal of Vibration, Measurement &amp;amp; Diagnosis, 2022, 42(5): 1022-1028, 1041. (in Chinese)
+Archard J F. Contact and rubbing of flat surfaces[J]. Journal of Applied Physics, 1953, 24(8): 981-988.
+Smith K N, Watson P, Topper T H. A stress-strain function for the fatigue of metals[J]. Journal of Materials, 1970, 5(4): 767-778.
+Fatemi A, Yang L. Cumulative fatigue damage and life prediction theories: a survey of the state of the art for homogeneous materials[J]. International Journal of Fatigue, 1998, 20(1): 9-34.
+陈壮, 董庆兵, 罗振涛, 等. 花键微动磨损和损伤累积的耦合机制及寿命预测[J]. 机械工程学报, 2023, 59(3): 133-143.
+Chen Zhuang, Dong Qingbing, Luo Zhentao, et al. Coupling mechanism of fretting wear and damage accumulation of spline couplings and service life prediction[J]. Journal of Mechanical Engineering, 2023, 59(3): 133-143. (in Chinese)
+谭学瑞, 邓聚龙. 灰色关联分析: 多因素统计分析新方法[J]. 统计研究, 1995(3): 46-48.
+Tan Xuerui, Deng Julong. Grey relational analysis: a new method of multi-factor statistical analysis[J]. Statistical Research, 1995(3): 46-48. (in Chinese)
+作者投稿
+投稿指南
+联系我们
+公众号
+返回顶部
+扫码关注
+官方微信
+您是今天第
+位访客
+总访问量：
+361020949
+电话：
+0731-87028030
+邮箱:journal@nudt.edu.cn
+地址：湖南省长沙市开福区德雅路109号
+邮政编码：410073
+备案号 
+：
+湘ICP备09019258号
+技术支持：北京勤云科技发展有限公司&lt;/pre&gt;</content:encoded></item><item><title>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</guid><description>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+AI智能辅读
+本章节主要描述了高功率微波攻击方式对电子信息系统安全构成的巨大威胁，可能改变未来战争的作战样式和战争形态。美、俄、英、日、法等国高度重视这一领域，美国已投入使用的装备包括主动拒止系统、警惕鹰系统、携带高功率微波弹头的AGM-86巡航导弹及用于空域封锁的高功率微波炮，并继续加大在该领域的研发投入。针对高功率微波攻击，目前基于固态半导体器件的电路级防护能力有限，主要适用于数千瓦以内的脉冲功率，而频率选择表面、能量选择表面和等离子体被认为是可能的防护方法。其中，等离子体具有敏感性，能随入射高功率微波强度改变状态，影响入射波传输。该章节对等离子体在高功率微波防护中的应用进行了仿真与实验分析，研究了柱状等离子体阵列与高功率微波相互作用的物理过程和机理，并通过实验验证了其防护效果，同时总结了基于等离子体的高功率微波防护技术需解决的主要问题。
+1 基本理论
+本章节主要描述了为了研究高功率微波作用下等离子体产生的电磁屏蔽效应，采用流体近似方法进行仿真分析。通过波动方程对电磁波在密度均匀的等离子体中的传播过程进行了表征，考虑了电场强度、磁场强度、入射波角频率以及真空和等离子体中相关物理常数的影响。同时，利用电子传递方程分析了外加电磁场所导致的等离子体内电子密度变化，涉及电子迁移率、电子扩散率及由内部碰撞反应引起的电子产生与消失源项。此外，还通过重物质传递方程探讨了电磁场对其他带电粒子分布的影响，包括第k种粒子的摩尔分数、气体密度、平均流体速率及其扩散通量等参数的变化。
+2 仿真计算模型
+本章节主要描述了采用COMSOL软件构建的一个仿真计算模型，该模型旨在模拟电磁波通过空气介质和等离子体介质后的传播过程。模型设置中，电磁波从上边界进入并向下传播，最终在完美匹配层被完全吸收，以防止反射产生的二次激励影响结果准确性。等离子体层由多根柱状等离子体单元组成，这些单元紧密排列且参数一致。仿真条件设定了入射电磁波的场强E
+0
+和频率f，并选择惰性气体Ar作为工作气体，具体气体压强为P，所涉及的粒子种类及碰撞反应见表1。
+3 仿真计算结果分析
+本章节主要描述了假设初始气体温度为300K、压强400Pa条件下，电子均匀分布密度1.0×10
+16
+m
+-3
+的等离子体在高功率微波作用下的仿真计算结果。研究中使用的等离子体直径25mm，玻璃管壁厚度0.3mm，初始电子能为3eV，碰撞频率5×10
+9
+Hz，入射微波频率6GHz、电场强度2×10
+6
+V/m。仿真结果显示，在t=2.15×10
+-10
+s时，等离子体区域的电场与空气区域基本一致，表明初始时刻入射波可无损透过等离子体；而在t=3.98×10
+-10
+s至t=5.99×10
+-10
+s期间，上下方空气区域的电场值变化显著，说明此阶段内等离子体与高功率微波发生了剧烈相互作用；到了t=9.03×10
+-10
+s到t=0.001s时，等离子体上方出现驻波场，下方电场几乎为零，显示出强烈的电磁屏蔽特性。进一步分析表明，在高功率微波的作用下，等离子体内电子经历加速、非弹性碰撞、雪崩效应和新的粒子平衡建立的过程</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract&lt;/p&gt;&lt;pre&gt;低温等离子体用于高功率微波防护研究&amp;lt;sup&amp;gt;&amp;lt;/sup&amp;gt;
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+AI智能辅读
+本章节主要描述了高功率微波攻击方式对电子信息系统安全构成的巨大威胁，可能改变未来战争的作战样式和战争形态。美、俄、英、日、法等国高度重视这一领域，美国已投入使用的装备包括主动拒止系统、警惕鹰系统、携带高功率微波弹头的AGM-86巡航导弹及用于空域封锁的高功率微波炮，并继续加大在该领域的研发投入。针对高功率微波攻击，目前基于固态半导体器件的电路级防护能力有限，主要适用于数千瓦以内的脉冲功率，而频率选择表面、能量选择表面和等离子体被认为是可能的防护方法。其中，等离子体具有敏感性，能随入射高功率微波强度改变状态，影响入射波传输。该章节对等离子体在高功率微波防护中的应用进行了仿真与实验分析，研究了柱状等离子体阵列与高功率微波相互作用的物理过程和机理，并通过实验验证了其防护效果，同时总结了基于等离子体的高功率微波防护技术需解决的主要问题。
+1 基本理论
+本章节主要描述了为了研究高功率微波作用下等离子体产生的电磁屏蔽效应，采用流体近似方法进行仿真分析。通过波动方程对电磁波在密度均匀的等离子体中的传播过程进行了表征，考虑了电场强度、磁场强度、入射波角频率以及真空和等离子体中相关物理常数的影响。同时，利用电子传递方程分析了外加电磁场所导致的等离子体内电子密度变化，涉及电子迁移率、电子扩散率及由内部碰撞反应引起的电子产生与消失源项。此外，还通过重物质传递方程探讨了电磁场对其他带电粒子分布的影响，包括第k种粒子的摩尔分数、气体密度、平均流体速率及其扩散通量等参数的变化。
+2 仿真计算模型
+本章节主要描述了采用COMSOL软件构建的一个仿真计算模型，该模型旨在模拟电磁波通过空气介质和等离子体介质后的传播过程。模型设置中，电磁波从上边界进入并向下传播，最终在完美匹配层被完全吸收，以防止反射产生的二次激励影响结果准确性。等离子体层由多根柱状等离子体单元组成，这些单元紧密排列且参数一致。仿真条件设定了入射电磁波的场强E
+0
+和频率f，并选择惰性气体Ar作为工作气体，具体气体压强为P，所涉及的粒子种类及碰撞反应见表1。
+3 仿真计算结果分析
+本章节主要描述了假设初始气体温度为300K、压强400Pa条件下，电子均匀分布密度1.0×10
+16
+m
+-3
+的等离子体在高功率微波作用下的仿真计算结果。研究中使用的等离子体直径25mm，玻璃管壁厚度0.3mm，初始电子能为3eV，碰撞频率5×10
+9
+Hz，入射微波频率6GHz、电场强度2×10
+6
+V/m。仿真结果显示，在t=2.15×10
+-10
+s时，等离子体区域的电场与空气区域基本一致，表明初始时刻入射波可无损透过等离子体；而在t=3.98×10
+-10
+s至t=5.99×10
+-10
+s期间，上下方空气区域的电场值变化显著，说明此阶段内等离子体与高功率微波发生了剧烈相互作用；到了t=9.03×10
+-10
+s到t=0.001s时，等离子体上方出现驻波场，下方电场几乎为零，显示出强烈的电磁屏蔽特性。进一步分析表明，在高功率微波的作用下，等离子体内电子经历加速、非弹性碰撞、雪崩效应和新的粒子平衡建立的过程，导致等离子体的电磁参数发生变化，从而表现出类似于金属的屏蔽效果，实现了对入射高功率微波的有效防护。
+4 实验验证
+本章节主要描述了实验设备连接示意图：高功率微波信号由L波段高功率微波源产生，经定向耦合器分成两路。一路作为参考信号接入高精度示波器；另一路由发射喇叭辐射后通过柱状等离子体阵列被接收喇叭接收，并最终作为接收信号接入高精度示波器。实验中使用的等离子体采用高频辉光放电方式产生，初始平均电子密度约为1.2×10
+16
+m
+-3
+。实验使用了1.3GHz的高功率微波源，脉冲宽度为1000ns。在等离子体未开启时，接收信号与参考信号基本一致；而在等离子体开启后，高功率微波透射衰减超过20dB，表明等离子体对高功率微波具有显著的防护作用。进一步实验显示双层等离子体可使高功率微波透射衰减值超过26dB，证实了增加等离子体厚度能提升防护效果。然而，该实验为初步探索，在极化方式、微波频率、等离子体状态等方面尚需进一步研究和完善。
+5 结论
+本章节总结了基于等离子体流体近似方法建立的高功率微波与等离子体相互作用仿真计算模型，研究了入射电场随时间演变的过程，并分析了等离子体防护高功率微波的机理。仿真结果显示，当高功率微波通过等离子体时会被吸收并引发电子雪崩，产生更高密度的等离子体，导致对高功率微波的反射效应增强，直至仅有少量能量进入等离子体维持后续电子。随着微波能量继续增大，这一过程会重复发生直到新的动态平衡形成；当微波消失后，等离子体会快速恢复到初始状态。研究还探讨了高功率微波频率、脉宽、等离子体初始电子密度和放电气体种类等因素对相互作用的影响。实验通过高频辉光放电产生柱状等离子体阵列验证了其对高功率微波的有效防护作用，并致力于开发小型化等离子体防护器件，解决包括不影响低功率电磁信号传输、缩短非线性效应响应时间、拓宽响应频率以及提高装置抗高功率微波能力等问题。
+* 以上内容由AI自动生成，内容仅供参考。对于因使用本网站以上内容产生的相关后果，本网站不承担任何商业和法律责任
+AI智能问答
+1：等离子体如何用于防护高功率微波攻击？
+2：在高功率微波作用下，等离子体中的哪些方程被用来表征电磁波的传播过程和带电粒子的行为？
+3：仿真计算模型中使用了什么软件进行电磁波传播模拟？
+4：高功率微波对等离子体电磁特性有何影响？
+5：等离子体对高功率微波的防护效果如何？
+6：高功率微波与等离子体相互作用会产生什么效应？
+* 以上内容由AI自动生成，内容仅供参考。对于因使用本网站以上内容产生的相关后果，本网站不承担任何商业和法律责任
+AI语音讲解
+Pause
+Play
+% buffered
+00:00
+00:00
+07:32
+Unmute
+Mute
+Disable captions
+Enable captions
+PIP
+Exit fullscreen
+Enter fullscreen
+Play
+* 以上内容由AI自动生成，内容仅供参考。对于因使用本网站以上内容产生的相关后果，本网站不承担任何商业和法律责任
+AI思维导图
+导出Markdown
+导出图片
+* 以上内容由AI自动生成，内容仅供参考。对于因使用本网站以上内容产生的相关后果，本网站不承担任何商业和法律责任
+引用本文:
+李志刚，邱志楠，汪家春，等.低温等离子体用于高功率微波防护研究&amp;lt;sup&amp;gt;&amp;lt;/sup&amp;gt;[J].国防科技大学学报,2023,45(6):84-89.
+Citation:
+LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave protection technology based on low-temperature plasma[J]. Journal of National University of Defense Technology,2023,45(6):84-89.
+低温等离子体用于高功率微波防护研究
+*
+doi:
+10.11887/j.cn.202306012
+李志刚
+角色:
+第一作者
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+邮箱:
+class1_48@163.com；
+简介:
+李志刚（1990—），男，山东济宁人，副研究员，博士，E-mail: class1_48@163.com；
+，
+ 邱志楠
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+，
+ 汪家春
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+，
+ 刘丽萍
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+，
+ 王俊儒
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+，
+ 陈宗胜
+角色:
+通信作者
+机构:
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+邮箱:
+chenzongsh12@163.com
+简介:
+陈宗胜，男，安徽合肥人，副研究员，博士，E-mail: chenzongsh12@163.com
+国防科技大学 脉冲功率激光技术国家重点实验室, 安徽 合肥 230037
+基金项目:
+安徽省自然科学基金面上资助项目（1908085MF205）
+详细信息
+收起信息
+作者简介
+李志刚（1990—），男，山东济宁人，副研究员，博士，E-mail: class1_48@163.com；
+通信作者
+陈宗胜，男，安徽合肥人，副研究员，博士，E-mail: chenzongsh12@163.com
+中图分类号:
+TN01
+文献标志码:
+A
+文章编号:
+1001-2486(2023)06-084-06
+Study of high-power microwave protection technology based on low-temperature plasma
+LI Zhigang
+Role:
+First Author
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+Email:
+class1_48@163.com；
+，
+ QIU Zhinan
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+，
+ WANG Jiachun
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+，
+ LIU Liping
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+，
+ WANG Junru
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+，
+ CHEN Zongsheng
+Role:
+Corresponding Author
+Affiliation:
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+Email:
+chenzongsh12@163.com
+State Key Laboratory of Pulsed Power Laser Technology, National University of Defense Technology, Hefei 230037 , China
+摘要
+HTML全文
+图(6)表(1)
+参考文献(12)
+相似文献
+出版信息
+访问统计
+资源附件
+摘要
+等离子体对于高功率微波的攻击具有独特的防护效果。基于等离子体流体近似方法，利用COMSOL软件研究了高功率微波与柱状等离子体阵列相互作用过程中入射电场随时间的演变过程，分析了等离子体防护高功率微波的物理过程和作用机理。研究结果表明，入射的高功率微波会使等离子体参数发生剧烈变化，特别是其电子密度将急剧增加，从而使等离子体对入射的高功率微波表现出类似金属的电磁特性，最终实现对入射高功率微波的有效防护。此外，利用高频辉光放电产生柱状等离子体阵列，通过实验验证了等离子体对高功率微波的防护作用。最后，总结了基于等离子体的高功率微波防护技术需解决的主要问题。
+关键词
+高功率微波
+/
+防护技术
+/
+柱状等离子体阵列
+Abstract
+Plasma has a unique protective effect against high-power microwave attack. Based on the plasma fluid approximation method, the time dependent evolution of the incident electric field during the interaction between high-power microwaves and columnar plasma arrays was studied by using COMSOL software, and the physical process and mechanism of plasma protection against high-power microwaves were analyzed. The results show that the incident high-power microwave will change the plasma parameters drastically, especially the electron density will increase sharply, so that the plasma will show metal-like electromagnetic properties to the incident high-power microwave, and finally realize the effective protection against the incident high-power microwave. In addition, the plasma protection against high-power microwaves was experimentally verified by using columnar plasma arrays generated by high-frequency glow discharge. Finally, the main problems to be solved for plasma-based high-power microwave protection technology were summarized.
+Keywords
+high-power microwave
+/
+protection technology
+/
+columnar plasma arrays
+1 基本理论
+1.1 波动方程
+1.2 电子传递方程
+1.3 重物质传递方程
+2 仿真计算模型
+3 仿真计算结果分析
+4 实验验证
+4.1 实验方案
+4.2 实验结果
+5 结论
+高功率微波攻击方式的出现给电子信息系统安全带来了巨大的威胁。在未来信息化条件下，电子信息系统一旦遭受破坏，再强大的武器装备也会变成“瞎子”“聋子”，甚至变为一堆废铁。可见，高功率微波攻击或将改变未来战争的作战样式，对未来战争形态产生重大影响
+[
+1
+]
+。
+正是认识到高功率微波攻击的强大作战效能，美、俄、英、日、法等国都非常重视，并已有相关装备报道。以美国为例，已投入使用的装备有主动拒止系统、警惕鹰系统、携带高功率微波弹头的AGM-86巡航导弹以及用于空域封锁的高功率微波炮等
+[
+2
+]
+。目前，美军在这一领域仍在继续加大投入。因此，提升装备对高功率微波的防护能力具有重要的军事效益和现实意义。
+目前基于固态半导体器件的电路级防护，其能防护的最大脉冲功率一般在数千瓦以内（具体数值与微波脉冲的宽度有关）。对于更高功率的微波脉冲，可能的防护方法主要有频率选择表面、能量选择表面和等离子体
+[
+3
+-
+5
+]
+。其中等离子体对高功率微波的能量具有敏感性，能够随着入射高功率微波的强弱改变自身的状态，进而影响入射波的传输，兼具了频率选择表面和能量选择表面的优点，具有很好的研究价值和应用前景
+[
+6
+-
+8
+]
+。
+本文针对等离子体对高功率微波的防护效果开展了仿真与实验分析，研究了高功率微波与柱状等离子体阵列相互作用过程中入射电场随时间的演变过程，分析了等离子体防护高功率微波的物理过程和作用机理；在此基础上，通过实验验证了等离子体对高功率微波的防护效果；最后结合相关研究工作，对基于等离子体的高功率微波防护技术需解决的主要问题进行了总结。
+1 基本理论
+为了研究在高功率微波作用下等离子体产生的电磁屏蔽作用，本文采用流体近似方法
+[
+9
+-
+10
+]
+进行仿真分析，分别采用等离子体中的波动方程、电子传递方程和重物质传递方程，对高功率微波在等离子体中的传播过程和等离子体内部电子及其他带电粒子受入射电磁能量的影响进行表征。
+1.1 波动方程
+当电磁波入射到密度均匀的等离子体上时，电磁波在等离子体中的麦克斯韦方程
+[
+11
+]
+为：
+∇
+×
+H
+=
+j
+ω
+ε
+0
+ε
+r
+⋅
+E
+(1)
+∇
+×
+E
+=
+-
+j
+ω
+μ
+0
+H
+(2)
+可得波动方程：
+∇
+×
+∇
+×
+E
+-
+k
+0
+2
+ε
+r
+⋅
+E
+=
+0
+(3)
+其中：
+H
+为磁场强度；
+E
+为电场强度；
+ω
+为入射波的角频率；
+ε
+0
+、
+μ
+0
+、
+k
+0
+分别为真空中的介电常数、磁导率和波数；
+ε
+r
+为等离子体的相对介电常数，可通过式（4）求解。
+ε
+r
+=
+1
+-
+ω
+p
+ω
+(
+ω
+-
+i
+v
+)
+(4)
+式中，
+ω
+p
+为等离子频率，
+υ
+为电子碰撞频率，
+i
+为复数标号。
+1.2 电子传递方程
+在外加电磁场的作用下，等离子体内部电子密度的变化可通过电子传递方程来进行分析，方程可表示为：
+∂
+∂
+t
+n
+e
++
+∇
+⋅
+Γ
+e
+=
+R
+e
+(5)
+Γ
+e
+=
+-
+μ
+e
+⋅
+E
+n
+e
+-
+D
+e
+⋅
+∇
+n
+e
+(6)
+其中：
+n
+e
+为电子数密度；
+μ
+e
+、
+D
+e
+为电子迁移率和电子扩散率；
+R
+e
+为电子源项，表征了内部碰撞反应导致的电子的产生与消失，可通过式（7）求得。
+R
+e
+=
+∑
+j
+=
+1
+M
+x
+j
+k
+j
+N
+n
+n
+e
+(7)
+式中，
+x
+j
+为
+j
+反应中碰撞粒子的摩尔质量分数，
+k
+j
+为
+j
+反应的反应速率，
+N
+n
+为等离子体中总的粒子数密度。
+1.3 重物质传递方程
+外加电磁场还会引发等离子体内部其他带电粒子的分布产生变化，可通过重物质传递方程来进行分析，方程为：
+ρ
+∂
+∂
+t
+ω
+k
++
+ρ
+(
+u
+⋅
+∇
+)
+ω
+k
+=
+∇
+⋅
+j
+k
++
+R
+k
+(8)
+式中：
+ω
+k
+为第
+k
+种粒子的摩尔分数；
+ρ
+为气体密度；
+u
+为平均流体速率；
+j
+k
+为第
+k
+种粒子的扩散通量，可通过式（9）表示。
+j
+k
+=
+ρ
+ω
+k
+V
+k
+(9)
+V
+k
+=
+D
+k
+,
+m
+∇
+ω
+k
+ω
+k
++
+D
+k
+,
+m
+∇
+M
+n
+M
+n
++
+D
+k
+T
+ρ
+ω
+k
+∇
+T
+T
+-
+z
+k
+μ
+k
+,
+m
+E
+(10)
+式中，
+D
+k
+，
+m
+为重物质平均扩散系数，
+M
+n
+为重物质平均摩尔质量，
+D
+T
+k
+、
+z
+k
+、
+μ
+k，m
+分别为第
+k
+种粒子的热扩散系数、电荷数以及平均迁移率，
+T
+为气体温度。
+2 仿真计算模型
+采用COMSOL软件进行计算，具体模型如
+图1
+所示。模型模拟的物理过程为：电磁波从上边界进入模型，向下传播，经空气介质和等离子体介质后，传输至设置的完美匹配层（避免波反射产生的二次激励）被完全吸收。等离子体层由多根前后延伸的柱状等离子体单元紧密排列组成，假设每根等离子体单元的参数完全一致。
+图
+1
+高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
+Fig.
+1
+Simulation schematic diagram of the interactions between high-power microwave and columnar plasma arrays
+假设入射电磁波场强为
+E
+0
+，电磁波频率为
+f
+，选择常用的惰性气体Ar作为工作气体，所涉及的粒子种类和碰撞反应在
+表1
+给出
+[
+12
+]
+，气体压强为
+P
+。
+表
+1
+氩等离子体内部碰撞反应方程及类型
+Table
+1
+Collision reaction functions and types inside Ar plasma
+3 仿真计算结果分析
+假设初始时刻气体温度为300 K，压强为400 Pa，电子初始为均匀分布，密度为1.0×10
+16
+m
+-3
+，等离子体直径为25 mm，玻璃管壁厚度为0.3 mm，初始电子能为3 eV，碰撞频率为5×10
+9
+Hz，高功率微波频率为6 GHz，电场强度为2×10
+6
+V/m，极化方向与等离子体管轴向方向一致，计算时间设置为0~0.001 s。
+图2
+为不同时刻计算模型中的电场分布，图中采用统一的颜色图例（
+E
+：0~4×10
+6
+V/m）。高功率微波脉冲从上边界入射，经空气层和等离子体层后被完美匹配层吸收。
+从
+图2
+可以看出，在
+t
+=2.15×10
+-10
+s时刻，等离子体区域的电场值与上下空气区域基本一致，说明在初始时刻入射波几乎可以无损透过等离子体区域。从
+t
+=3.98×10
+-10
+s到
+t
+=5.99×10
+-10
+s，可以明显看到等离子体下方空气区域的电场值越来越小，上方空气电场峰值不断增大。说明这一时间内，等离子体与高功率微波发生了剧烈的相互作用。从
+t
+=9.03×10
+-10
+s到
+t
+=0.001 s可以看到，等离子体上方区域存在明显的驻波场，下方区域仅有很少的能量透过，电场值接近于零，等离子体类似于金属，对入射电磁波表现出较强的屏蔽特性。
+为了更好地解释上述结果的产生原因，
+图3
+给出了计算模型中轴线电子密度和电场分布的演变曲线，图中灰色区域代表玻璃放电管的物理尺寸。
+图3
+中表征的物理过程可描述为：①初始阶段，等离子体内部电子受到高功率微波的加速作用，由低能电子转化为高能电子，并通过弹性碰撞反应，将吸收的电磁能量传递给中性粒子，提高等离子体的内能，在这一阶段非弹性碰撞反应并不显著，电子密度增加缓慢，等离子体本身的电磁参数基本保持不变，入射波几乎无损透过等离子体区域；②随着高能电子不断积累和等离子体内能不断增加，等离子体中非弹性碰撞反应速率显著增大，大量的高能电子被消耗，平均电子能急剧下降，电子雪崩效应产生，大量新生电子参与到等离子体振荡中，等离子体电导率急剧增大，对入射波的衰减急剧增大，等离子体电磁特性发生较大改变，其对入射波的屏蔽作用开始显现，透过等离子体区域的电磁能量不断减小；③当高能电子被大量消耗，直接电离反应（见
+表1
+中反应4）开始减弱，间接电离反应（见
+表1
+中反应5）增强，激发态氩原子被大量消耗用于继续产生新的带电粒子，等离子体电磁特性进一步发生改变，电导率继续增大，入射波在等离子体中趋肤深度不断减小，等离子体对入射波的屏蔽性能更为显著，透过等离子体区域的电磁能量进一步减小；④随着等离子体区域电子密度不断增加，入射的电磁能量除小部分被吸收外，大部分被反射，等离子体内部碰撞反应趋于缓和，电子密度增加速率变缓，空间分布开始变得均匀，等离子体内部逐渐达到新的平衡。
+图
+2
+计算模型中电场强度空间分布随激励时间的演变过程
+Fig.
+2
+Time dependence of the electric field intensity in simulation calculation model
+图
+3
+模型中轴线电子密度和电场分布随激励时间的演变过程
+Fig.
+3
+Time dependence of the axial electron density and electric field distribution in simulation calculation model
+从粒子平衡角度对这一过程进行解释：等离子体与高功率微波之间的相互作用是通过状态改变来维持粒子平衡的。等离子体作为特殊的介质，内部存在一定的粒子平衡，并且具有强烈维持这一平衡的意愿。高功率微波的入射破坏了等离子体中的粒子平衡，等离子体内部随之产生强烈的振荡和碰撞反应，建立新的状态来平衡外加电磁场产生的影响。
+从上面的物理过程分析可知，入射的高功率微波会使等离子体的参数发生剧烈变化，特别是其电子密度将急剧增加，这会引起等离子体电磁参数发生同步改变，从而使等离子体对入射的高功率微波表现出类似金属的电磁特性，最终实现对入射高功率微波的有效防护。
+4 实验验证
+4.1 实验方案
+图4
+为实验设备连接示意图。实验中，高功率微波信号由L波段高功率微波源产生，经定向耦合器后分成两路信号：一路信号经同轴线缆接入高精度示波器，作为参考信号；另一路信号通过同轴线缆传输至发射喇叭以产生高功率微波辐射信号，高功率辐射波传输通过等离子体阵列后被接收喇叭接收，而后经衰减器、检波器、同轴线缆接入高精度示波器，作为接收信号。柱状等离子体阵列与收发喇叭口面平行，距离发射喇叭3 m（满足远场条件），紧贴接收喇叭并使等离子体单元完全覆盖整个接收喇叭口面，从而能够保证到达等离子体阵列处的高功率微波功率密度与到达接收口面的功率密度相一致。等离子体采用高频辉光放电方式产生，其初始平均电子密度约为1.2×10
+16
+m
+-3
+。
+图
+4
+实验测试示意图
+Fig.
+4
+Schematic diagram of the experimental test
+4.2 实验结果
+实验采用1.3 GHz高功率微波源，脉冲宽度为1 000 ns。
+图5
+为脉冲源发射功率为170 kW时（此时辐照到等离子体上的电场强度约为8 100 V/m），等离子体未开启情况下的测试结果，其中黄色线为发射端输入的参考信号测试结果，绿色线为接收信号测试结果。
+图6
+为脉冲源发射功率约为144 kW时（此时辐照到等离子体上的电场强度约为7 450 V/m），等离子体开启情况下的测试结果。对比
+图5
+和
+图6
+可以看出，等离子体对1.3 GHz高功率微波产生了明显的防护作用（透射衰减大于20 dB）。
+图
+5
+发射功率为170 kW、等离子体未开启情况下的测试结果
+Fig.
+5
+Test results in condition of emission power 170 kW, plasma turned off
+实验过程中还对同样条件下的双层等离子体进行了防护验证，高功率微波透射衰减值超过26 dB，显然，等离子体厚度越大，防护效果越好。另外，由于是初步探索实验，在设置上缺少了对极化方式、微波频率、等离子体状态等多因素的考虑，在后续的研究工作中将进一步完善。
+图
+6
+发射功率为144 kW、等离子体开启情况下的测试结果
+Fig.
+6
+Test results in condition of emission power 144 kW, plasma turned on
+5 结论
+本文基于等离子体流体近似方法，建立了高功率微波与等离子体相互作用仿真计算模型，研究了高功率微波与柱状等离子体阵列相互作用过程中入射电场随时间的演变过程，分析了等离子体防护高功率微波的机理和物理过程。仿真结果表明，高功率微波通过等离子体时，会被后者吸收造成电子雪崩，产生更高电子密度的等离子体，使得等离子体对高功率微波的反射效应不断增强。这一过程不断发生，直至仅能有少量的微波能量进入等离子体，用于后产生电子的维持。此后，当进入等离子体中的微波能量继续增大时，电子雪崩效应再次发生，电子密度也会相应继续增大，直至达到新的动态平衡；而当高功率微波消失时，由于缺乏外界能量维持，电子和离子迅速复合，等离子体迅速恢复到与高功率微波相互作用前的状态。同时，利用本文建立的模型，还可以对高功率微波与等离子体相互作用过程中的影响因素（如高功率微波频率、脉宽、等离子体初始电子密度、初始电子能量、放电气体种类和气压等）进行分析。
+此外，利用高频辉光放电产生柱状等离子体阵列，通过实验证实了等离子体对高功率微波具有很好的防护作用。目前正在开展基于等离子体的高功率微波小型化防护器件研究，主要解决的问题有：①对于被保护电子系统工作频带内的小功率电磁信号，防护器件不能影响其正常传输；②在高功率微波作用下，等离子体发生非线性效应的时间尽可能短，以免造成漏过微波功率过大问题；③等离子体产生非线性效应的响应频率要尽可能宽；④等离子体产生装置自身能经得起高功率微波的攻击，同时其体积、质量和功耗满足使用要求。
+图
+1
+高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
+Fig.
+1
+Simulation schematic diagram of the interactions between high-power microwave and columnar plasma arrays
+下载:
+全尺寸图片
+(61)
+图
+2
+计算模型中电场强度空间分布随激励时间的演变过程
+Fig.
+2
+Time dependence of the electric field intensity in simulation calculation model
+下载:
+全尺寸图片
+(97)
+图
+3
+模型中轴线电子密度和电场分布随激励时间的演变过程
+Fig.
+3
+Time dependence of the axial electron density and electric field distribution in simulation calculation model
+下载:
+全尺寸图片
+(90)
+图
+4
+实验测试示意图
+Fig.
+4
+Schematic diagram of the experimental test
+下载:
+全尺寸图片
+(106)
+图
+5
+发射功率为170 kW、等离子体未开启情况下的测试结果
+Fig.
+5
+Test results in condition of emission power 170 kW, plasma turned off
+下载:
+全尺寸图片
+(58)
+图
+6
+发射功率为144 kW、等离子体开启情况下的测试结果
+Fig.
+6
+Test results in condition of emission power 144 kW, plasma turned on
+下载:
+全尺寸图片
+(78)
+表
+1
+氩等离子体内部碰撞反应方程及类型
+Table
+1
+Collision reaction functions and types inside Ar plasma
+下载:
+全尺寸图片
+(64)
+图
+1
+高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
+Fig.
+1
+Simulation schematic diagram of the interactions between high-power microwave and columnar plasma arrays
+图
+2
+计算模型中电场强度空间分布随激励时间的演变过程
+Fig.
+2
+Time dependence of the electric field intensity in simulation calculation model
+图
+3
+模型中轴线电子密度和电场分布随激励时间的演变过程
+Fig.
+3
+Time dependence of the axial electron density and electric field distribution in simulation calculation model
+图
+4
+实验测试示意图
+Fig.
+4
+Schematic diagram of the experimental test
+图
+5
+发射功率为170 kW、等离子体未开启情况下的测试结果
+Fig.
+5
+Test results in condition of emission power 170 kW, plasma turned off
+图
+6
+发射功率为144 kW、等离子体开启情况下的测试结果
+Fig.
+6
+Test results in condition of emission power 144 kW, plasma turned on
+表
+1
+氩等离子体内部碰撞反应方程及类型
+Table
+1
+Collision reaction functions and types inside Ar plasma
+[1]
+刘振林, 杨光, 段难, 等. 高功率微波导弹对战场环境的影响及对抗技术研究[J]. 微波学报, 2020, 36(增刊1): 358-361.
+LIU Z L, YANG G, DUAN N, et al. Research on the impact of CHAMP on the battlefield environment and the countermeasure technology[J]. Journal of Microwaves, 2020, 36(Suppl 1): 358-361.(in Chinese)
+[2]
+冯奇, 傅镇波. 高功率微波武器典型场景应用分析[J]. 中国电子科学研究院学报, 2021, 16(9): 916-920.
+FENG Q, FU Z B. Application analysis of HPM weapon in typical scenarios[J]. Journal of China Academy of Electronics and Information Technology, 2021, 16(9): 916-920.(in Chinese)
+[3]
+刘洋, 程立. 电磁脉冲防护技术研究现状[J]. 材料导报, 2016, 30(增刊2): 272-275.
+LIU Y, CHENG L. Research status of electromagnetic pulse weapon and its protection technology[J]. Materials Review, 2016, 30(Suppl 2): 272-275.(in Chinese)
+[4]
+宋玮, 邵浩, 张治强, 等. 射频击穿等离子体对高功率微波传输特性的影响[J]. 物理学报, 2014, 63(6): 158-162.
+SONG W, SHAO H, ZHANG Z Q, et al. High power microwave propagation properties in radio frequency breakdown plasma[J]. Acta Physica Sinica, 2014, 63(6): 158-162.(in Chinese)
+[5]
+KOURTZANIDIS K, BOEUF J P, ROGIER F. Three dimensional simulations of pattern formation during high-pressure, freely localized microwave breakdown in air[J]. Physics of Plasmas, 2014, 21(12): 123513.
+[6]
+赵朋程, 郭立新, 李慧敏.110 GHz高功率微波在大气击穿等离子体中的传输、反射和吸收[J]. 电波科学学报, 2016, 31(3): 512-515.
+ZHAO P C, GUO L X, LI H M. Transmission, reflection and absorption of 110 GHz high-power microwave in air breakdown plasma[J]. Chinese Journal of Radio Science, 2016, 31(3): 512-515.(in Chinese)
+[7]
+PAYNE K, XU K, CHOI J H, et al. Multiphysics analysis of plasma-based tunable absorber for high-power microwave applications[J]. IEEE Transactions on Antennas and Propagation, 2021, 69(11): 7624-7636.
+[8]
+WANG H Y, HU F, HU B, et al. Characteristics of microwave breakdown in cavity filter under high power microwave environment[C]//Proceedings of 2020 IEEE MTT-S International Conference on Numerical Electromagnetic and Multiphysics Modeling and Optimization(NEMO), 2020.
+[9]
+郑灵, 赵青, 罗先刚, 等. 等离子体中电磁波传输特性理论与实验研究[J]. 物理学报, 2012, 61(15): 343-349.
+ZHENG L, ZHAO Q, LUO X G, et al. Theoretical and experimental studies of electromagnetic wave transmission in plasma[J]. Acta Physica Sinica, 2012, 61(15): 343-349.(in Chinese)
+[10]
+李志刚, 陈宗胜. 等离子体与高功率微波相互作用中电子分布特性[J]. 国防科技大学学报, 2020, 42(1): 10-17.
+LI Z G, CHEN Z S. Distributions of the electron in the interactions between high power microwave and plasma[J]. Journal of National University of Defense Technology, 2020, 42(1): 10-17.(in Chinese)
+[11]
+袁忠才, 时家明. 高功率微波与等离子体相互作用理论和数值研究[J]. 物理学报, 2014, 63(9): 255-264.
+YUAN Z C, SHI J M. Theoretical and numerical studies on interactions between high-power microwave and plasma[J]. Acta Physica Sinica, 2014, 63(9): 255-264.(in Chinese)
+[12]
+HE W, LIU X H, XIAN R C, et al. Kinetics characteristics and bremsstrahlung of argon DC discharge under atmospheric pressure[J]. Plasma Science and Technology, 2013, 15(4): 335-342.
+[1]
+李志刚,邱志楠,汪家春,刘丽萍,王俊儒,陈宗胜.
+低温等离子体用于高功率微波防护研究
+[J].国防科技大学学报,2023,45(6):84-89.
+[2]
+李永忠,张亚洲,赫崇峻.
+用于高功率微波测量的电磁探针研究
+[J].国防科技大学学报,1999,21(5):72-74.
+[3]
+李志刚,陈宗胜.
+等离子体与高功率微波相互作用中电子分布特性
+[J].国防科技大学学报,2020,42(1):10-17.
+[4]
+刘洋,程立,汪家春,袁忠才,时家明.
+核电磁脉冲模拟器的电场特性及等离子体阵列的防护性能
+[J].国防科技大学学报,2018,40(4):41-46.
+[5]
+李志刚,程立,马志伟,汪家春,时家明.
+入射频率对高功率微波与等离子体相互作用的影响分析
+[J].国防科技大学学报,2018,40(4):47-52.
+[6]
+王贵林,张飞虎.
+微波铁氧体基片精密研抛技术研究
+[J].国防科技大学学报,2007,29(3):113-117.
+[7]
+张存波.
+微波脉冲对硅基双极型晶体管的损伤特性（高功率微波技术研究所专题组稿）
+[J].国防科技大学学报,2015,37(2).
+[8]
+林峥.
+高功率微波技术在军事上的应用
+[J].军事电子,1994(5):1-5.
+[9]
+陈凯柏,周晓东,高敏.
+毫米波引信高功率微波前门耦合效应研究
+[J].兵器装备工程学报,2020,41(2).
+[10]
+李战国 胡真闫学锋,孙小亮.
+等离子体技术在核化生洗消中的应用研究
+[J].防化研究,2007(2):61-64.
+[11]
+王运华.
+微波消解预处理技术用于食品微量元素分析的研究
+[J].兵团教育学院学报,2002,12(1):71-72.
+[12]
+刘春明.
+光学仪器综合封存防护技术研究
+[J].军械工程学院学报,1993(2).
+[13]
+令钧溥,王蕾,皮明瑶,贺军涛,陈冬群,王朗宁.
+美国反无人机高功率微波技术研究现状及启示
+[J].国防科技,2023(3):74-80.
+[14]
+王忠春,向红军,纵兆春.
+基于高压脉冲等离子体技术的TNT废水处理研究
+[J].军械工程学院学报,2013(4):75-78.
+[15]
+吴新贺,党方超.
+高功率微波空间相干合成基本原理与技术挑战
+[J].国防科技,2022(3):9-14.
+[16]
+复杂战场环境导弹发射装置隐身防护技术研究
+[J].现代防御技术
+[17]
+曹哲,柴振海,高红卫,鲁耀兵.
+分布式阵列相参合成雷达技术研究与试验
+[J].现代防御技术,2012,40(4):1-11.
+[18]
+王鹏,彭博,窦林涛.
+相控阵雷达外场试验目标模拟技术研究
+[J].指挥控制与仿真,2014,36(3).
+[19]
+舒楠,张厚,李圭源,徐海洋.
+X波段雷达前门防护技术研究
+[J].现代防御技术,2011,39(1):138-140,156.
+[20]
+郑翠娥,孙大军,张殿伦.
+一种基于超短基线的高精度多目标水声定位技术研究
+[J].海军工程大学学报,2007,19(2):12-16.
+PDF下载
+XML下载
+导出引用
+引用提醒
+图(6)
+/
+表(1)
+手机扫码阅读
+引用本文
+李志刚，邱志楠，汪家春，等.低温等离子体用于高功率微波防护研究&amp;lt;sup&amp;gt;&amp;lt;/sup&amp;gt;[J].国防科技大学学报,2023,45(6):84-89.
+复制
+LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave protection technology based on low-temperature plasma[J]. Journal of National University of Defense Technology,2023,45(6):84-89.
+Copy
+计量
+文章访问量:
+30084
+HTML全文浏览量:
+4692
+PDF下载量:
+10215
+被引次数:
+图
+1
+高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
+Fig.
+1
+Simulation schematic diagram of the interactions between high-power microwave and columnar plasma arrays
+图
+2
+计算模型中电场强度空间分布随激励时间的演变过程
+Fig.
+2
+Time dependence of the electric field intensity in simulation calculation model
+图
+3
+模型中轴线电子密度和电场分布随激励时间的演变过程
+Fig.
+3
+Time dependence of the axial electron density and electric field distribution in simulation calculation model
+图
+4
+实验测试示意图
+Fig.
+4
+Schematic diagram of the experimental test
+图
+5
+发射功率为170 kW、等离子体未开启情况下的测试结果
+Fig.
+5
+Test results in condition of emission power 170 kW, plasma turned off
+图
+6
+发射功率为144 kW、等离子体开启情况下的测试结果
+Fig.
+6
+Test results in condition of emission power 144 kW, plasma turned on
+表
+1
+氩等离子体内部碰撞反应方程及类型
+Table
+1
+Collision reaction functions and types inside Ar plasma
+刘振林, 杨光, 段难, 等. 高功率微波导弹对战场环境的影响及对抗技术研究[J]. 微波学报,2020,36(增刊1):358-361.
+LIU Z L, YANG G, DUAN N,et al. Research on the impact of CHAMP on the battlefield environment and the countermeasure technology[J]. Journal of Microwaves,2020,36(Suppl 1):358-361.(in Chinese)
+冯奇, 傅镇波. 高功率微波武器典型场景应用分析[J]. 中国电子科学研究院学报,2021,16(9):916-920.
+FENG Q, FU Z B. Application analysis of HPM weapon in typical scenarios[J]. Journal of China Academy of Electronics and Information Technology,2021,16(9):916-920.(in Chinese)
+刘洋, 程立. 电磁脉冲防护技术研究现状[J]. 材料导报,2016,30(增刊2):272-275.
+LIU Y, CHENG L. Research status of electromagnetic pulse weapon and its protection technology[J]. Materials Review,2016,30(Suppl 2):272-275.(in Chinese)
+宋玮, 邵浩, 张治强, 等. 射频击穿等离子体对高功率微波传输特性的影响[J]. 物理学报,2014,63(6):158-162.
+SONG W, SHAO H, ZHANG Z Q,et al. High power microwave propagation properties in radio frequency breakdown plasma[J]. Acta Physica Sinica,2014,63(6):158-162.(in Chinese)
+KOURTZANIDIS K, BOEUF J P, ROGIER F. Three dimensional simulations of pattern formation during high-pressure,freely localized microwave breakdown in air[J]. Physics of Plasmas,2014,21(12):123513.
+赵朋程, 郭立新, 李慧敏.110 GHz高功率微波在大气击穿等离子体中的传输、反射和吸收[J]. 电波科学学报,2016,31(3):512-515.
+ZHAO P C, GUO L X, LI H M. Transmission,reflection and absorption of 110 GHz high-power microwave in air breakdown plasma[J]. Chinese Journal of Radio Science,2016,31(3):512-515.(in Chinese)
+PAYNE K, XU K, CHOI J H,et al. Multiphysics analysis of plasma-based tunable absorber for high-power microwave applications[J]. IEEE Transactions on Antennas and Propagation,2021,69(11):7624-7636.
+WANG H Y, HU F, HU B,et al. Characteristics of microwave breakdown in cavity filter under high power microwave environment[C]//Proceedings of 2020 IEEE MTT-S International Conference on Numerical Electromagnetic and Multiphysics Modeling and Optimization(NEMO),2020.
+郑灵, 赵青, 罗先刚, 等. 等离子体中电磁波传输特性理论与实验研究[J]. 物理学报,2012,61(15):343-349.
+ZHENG L, ZHAO Q, LUO X G,et al. Theoretical and experimental studies of electromagnetic wave transmission in plasma[J]. Acta Physica Sinica,2012,61(15):343-349.(in Chinese)
+李志刚, 陈宗胜. 等离子体与高功率微波相互作用中电子分布特性[J]. 国防科技大学学报,2020,42(1):10-17.
+LI Z G, CHEN Z S. Distributions of the electron in the interactions between high power microwave and plasma[J]. Journal of National University of Defense Technology,2020,42(1):10-17.(in Chinese)
+袁忠才, 时家明. 高功率微波与等离子体相互作用理论和数值研究[J]. 物理学报,2014,63(9):255-264.
+YUAN Z C, SHI J M. Theoretical and numerical studies on interactions between high-power microwave and plasma[J]. Acta Physica Sinica,2014,63(9):255-264.(in Chinese)
+HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of argon DC discharge under atmospheric pressure[J]. Plasma Science and Technology,2013,15(4):335-342.
+作者投稿
+投稿指南
+联系我们
+公众号
+返回顶部
+扫码关注
+官方微信
+您是今天第
+8952
+位访客
+总访问量：
+361020949
+电话：
+0731-87028030
+邮箱:journal@nudt.edu.cn
+地址：湖南省长沙市开福区德雅路109号
+邮政编码：410073
+备案号 
+：
+湘ICP备09019258号
+技术支持：北京勤云科技发展有限公司&lt;/pre&gt;</content:encoded></item><item><title>基于可编程集成光子信号处理芯片的微波通信干扰消除</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260510?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260510?tab=abstract</guid><description>基于可编程集成光子信号处理芯片的微波通信干扰消除
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+引用本文:
+董升, 张俊逸, 郑瑞祺, 等. 基于可编程集成光子信号处理芯片的微波通信干扰消除[J]. 国防科技大学学报, 2026, 48(5): 112-119.
+Citation:
+Dong Sheng, Zhang Junyi, Zheng Ruiqi, et al. Microwave communication interference cancellation using a programmable integrated photonic processor [J]. Journal of National University of Defense Technology, 2026, 48(5): 112-119.
+基于可编程集成光子信号处理芯片的微波通信干扰消除
+doi:
+10.11887/j.issn.1001-2486.26050011
+董升
+1, 2
+角色:
+第一作者
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+邮箱:
+dongsheng@stu.jnu.edu.cn
+简介:
+董升(2000一)，男，广东潮州人，硕士研究生，E-mail：dongsheng@stu.jnu.edu.cn。
+，
+ 张俊逸
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 郑瑞祺
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 陈敬旭
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 曾晨成
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 张杰君
+1, 2
+角色:
+通信作者
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+邮箱:
+zhangjiejun@jnu.edu.cn
+简介:
+张杰君（1988—），男，福建泉州人，教授，博士，博士生导师，E-mail：zhangjiejun@jnu.edu.cn。
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+基金项目:
+国家重点研发计划资助项目（2024YFB2807400）
+详细信息
+收起信息
+作者简介
+董升(2000一)，男，广东潮州人，硕士研究生，E-m</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; http://journal.nudt.edu.cn/gfkjdxxb/article/html/20260510?tab=abstract&lt;/p&gt;&lt;pre&gt;基于可编程集成光子信号处理芯片的微波通信干扰消除
+EI•CA•INSPEC•JST•SCOPUS
+中文核心期刊•CSCD•WJCI
+首页
+期刊介绍
+投稿指南
+来稿须知
+稿件要求
+录用修订
+稿件流程
+相关下载
+编委会
+出版声明
+出版道德声明
+出版伦理声明
+开放获取声明
+联系我们
+期刊订阅
+纸刊订阅
+E-mail订阅
+Rss
+AI检索
+Deepseek
+豆包
+文心一言
+通义
+讯飞星火
+Kimi
+English
+引用本文:
+董升, 张俊逸, 郑瑞祺, 等. 基于可编程集成光子信号处理芯片的微波通信干扰消除[J]. 国防科技大学学报, 2026, 48(5): 112-119.
+Citation:
+Dong Sheng, Zhang Junyi, Zheng Ruiqi, et al. Microwave communication interference cancellation using a programmable integrated photonic processor [J]. Journal of National University of Defense Technology, 2026, 48(5): 112-119.
+基于可编程集成光子信号处理芯片的微波通信干扰消除
+doi:
+10.11887/j.issn.1001-2486.26050011
+董升
+1, 2
+角色:
+第一作者
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+邮箱:
+dongsheng@stu.jnu.edu.cn
+简介:
+董升(2000一)，男，广东潮州人，硕士研究生，E-mail：dongsheng@stu.jnu.edu.cn。
+，
+ 张俊逸
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 郑瑞祺
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 陈敬旭
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 曾晨成
+1, 2
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+，
+ 张杰君
+1, 2
+角色:
+通信作者
+机构:
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+邮箱:
+zhangjiejun@jnu.edu.cn
+简介:
+张杰君（1988—），男，福建泉州人，教授，博士，博士生导师，E-mail：zhangjiejun@jnu.edu.cn。
+1. 暨南大学光子技术研究院 广东省光纤传感与通信技术重点实验室，广东 广州 510632
+2. 暨南大学 物理与光电工程学院，广东 广州 510632
+基金项目:
+国家重点研发计划资助项目（2024YFB2807400）
+详细信息
+收起信息
+作者简介
+董升(2000一)，男，广东潮州人，硕士研究生，E-mail：dongsheng@stu.jnu.edu.cn。
+通信作者
+张杰君（1988—），男，福建泉州人，教授，博士，博士生导师，E-mail：zhangjiejun@jnu.edu.cn。
+中图分类号:
+TN29
+文献标志码:
+A
+文章编号:
+1001-2486(2026)05-112-08
+Microwave communication interference cancellation using a programmable integrated photonic processor
+Dong Sheng
+1, 2
+Role:
+First Author
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+Email:
+dongsheng@stu.jnu.edu.cn
+，
+ Zhang Junyi
+1, 2
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+，
+ Zheng Ruiqi
+1, 2
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+，
+ Chen Jingxu
+1, 2
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+，
+ Zeng Chencheng
+1, 2
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+，
+ Zhang Jiejun
+1, 2
+Role:
+Corresponding Author
+Affiliation:
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+Email:
+zhangjiejun@jnu.edu.cn
+1. Guangdong Provincial Key Laboratory of Optical Fiber Sensing and Communications, Institute of Photonics Technology, Jinan University, Guangzhou 510632, China
+2. College of Physics &amp;amp; Optoelectronic Engineering, Jinan University, Guangzhou 510632, China
+摘要
+HTML全文
+图(6)表(1)
+参考文献(21)
+相似文献
+出版信息
+访问统计
+资源附件
+摘要
+针对复杂无线通信环境中由反射、散射和遮挡引起的多径传播，以及同频全双工、雷达通信一体化和收发共址平台中发射泄漏导致的自干扰对射频链路性能的影响，提出并实验验证了一种基于二维马赫-曾德尔干涉仪（Mach-Zehnder interferometer, MZI）光开关网络的片上可编程光子处理器。该处理器采用 16×16 端口前向传输架构，通过热光移相器阵列调节各 MZI 单元的光功率分束比，实现传输矩阵的可编程配置。依托同一硬件平台，分别构建用于多径干扰补偿的多抽头微波光子滤波器和用于自干扰对消的正负系数加权网络。在多径干扰补偿实验中，处理器可对初始误码率为18.30%、20.25%和19.93%的2 000 bit幅移键控多径受扰信号实现无差错恢复；在自干扰对消实验中，系统在1.95~2.05 GHz带宽内获得最高24.62 dB的干扰抑制。结果表明，该可编程集成光子处理器能够在同一片上平台中重构实现不同微波通信信号处理功能，为集成化、可重构微波光子干扰抑制系统提供实验依据。
+关键词
+微波光子学
+/
+硅光子学
+/
+可编程光子处理器
+/
+多径干扰消除
+/
+自干扰消除
+Abstract
+To address radio-frequency link degradation caused by multipath propagation induced by reflection, scattering and blockage, as well as self-interference caused by transmitter leakage in in-band full-duplex, integrated radar-communication and co-located transmitting/receiving platforms, an on-chip programmable photonic processor based on a two-dimensional MZI(Mach-Zehnder interferometer) optical switch network was proposed and experimentally demonstrated. A 16×16-port forward-transmission architecture was adopted, and thermo-optic phase shifters were used to tune the optical power splitting ratios of MZI units for programmable transmission-matrix configuration. Based on the same hardware platform, a multi-tap microwave photonic filter for multipath interference compensation and a positive/negative coefficient weighting network for self-interference cancellation were constructed. In the multipath interference cancellation experiment, error-free recovery was achieved for 2 000 bit amplitude shift keying signals with initial bit error rates of 18.30%, 20.25%, and 19.93%. In the self-interference cancellation experiment, a maximum self-interference suppression of 24.62 dB was obtained over the 1.95~2.05 GHz band. The results show that different microwave communication signal-processing functions can be reconfigured on the same integrated photonic platform, providing an experimental basis for compact and reconfigurable microwave photonic interference suppression systems.
+Keywords
+microwave photonics
+/
+silicon photonics
+/
+programmable photonic processor
+/
+multipath interference cancellation
+/
+self-interference cancellation
+1 集成光子处理器原理
+2 实验原理
+3 实验与结果
+3.1 芯片制备与封装
+3.2 多径干扰消除
+3.3 自干扰消除
+3.4 结果讨论
+4 结论
+随着第五代移动通信（5G）及后续通信系统的发展，无线链路面临更高的数据速率、更宽的工作带宽和更复杂的电磁传播环境。多径传播引起的码间干扰会降低接收信号质量并提高误码率（bit error rate, BER）；在同频全双工、雷达通信一体化和收发共址系统中，发射端泄漏到接收端的强自干扰信号还会压缩接收机动态范围，甚至淹没弱目标信号
+[
+1
+-
+2
+]
+。传统干扰抑制方法主要依赖数字信号处理或分立射频模拟电路
+[
+3
+-
+6
+]
+。数字方法具有算法灵活性，但在大带宽、低时延和低功耗场景会受采样速率、处理延迟和功耗约束
+[
+7
+]
+；分立模拟电路可在射频前端实现实时处理，但通常存在体积大、稳定性不足和可重构能力有限等问题
+[
+8
+]
+。
+微波光子技术具有大瞬时带宽、低传输损耗、抗电磁干扰和易于实现多通道并行处理等优势，已成为宽带射频信号处理的重要技术路线
+[
+9
+-
+10
+]
+。已有研究利用分立光学器件实现了多径干扰消除、自干扰对消、微波光子滤波和波束形成等功能
+[
+3
+,
+5
+,
+7
+,
+11
+-
+12
+]
+，但分立系统通常需要较多光纤连接和独立器件，系统稳定性和工程集成度仍难满足小型化应用需求。硅基集成光子技术兼具高集成密度、互补金属氧化物半导体（complementary metal-oxide-semiconductor, CMOS）工艺兼容性和热光调谐能力，为构建紧凑稳定的片上微波光子处理系统提供了可行平台
+[
+9
+,
+13
+]
+。
+在此背景下，可编程集成光子处理器通过片上马赫-曾德尔干涉仪（Mach-Zehnder interferometer, MZI）、微环谐振器等可调基本单元构成可重构网络，可在同一芯片中按需配置不同传输矩阵，从而支持多种光信号和微波光子信号处理功能
+[
+14
+-
+16
+]
+。然而，已有工作多集中于单一功能演示或通用架构验证，将可编程集成光子处理器用于实际微波通信干扰抑制，尤其是在同一硬件平台上分别实现多径干扰消除和自干扰消除仍需要更直接的实验支撑。需要强调的是，多径补偿和自干扰对消虽然对应不同通信问题，但在模拟域均可抽象为多通道信号的线性加权与解耦。
+针对上述问题，本研究设计了一种基于二维 MZI 光开关网络的片上可编程光子处理器。该处理器采用 16×16 端口前向传输架构，通过热光移相器调节 MZI 分束比，实现传输矩阵的可编程配置。在同一芯片平台上，处理器可重构为多抽头微波光子滤波器和正负系数加权网络，分别用于幅移键控（amplitude shift keying, ASK）多径干扰消除和 1.95~2.05 GHz 自干扰对消实验，以验证其面向可重构微波通信信号处理的适用性。
+本研究的总体目标是验证可编程集成光子处理器作为可复用模拟域信号处理内核的可行性，为未来高集成度、低时延、可现场重构的射频前端提供技术路径。该方向面向同频全双工通信、雷达通信一体化、收发共址平台和5G/6G自适应无线网络等场景；近期，关于雷达通信一体化波形、数字射频存储器欺骗干扰检测和无线电频谱认知的研究，也从波形协同、电磁对抗识别和频谱态势建模等角度体现了宽带、可重构前端处理需求
+[
+17
+-
+19
+]
+。若能在模数转换和后端数字信号处理（digital signal processing, DSP）之前完成部分多径解耦或自干扰抑制，将有助于降低接收机动态范围压力、采样带宽需求和后端均衡/对消算法复杂度。
+1 集成光子处理器原理
+本文设计的集成光子处理器采用二维耦合光开关网络架构。与传统一维串联结构相比，该架构可在水平和垂直方向布置MZI与多模干涉仪（multimode interferometer, MMI）单元，从而提高端口连接灵活性和片上面积利用率
+[
+20
+]
+。如
+图1
+所示，处理器包含 16 个输入端口和 16 个输出端口，输入端口分布于芯片左侧和底边，输出端口分布于右侧和上边。芯片共包含 32 个 MZI 单元和 16 个交叉单元；每个 MZI 单元由2个 2×2 MMI 耦合器、2个条形波导和1个基于热光效应的可调移相器构成。
+通过调节各 MZI 单元的相移量，处理器可控制不同输入端口到输出端口之间的光功率分配，从而形成可编程传输矩阵。其输入输出关系可写为
+y
+=
+T
+×
+x
+，其中
+T
+为由各 MZI 分束比共同决定的传输矩阵，
+x
+=[
+x
+1
+,
+x
+3
+,
+x
+5
+,
+x
+7
+,
+x
+9
+,
+x
+11
+,
+x
+13
+,
+x
+15
+]
+T
+为输入光功率向量，
+y
+=[
+y
+1
+,
+y
+3
+,
+y
+5
+,
+y
+7
+,
+y
+9
+,
+y
+11
+,
+y
+13
+,
+y
+15
+]
+T
+为输出向量。实际系统中，
+T
+的可实现范围受网络拓扑、器件插入损耗、移相器调谐范围和端口耦合损耗限制。因此，本文所述“可编程传输矩阵”主要指在该网络拓扑允许范围内对通道权重进行可重复配置，而非数学意义上的任意无约束矩阵。实验前需对各
+MZI
+单元进行电压-分束比标定，并结合输出端口光功率反馈修正通道间损耗差异。基于该矩阵加权能力，芯片可被重构为多抽头微波光子滤波器或正负系数加权网络，用于多径干扰消除和自干扰消除。
+需要说明的是，该二维MZI网络并不等同于可实现任意复矩阵的通用矩阵乘法器。若忽略损耗并仅考察场传输，相干MZI网格常可用酉变换或酉变换的子块近似描述。而本文实验主要利用输出光功率及调制后的射频幅度权重，实际可配置的是受拓扑、端口连接关系、无源损耗和热光调谐范围共同约束的有效传输矩阵。正、负抽头系数不是由无源光功率矩阵本身直接给出，而是结合马赫-曾德尔调制器（Mach-Zehnder modulator, MZM）正、负正交偏置实现符号翻转。因此，从应用层面看，该架构适合需要多通道幅度加权、端口重构和有限阶滤波/对消的模拟域任务，其局限性在于端口数有限、路径相关损耗会降低矩阵精度，热光调谐速度和静态功耗会限制快速自适应场景，并且完整复值矩阵或高速动态矩阵更新仍需要引入相干检测、更低功耗移相器或闭环校准机制。
+图
+1
+集成光子处理器示意图
+Fig.
+1
+Schematic diagram of the integrated photonic processor
+2 实验原理
+图2
+给出了基于所设计光子处理器的多径干扰消除系统。该系统利用具有正、负抽头系数的多抽头微波光子滤波器对多径信道响应进行补偿
+[
+21
+]
+。其原理为在自由空间内，存在的强反射面一般都是有限个数的，假设存在
+N
+-1个反射强度分别是
+R
+1
+,···,
+R
+N
+-1
+的反射面，与强度为
+R
+0
+的理想接收信号共同形成
+N
+条不同长度的信息传输路径，当理想传输信号的路径长度为
+L
+时，多径信号的路径长度分别为
+L
++Δ
+l
+1
+,···,
+L
++Δ
+l
+N
+-1
+。这些路径上的信号由接收天线接收并叠加为
+y
+multipath
+(
+t
+)，可表达为：
+图
+2
+基于所设计光子处理器的多径干扰消除系统
+Fig.
+2
+Multipath interference cancellation system based on the designed photonic processor
+y
+multipath
+(
+t
+)
+=
+R
+0
+x
+(
+t
+−
+L
+c
+)
++
+R
+1
+x
+(
+t
+−
+L
++
+Δ
+l
+1
+c
+)
++
+⋯
++
+R
+N
+−
+1
+x
+(
+t
+−
+L
++
+Δ
+l
+N
+−
+1
+c
+)
+（1）
+其中，
+c
+是电磁波在空气中传输的速度。对表达式(1)进行傅里叶变换有：
+Y
+multipath
+=
+R
+0
+e
+−
+j
+ω
+L
+c
+X
+(
+j
+ω
+)
++
+R
+1
+e
+−
+j
+ω
+L
++
+Δ
+l
+1
+c
+X
+(
+j
+ω
+)
++
+⋯
++
+R
+N
+−
+1
+e
+−
+j
+ω
+L
++
+Δ
+l
+N
+−
+1
+c
+X
+(
+j
+ω
+)
+（2）
+其中，
+ω
+为角频率。因此多径系统的传输方程为：
+（3）
+进而可得出多径解耦所需的系统响应为：
+H
+system
+(
+j
+ω
+)
+=
+1
+H
+multipath
+(
+j
+ω
+)
+（4）
+则多径补偿系统可实现的频率响应表达式为：
+H
+system
+(
+j
+ω
+)
+=
+∑
+k
+=
+0
+M
+S
+k
+e
+−
+j
+ω
+T
+k
+（5）
+其中：
+M
+代表所需的波长个数；
+S
+k
+表示不同波长的补偿系数，既可以是正数也可以是负数，其绝对值实际上反映了第
+k
+个载波所需设置的强度；
+T
+k
+则代表第
+k
+个波长对应的时延量，该时延量由激光波长和色散特性共同决定。
+本实验系统中多个可调激光器产生不同波长的光载波，经光子处理器完成通道预加权后，分别从两个输出端口进入 2×2 MZM。MZM 的两个光输入端分别偏置在正、负的正交偏置点，以实现正、负抽头系数。任意波形发生器（arbitrary waveform generator, AWG）产生受多径信道影响的ASK信号并加载至 MZM 的射频端口。调制后的多波长光信号经过色散模块产生波长相关时延，再由光电探测器（photodetector, PD）完成拍频探测，最终由示波器采集。通过调节光子处理器传输矩阵，可控制各波长通道权重，使合成滤波器响应与多径信道引入的失真相匹配，从而抑制码间干扰。
+图3
+给出了自干扰消除系统。接收端信号由目标信号（signal of interest, SOI）和自干扰信号（self-interference, SI）组成，二者均由 AWG 产生以模拟收发共址系统中的接收场景。AWG 通道 1 产生发射参考信号；通道 2 产生由自干扰分量和目标分量叠加而成的复合接收信号。参考信号经幅度和延时调节后形成补偿信号，并通过偏置于负正交点的 MZM1 调制到光载波上；复合接收信号通过偏置于正正交点的 MZM2 调制。光子处理器被配置为正负系数加权网络，用于精细调节补偿通道和接收通道的幅度关系。通过同时匹配幅度和延时，补偿信号在探测后与自干扰分量相消，而目标信号得以保留。
+图
+3
+基于所设计光子处理器的自干扰消除系统
+Fig.
+3
+Self-interference cancellation system based on the designed photonic processor
+3 实验与结果
+3.1 芯片制备与封装
+集成光子处理器基于 SOI 平台制备，显微镜照片如
+图4
+(a)所示。芯片采用垂直耦合光栅耦合器（grating coupler, GC），相邻 GC 间距为127 μm，焊盘（Pad）尺寸为75 μm × 55 μm。所有电极通过金线键合连接至外部印刷电路板（printed circuit board, PCB），封装后的芯片如
+图4
+(b)所示。封装设计为多通道电压控制和稳定光纤耦合提供了接口，有利于降低实验过程中由机械扰动和电连接不稳定引起的权重漂移。
+图
+4
+集成光子处理器图像
+Fig.
+4
+Images of the integrated photonic processor
+在芯片制备与封装过程中，需要重点控制波导侧壁粗糙度、MMI 分束比偏差、交叉波导附加损耗、热光移相器电极电阻一致性、热串扰、光纤阵列与光栅耦合器的对准误差，以及金线键合后的电连接可靠性。对于可编程处理器而言，除功能演示外，还应系统表征芯片总插入损耗、不同输入-输出端口之间的损耗一致性、光栅耦合器耦合损耗、MZI 标定后残余权重误差和重复配置稳定性。当前实验主要采用输出端口光功率反馈对通道间相对损耗进行补偿，以保证多径补偿和自干扰对消功能演示；完整 16×16 端口损耗矩阵、校准后残余通道不一致性和长期重复配置误差尚未在本轮实验中系统统计。因此，本文将这些指标列为后续器件级评估的核心内容，并在结论中避免将损耗均匀性作为已充分量化的结论。
+3.2 多径干扰消除
+基于
+图2
+所示实验系统，本文假设存在两个反射面形成多径效应，包含直达的目标信号在内存在三条路径。路径距离分别为0、1.14 m、2.28 m，根据实际可能设置反射相对强度分别为42.891 2、24.775 2、24.478 4。通过式(3)计算得出多径参数，并通过式(5)计算得出补偿系统所需的各项系数。在本实验中，作为载波的激光器输出波长分别设置为1 560 nm、1 556.180 7 nm、1 552.361 1 nm、1 548.541 7 nm、1 544.722 2 nm、1 540.902 8 nm、1 537.083 4 nm，其对应的抽头系数为23.314 8、-13.467 3、-5.526 9、10.878 4、-3.129 4、-4.400 7、4.328 0，实验中采用的色散模块的色散系数为
+D
+=-995.6 ps/nm。相邻光载波波长间隔约为3.819 4 nm，根据Δ
+τ
+=|
+D|
+Δ
+λ
+可得相邻抽头时延约为3.80 ns，与1.14 m 路径差对应的自由空间传播延时（约3.80 ns）基本一致；2.28 m 最大路径差对应的附加延时约为7.60 ns，处于多抽头滤波器可覆盖的时延窗口内。需要说明的是，均匀抽头并不是该方案的固有限制。由于实验所用激光器波长可连续调谐，也可通过设置非等间隔波长实现非均匀抽头时延；进一步增加激光器数量或复用更多光载波，还可扩展抽头数和矩阵加权自由度，以适配更复杂的多径信道。最大可补偿时延主要由色散系数、可用波长范围和抽头数量共同决定，实际应用中应使滤波器时延窗口覆盖待补偿信道的最大超额路径时延。
+通过阵列直流源（NI PXIe1092）向光子处理器施加控制电压，以配置芯片传输矩阵。基于求解多径信道响应得到相对应的多径信道的衰减参数，对芯片内各 MZI 单元热光移相器电压进行调节，精确调控各波长通道对应的矩阵权重，通过矩阵加权实现多径信道均衡，从而抵消码间串扰以恢复目标信号。多径干扰消除实验采用信号长度为2 000 bit 的ASK调制信号，由 AWG（Keysight M8194A）产生。通过调节 MZI 单元驱动电压配置具有负抽头系数的多抽头微波光子滤波器响应，使其抵消多径信道引入的等效冲激响应。处理后的光信号经 PD 探测，并由示波器（LeCroy 1036Zi）采集。为保证结果可比较，补偿前后信号采用相同的采样和判决条件计算BER。
+恢复信号波形如
+图5
+所示。图上方给出了理想 ASK 信号、受多径干扰的接收信号和处理器补偿后恢复信号的波形对比，图下方为局部放大结果。可以看出，多径信道导致接收波形出现明显码间串扰和判决裕量下降；经光子处理器配置的补偿滤波器处理后，恢复信号与理想信号的波形一致性明显提高。对于初始BER为 18.30% 的多径受扰信号，处理后在 2 000 bit 测试序列中未观测到误码。此外，本文对初始 BER 分别为 20.25% 和 19.93% 的两组多径 ASK 信号进行了重复测试，处理后同样未观测到误码。需要指出的是，本文 BER 结果基于有限长度测试序列，主要用于验证处理器的补偿能力；若用于系统级链路评估，还需进一步扩大比特数并测试不同信道条件下的 BER 曲线。
+图
+5
+多径干扰消除系统实验结果
+Fig.
+5
+Experimental results of the multipath interference cancellation system
+3.3 自干扰消除
+自干扰消除实验系统如
+图3
+所示。在该配置中，光子处理器被编程为正负系数加权网络，用于生成与自干扰信号幅度相近、相位相反的对消分量。AWG（Keysight M8194A）通道 1 产生频率范围为 1.95~2.05 GHz 的线性调频（linear frequency modulation, LFM）信号，作为自干扰参考信号；该信号经幅度和延时调节后形成补偿信号，并通过偏置于负正交点的 MZM1 调制到光载波上。AWG 通道 2 产生模拟接收信号，该信号由通道 1 的 LFM 自干扰分量和目标信号叠加而成，二者幅度权重为 1 ∶0.1，并对目标信号引入 100 ns 延时；复合接收信号通过偏置于正正交点的 MZM2 调制到光载波上。实验中通过光子处理器精细调节两路光信号权重，并结合电域延时调节实现自干扰对消。处理后的信号由示波器（Keysight DSAZ594A）捕获并分析。
+在自干扰消除实验中，将两路输入信号分别输入光子处理器的不同端口，自干扰信号配置为反相负权重，目标信号保留正向权重，通过匹配两路信号的幅度关系，在光域通过矩阵加权实现干扰分量对消以保留目标信号，最终完成宽带自干扰抑制。
+图6
+(a)显示了消除前的接收频谱，自干扰泄漏信号占据 1.95~2.05 GHz 工作频带并掩盖目标信号。
+图6
+(b)为经光子处理器加权和延时匹配后的频谱结果。实验结果表明，系统在 1.95~2.05 GHz 带宽内实现了最高 24.62 dB 的自干扰抑制。该结果验证了所设计处理器在宽带模拟域自干扰对消中的可行性，也说明该芯片可通过传输矩阵重构承担与多径补偿不同的模拟域加权任务。
+图
+6
+自干扰消除系统实验结果
+Fig.
+6
+Experimental results of the self-interference cancellation system
+需要指出的是，本实验采用100 MHz带宽主要用于原理验证，以清晰展示可编程集成光子处理器对自干扰消除任务的重构能力，并不意味着所提出平台的带宽上限仅为100 MHz。本文芯片承担的是光域矩阵加权功能，核心网络并非窄带电谐振结构；实际可处理瞬时带宽主要受调制器、光电探测器、射频信号源、示波器以及延时匹配精度等外部链路条件共同限制。因此，微波光子优势在本工作中主要体现为模拟域多通道并行加权、射频前端干扰预处理以及随宽带射频/光电器件升级而扩展带宽的结构潜力。
+3.4 结果讨论
+上述实验结果表明，二维 MZI 光开关网络的核心作用不是替代单一滤波器或单一对消器，而是通过可编程传输矩阵在同一片上平台中提供可重构的多通道权重控制能力。在多径干扰消除实验中，不同波长通道经色散后形成具有相对时延的抽头，光子处理器负责调节各抽头权重，使滤波响应逼近多径信道的补偿响应；在自干扰消除实验中，处理器通过正负系数加权实现参考通道与接收通道的幅度匹配，并结合延时调节完成宽带模拟域相消。两类实验共享同一处理器硬件，说明该架构具备面向不同微波通信任务的功能复用能力。
+与分立微波光子系统相比，片上可编程处理器有利于减少光纤连接和分立器件数量，从而提升系统紧凑性和环境稳定性；与专用集成器件相比，可编程结构可通过电控方式重新配置功能，适用于信道条件变化或处理任务切换的场景。本文实验重点在于验证同一可编程集成光子处理器对两类典型微波通信干扰抑制任务的可重构适配能力。围绕工程应用，后续可进一步结合更长比特序列、复杂调制格式、动态信道条件和长时间稳定性测试，对系统级性能进行扩展评估。
+对于自干扰对消实验，热光移相器的相位漂移会直接改变两路信号的相对幅度和相位，从而使残余自干扰随时间升高并降低对消深度。长时间运行时，芯片温度、环境温度、驱动电压噪声和热串扰均可能造成权重漂移。工程上可通过温控封装、输出光功率监测、周期性 MZI 重新标定和闭环反馈控制来抑制漂移；若需要更快的自适应跟踪，还需采用低功耗高速移相器或与数字控制算法联合实现。本文当前未进行长时间闭环稳定性测试，因此 24.62 dB 结果主要反映现有实验条件下的峰值对消能力，长期稳定抑制深度仍需后续系统评估。
+与已有工作的比较见
+表1
+。已有分立微波光子系统在多径补偿或自干扰对消单项指标上已取得较好结果，例如文献[7]报道了500 MHz瞬时带宽内约25 dB的自干扰抑制。本文当前实现了100 MHz带宽和24.62 dB抑制深度，其先进性主要体现在首次实现同一片上可编程光子处理器两类通信干扰抑制。
+表
+1
+本文与已有代表性工作的比较
+Tab.
+1
+Comparison between this work and representative reported works
+4 结论
+本文提出并实验验证了一种基于二维 MZI 光开关网络的片上可编程光子处理器，并将其用于微波通信信号干扰消除。该处理器采用 16×16 端口前向传输架构，通过热光移相器阵列配置片上传输矩阵，可在同一硬件平台上重构实现多抽头微波光子滤波和正负系数加权两类功能。实验结果表明，在多径干扰消除中，处理器对初始 BER 为 18.30%、20.25% 和 19.93% 的三组 ASK 受扰信号均实现了 2 000 bit 测试序列下的无误码恢复；在自干扰消除中，系统于 1.95~2.05 GHz 带宽内获得最高 24.62 dB 的干扰抑制。上述结果说明，可编程集成光子处理器具备在同一片上平台中切换不同微波光子信号处理功能的能力。与分立微波光子系统相比，该方案在集成度、稳定性和可重构性方面具有潜在优势；与专用集成器件相比，其功能配置更灵活。
+进一步看，该技术为未来在射频前端完成部分多径解耦和自干扰抑制，进而降低后端DSP负担提供了初步实验依据。后续研究将围绕降低片上损耗与控制功耗、提升热光调谐速度、完善矩阵自动校准方法以及动态宽带信道条件下的系统验证展开。
+图
+1
+集成光子处理器示意图
+Fig.
+1
+Schematic diagram of the integrated photonic processor
+下载:
+全尺寸图片
+图
+2
+基于所设计光子处理器的多径干扰消除系统
+Fig.
+2
+Multipath interference cancellation system based on the designed photonic processor
+下载:
+全尺寸图片
+图
+3
+基于所设计光子处理器的自干扰消除系统
+Fig.
+3
+Self-interference cancellation system based on the designed photonic processor
+下载:
+全尺寸图片
+图
+4
+集成光子处理器图像
+Fig.
+4
+Images of the integrated photonic processor
+下载:
+全尺寸图片
+图
+5
+多径干扰消除系统实验结果
+Fig.
+5
+Experimental results of the multipath interference cancellation system
+下载:
+全尺寸图片
+图
+6
+自干扰消除系统实验结果
+Fig.
+6
+Experimental results of the self-interference cancellation system
+下载:
+全尺寸图片
+表
+1
+本文与已有代表性工作的比较
+Tab.
+1
+Comparison between this work and representative reported works
+下载:
+全尺寸图片
+图
+1
+集成光子处理器示意图
+Fig.
+1
+Schematic diagram of the integrated photonic processor
+图
+2
+基于所设计光子处理器的多径干扰消除系统
+Fig.
+2
+Multipath interference cancellation system based on the designed photonic processor
+图
+3
+基于所设计光子处理器的自干扰消除系统
+Fig.
+3
+Self-interference cancellation system based on the designed photonic processor
+图
+4
+集成光子处理器图像
+Fig.
+4
+Images of the integrated photonic processor
+图
+5
+多径干扰消除系统实验结果
+Fig.
+5
+Experimental results of the multipath interference cancellation system
+图
+6
+自干扰消除系统实验结果
+Fig.
+6
+Experimental results of the self-interference cancellation system
+表
+1
+本文与已有代表性工作的比较
+Tab.
+1
+Comparison between this work and representative reported works
+[1]
+Sabharwal A, Schniter P, Guo Dongning, et al. In-band full-duplex wireless: challenges and opportunities[J]. IEEE Journal on Selected Areas in Communications, 2014, 32(9): 1637-1652.
+[2]
+Morgan D R. Adaptive multipath cancellation for digital data communications[J]. IEEE Transactions on Communications, 1978, 26(9): 1380-1390.
+[3]
+Zhou Wangwei, Xiang Peng, Niu Zhenyi, et al. Wideband optical multipath interference cancellation based on a dispersive element[J]. IEEE Photonics Technology Letters, 2016, 28(8): 849-851.
+[4]
+Suarez J, Prucnal P R. System-level performance and characterization of counter-phase optical interference cancellation[J]. Journal of Lightwave Technology, 2010, 28(12): 1821-1831.
+[5]
+Chang M P, Lee C-L, Wu Ben, et al. Adaptive optical self-interference cancellation using a semiconductor optical amplifier[J]. IEEE Photonics Technology Letters, 2015, 27(9): 1018-1021.
+[6]
+Chang J, Prucnal P R. A novel analog photonic method for broadband multipath interference cancellation[J]. IEEE Microwave and Wireless Components Letters, 2013, 23(7): 377-379.
+[7]
+Kolodziej K E, Yegnanarayanan S, Perry B T. Photonic-enabled RF canceller for wideband in-band full-duplex wireless systems[J]. IEEE Transactions on Microwave Theory and Techniques, 2019, 67(5): 2076-2086.
+[8]
+Zhuang Leimeng, Roeloffzen C G H, Hoekman M, et al. Programmable photonic signal processor chip for radio frequency applications[J]. Optica, 2015, 2(10): 854-859.
+[9]
+Bogaerts W, Pérez D, Capmany J, et al. Programmable photonic circuits[J]. Nature, 2020, 586: 207-216.
+[10]
+Yao Jianping. Microwave photonics[J]. Journal of Lightwave Technology, 2009, 27(3): 314-335.
+[11]
+Suarez J, Kravtsov K, Prucnal P R. Incoherent method of optical interference cancellation for radio-frequency communications[J]. IEEE Journal of Quantum Electronics, 2009, 45(4): 402-408.
+[12]
+Han Moxuan, Chen Yang. Digitally assisted photonic analog domain self-interference cancellation for in-band full-duplex MIMO systems via the LS algorithm with adaptive order[J]. Optics Letters, 2022, 47(18): 4774-4777.
+[13]
+Pérez D, Gasulla I, Crudgington L, et al. Multipurpose silicon photonics signal processor core[J]. Nature Communications, 2017, 8: 636.
+[14]
+Zhang Weifeng, Yao Jianping. Silicon-based integrated microwave photonics[J]. IEEE Journal of Quantum Electronics, 2016, 52(1): 0600412.
+[15]
+Yao Jianping. Microwave photonic systems[J]. Journal of Lightwave Technology, 2022, 40(20): 6595-6607.
+[16]
+Marpaung D, Yao Jianping, Capmany J. Integrated microwave photonics[J]. Nature Photonics, 2019, 13(2): 80-90.
+[17]
+唐波, 吴文俊, 夏学成, 等. 雷达通信一体化波形设计综述[J]. 国防科技大学学报, 2026, 48(2): 349-366.
+Tang Bo, Wu Wenjun, Xia Xuecheng, et al. Survey on dual-function radar-communication waveform design[J]. Journal of National University of Defense Technology, 2026, 48(2): 349-366. (in Chinese)
+[18]
+张顺生, 陈爽, 王文钦. 面向数字射频存储的雷达欺骗干扰检测方法[J]. 国防科技大学学报, 2024, 46(2): 174-181.
+Zhang Shunsheng, Chen Shuang, Wang Wenqin. Radar deception jamming detection method with digital radio frequency memory[J]. Journal of National University of Defense Technology, 2024, 46(2): 174-181. (in Chinese)
+[19]
+刘志远, 宋令阳, 刘庆昱, 等. 生成式人工智能赋能无线电频谱认知: 进展与挑战[J]. 国防科技大学学报, 2026, 48(2): 367-381.
+Liu Zhiyuan, Song Lingyang, Liu Qingyu, et al. Generative artificial intelligence assisted radio spectrum cognition: advances and challenges[J]. Journal of National University of Defense Technology, 2026, 48(2): 367-381. (in Chinese)
+[20]
+Pérez D, Gasulla I, Capmany J, et al. Reconfigurable lattice mesh designs for programmable photonic processors[J]. Optics Express, 2016, 24(11): 12093-12106.
+[21]
+Yao Jianping. Photonics to the rescue: a fresh look at microwave photonic filters[J]. IEEE Microwave Magazine, 2015, 16(8): 46-60
+PDF下载
+XML下载
+导出引用
+引用提醒
+图(6)
+/
+表(1)
+手机扫码阅读
+引用本文
+董升, 张俊逸, 郑瑞祺, 等. 基于可编程集成光子信号处理芯片的微波通信干扰消除[J]. 国防科技大学学报, 2026, 48(5): 112-119.
+复制
+Dong Sheng, Zhang Junyi, Zheng Ruiqi, et al. Microwave communication interference cancellation using a programmable integrated photonic processor [J]. Journal of National University of Defense Technology, 2026, 48(5): 112-119.
+Copy
+计量
+文章访问量:
+276
+HTML全文浏览量:
+275
+PDF下载量:
+589
+被引次数:
+0
+图
+1
+集成光子处理器示意图
+Fig.
+1
+Schematic diagram of the integrated photonic processor
+图
+2
+基于所设计光子处理器的多径干扰消除系统
+Fig.
+2
+Multipath interference cancellation system based on the designed photonic processor
+图
+3
+基于所设计光子处理器的自干扰消除系统
+Fig.
+3
+Self-interference cancellation system based on the designed photonic processor
+图
+4
+集成光子处理器图像
+Fig.
+4
+Images of the integrated photonic processor
+图
+5
+多径干扰消除系统实验结果
+Fig.
+5
+Experimental results of the multipath interference cancellation system
+图
+6
+自干扰消除系统实验结果
+Fig.
+6
+Experimental results of the self-interference cancellation system
+表
+1
+本文与已有代表性工作的比较
+Tab.
+1
+Comparison between this work and representative reported works
+Sabharwal A, Schniter P, Guo Dongning, et al. In-band full-duplex wireless: challenges and opportunities[J]. IEEE Journal on Selected Areas in Communications, 2014, 32(9): 1637-1652.
+Morgan D R. Adaptive multipath cancellation for digital data communications[J]. IEEE Transactions on Communications, 1978, 26(9): 1380-1390.
+Zhou Wangwei, Xiang Peng, Niu Zhenyi, et al. Wideband optical multipath interference cancellation based on a dispersive element[J]. IEEE Photonics Technology Letters, 2016, 28(8): 849-851.
+Suarez J, Prucnal P R. System-level performance and characterization of counter-phase optical interference cancellation[J]. Journal of Lightwave Technology, 2010, 28(12): 1821-1831.
+Chang M P, Lee C-L, Wu Ben, et al. Adaptive optical self-interference cancellation using a semiconductor optical amplifier[J]. IEEE Photonics Technology Letters, 2015, 27(9): 1018-1021.
+Chang J, Prucnal P R. A novel analog photonic method for broadband multipath interference cancellation[J]. IEEE Microwave and Wireless Components Letters, 2013, 23(7): 377-379.
+Kolodziej K E, Yegnanarayanan S, Perry B T. Photonic-enabled RF canceller for wideband in-band full-duplex wireless systems[J]. IEEE Transactions on Microwave Theory and Techniques, 2019, 67(5): 2076-2086.
+Zhuang Leimeng, Roeloffzen C G H, Hoekman M, et al. Programmable photonic signal processor chip for radio frequency applications[J]. Optica, 2015, 2(10): 854-859.
+Bogaerts W, Pérez D, Capmany J, et al. Programmable photonic circuits[J]. Nature, 2020, 586: 207-216.
+Yao Jianping. Microwave photonics[J]. Journal of Lightwave Technology, 2009, 27(3): 314-335.
+Suarez J, Kravtsov K, Prucnal P R. Incoherent method of optical interference cancellation for radio-frequency communications[J]. IEEE Journal of Quantum Electronics, 2009, 45(4): 402-408.
+Han Moxuan, Chen Yang. Digitally assisted photonic analog domain self-interference cancellation for in-band full-duplex MIMO systems via the LS algorithm with adaptive order[J]. Optics Letters, 2022, 47(18): 4774-4777.
+Pérez D, Gasulla I, Crudgington L, et al. Multipurpose silicon photonics signal processor core[J]. Nature Communications, 2017, 8: 636.
+Zhang Weifeng, Yao Jianping. Silicon-based integrated microwave photonics[J]. IEEE Journal of Quantum Electronics, 2016, 52(1): 0600412.
+Yao Jianping. Microwave photonic systems[J]. Journal of Lightwave Technology, 2022, 40(20): 6595-6607.
+Marpaung D, Yao Jianping, Capmany J. Integrated microwave photonics[J]. Nature Photonics, 2019, 13(2): 80-90.
+唐波, 吴文俊, 夏学成, 等. 雷达通信一体化波形设计综述[J]. 国防科技大学学报, 2026, 48(2): 349-366.
+Tang Bo, Wu Wenjun, Xia Xuecheng, et al. Survey on dual-function radar-communication waveform design[J]. Journal of National University of Defense Technology, 2026, 48(2): 349-366. (in Chinese)
+张顺生, 陈爽, 王文钦. 面向数字射频存储的雷达欺骗干扰检测方法[J]. 国防科技大学学报, 2024, 46(2): 174-181.
+Zhang Shunsheng, Chen Shuang, Wang Wenqin. Radar deception jamming detection method with digital radio frequency memory[J]. Journal of National University of Defense Technology, 2024, 46(2): 174-181. (in Chinese)
+刘志远, 宋令阳, 刘庆昱, 等. 生成式人工智能赋能无线电频谱认知: 进展与挑战[J]. 国防科技大学学报, 2026, 48(2): 367-381.
+Liu Zhiyuan, Song Lingyang, Liu Qingyu, et al. Generative artificial intelligence assisted radio spectrum cognition: advances and challenges[J]. Journal of National University of Defense Technology, 2026, 48(2): 367-381. (in Chinese)
+Pérez D, Gasulla I, Capmany J, et al. Reconfigurable lattice mesh designs for programmable photonic processors[J]. Optics Express, 2016, 24(11): 12093-12106.
+Yao Jianping. Photonics to the rescue: a fresh look at microwave photonic filters[J]. IEEE Microwave Magazine, 2015, 16(8): 46-60
+作者投稿
+投稿指南
+联系我们
+公众号
+返回顶部
+扫码关注
+官方微信
+您是今天第
+位访客
+总访问量：
+361020949
+电话：
+0731-87028030
+邮箱:journal@nudt.edu.cn
+地址：湖南省长沙市开福区德雅路109号
+邮政编码：410073
+备案号 
+：
+湘ICP备09019258号
+技术支持：北京勤云科技发展有限公司&lt;/pre&gt;</content:encoded></item></channel></rss>

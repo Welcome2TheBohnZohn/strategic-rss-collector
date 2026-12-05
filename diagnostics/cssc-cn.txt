@@ -6,7 +6,7 @@ Include regex: cssc\.net\.cn/n5/n18/c\d+/content\.html
 Include text regex: 
 
 Candidate links: 10
-All links discovered: 287
+All links discovered: 288
 
 === MATCHED CANDIDATES ===
 
@@ -22,14 +22,14 @@ http://www.cssc.net.cn/n5/n18/c34429/content.html
   匹克聚力 船承精彩｜中船集团在沪单位职工匹克球赛圆满落幕
 http://www.cssc.net.cn/n5/n18/c34414/content.html
   中船集团各单位开展形式多样的“消防宣传月”活动（二）
-http://www.cssc.net.cn/n5/n18/c34390/content.html
-  “爱达·花城号”命名暨首航仪式举行 王国强出席并致辞
 http://www.cssc.net.cn/n5/n18/c34435/content.html
   成果入选 价值跃升 中船品牌建设取得新进展
-http://www.cssc.net.cn/n5/n18/c34389/content.html
-  仲传讲科普｜带你看看大型邮轮如何行稳致远
 http://www.cssc.net.cn/n5/n18/c34438/content.html
   红色中船｜向深蓝——载人深潜精神
+http://www.cssc.net.cn/n5/n18/c34443/content.html
+  倒计时3天！珠海见！
+http://www.cssc.net.cn/n5/n18/c34445/content.html
+  倒计时2天！
 
 === ALL DISCOVERED LINKS ===
 
@@ -77,6 +77,10 @@ http://www.cssc.net.cn/n5/n1255/index.html
   头条新闻
 http://www.cssc.net.cn/n5/n1390/index.html
   上市公司
+http://www.cssc.net.cn/n5/n18/c34445/content.html
+  倒计时2天！
+http://www.cssc.net.cn/n5/n18/c34443/content.html
+  倒计时3天！珠海见！
 http://www.cssc.net.cn/n5/n18/c34438/content.html
   红色中船｜向深蓝——载人深潜精神
 http://www.cssc.net.cn/n5/n18/c34437/content.html
@@ -93,10 +97,6 @@ http://www.cssc.net.cn/n5/n18/c34401/content.html
   喜报！中船集团在第五届中央企业熠星创新创意大赛斩获多项荣誉
 http://www.cssc.net.cn/n5/n18/c34392/content.html
   第十九届“振兴杯”海洋专项赛中船集团选拔赛暨“砺刃·2026”中船青年职业技能大...
-http://www.cssc.net.cn/n5/n18/c34390/content.html
-  “爱达·花城号”命名暨首航仪式举行 王国强出席并致辞
-http://www.cssc.net.cn/n5/n18/c34389/content.html
-  仲传讲科普｜带你看看大型邮轮如何行稳致远
 http://www.cssc.net.cn/n5/n18/index_6204_1.html
 http://www.cssc.net.cn/n5/n18/index_6204_2.html
 http://www.cssc.net.cn/n5/n18/index_6204_3.html
@@ -311,6 +311,7 @@ http://www.cssc.net.cn/n5/n18/index_6204_211.html
 http://www.cssc.net.cn/n5/n18/index_6204_212.html
 http://www.cssc.net.cn/n5/n18/index_6204_213.html
 http://www.cssc.net.cn/n5/n18/index_6204_214.html
+http://www.cssc.net.cn/n5/n18/index_6204_215.html
 http://www.cssc.net.cn/n129/n131/index.html
   联系我们
 http://www.cssc.net.cn/n129/n133/index.html

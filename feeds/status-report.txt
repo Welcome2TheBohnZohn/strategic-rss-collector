@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-04 21:05:55 UTC
+Generated: 2026-12-05 08:06:42 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 532
+  Links discovered: 531
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -234,7 +234,7 @@ Call log:
   Start URL: http://www.cssc.net.cn/n5/n18/index.html
   Resolved URL: http://www.cssc.net.cn/n5/n18/index.html
   HTTP: 200
-  Links discovered: 287
+  Links discovered: 288
   Candidate links/items: 10
   Attempted items/articles: 10
   Items/articles with text: 10
@@ -329,10 +329,10 @@ Call log:
   HTTP: 200
   Links discovered: 1988
   Candidate links/items: 50
-  Attempted items/articles: 50
-  Items/articles with text: 3
-  Items/articles with dates: 3
-  RSS feed items: 3
+  Attempted items/articles: 14
+  Items/articles with text: 12
+  Items/articles with dates: 8
+  RSS feed items: 12
   SSL verification: OFF
   Request timeout: 12s
   Max retries: 1
