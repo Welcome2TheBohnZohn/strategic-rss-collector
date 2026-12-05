@@ -100,6 +100,8 @@ https://www.avic.com/js/swiper-3.4.2.jquery.min.js
   swiper-3.4.2.jquery.min.js
 https://www.avic.com/css/swiper-3.4.2.min.css
   swiper-3.4.2.min.css
+https://www.avic.com/ztjj/zghkgyjtlxdsljzghz/
+  zghkgyjtlxdsljzghz
 https://www.avic.com/v3/css/bootstrap.min.css
   bootstrap.min.css
 https://www.avic.com/v3/css/v3-framework.css
@@ -108,8 +110,6 @@ https://www.avic.com/js/jquery.pseudo.js
   jquery.pseudo.js
 https://www.avic.com/v3/js/bootstrap.min.js
   bootstrap.min.js
-https://www.avic.com/ztjj/xxgcddesjwzqhjs/
-  xxgcddesjwzqhjs
 
 === ALL DISCOVERED LINKS ===
 
@@ -313,7 +313,7 @@ https://www.avic.com/c/2026-11-27/649762.shtml
 https://www.avic.com/c/2026-11-24/649724.shtml
   国务院国资委党委传达学习习近平总书记近期重要讲话重要文章精神
 https://www.avic.com/ztjj/xxgcddesjwzqhjs/
-https://www.avic.com/ztjj/srxxgcxjpdjsx/
+https://www.avic.com/ztjj/zghkgyjtlxdsljzghz/
 https://www.avic.com/ztjj/qzzggcdcl105zn/
 https://cqjypt.avic.com/
 https://www.avic.com/dsxxjyzt/
@@ -390,7 +390,7 @@ https://www.avic.com/upload/resources/image/2021/03/26/36217_431x251c.jpg
 https://www.avic.com/upload/resources/image/2021/03/26/36218_431x251c.jpg
 https://www.avic.com/upload/resources/image/2026/11/03/QNW0OQBUKU2XWPNYEQ3DKQBXKQ3U_270x99c.png
 https://www.avic.com/images/picture404-0.png
-https://www.avic.com/upload/resources/image/2026/06/30/KU3XOQBYLBWKCPN0EQ3DERBVKA3A_270x99c.png
+https://www.avic.com/upload/resources/image/2026/12/05/K24KQQB0KNWXSPN1EQ3DKQN0LE5U_270x99c.png
 https://www.avic.com/upload/resources/image/2026/06/25/KE2DSSB3K640KPPBEQ3DERBUKM3U_270x99c.png
 https://www.avic.com/upload/resources/image/2025/01/15/160309_270x99c.png
 https://www.avic.com/upload/resources/image/2021/03/31/36308_270x99c.jpg

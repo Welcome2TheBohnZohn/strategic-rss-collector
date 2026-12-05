@@ -12,10 +12,12 @@ All links discovered: 242
 
 http://www.mod.gov.cn/gfbw/fgwx/16482016.html
   全国人大常委会表决通过新修订的国防动员法
-http://www.mod.gov.cn/gfbw/jsxd/16502077.html
-  中柬“金龙-2026”联合演习开始
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
+http://www.mod.gov.cn/gfbw/qwfb/16504056.html
+  以管党治党新成效开创强军兴军新局面——全军学习贯彻党的二十届五中全会精神宣讲团宣讲活动综述
+http://www.mod.gov.cn/gfbw/qwfb/16504041.html
+  中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.mod.gov.cn/gfbw/sy/rt/16503176.html
   习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
 http://www.mod.gov.cn/gfbw/qwfb/16503155.html
@@ -32,12 +34,12 @@ http://www.mod.gov.cn/gfbw/qwfb/16503367.html
   中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16502144.html
   国防部介绍全军学习贯彻党的二十届五中全会精神宣讲团巡回宣讲情况
+http://www.mod.gov.cn/gfbw/jsxd/16503953.html
+  中柬“金龙-2026”联合演习海空方向专项训练时突遇渔民落水
 http://www.mod.gov.cn/gfbw/tp_214132/16503999.html
   军网记者带你看航展丨海军三艘主战舰艇集中抵达广东珠海参加航展
-http://www.mod.gov.cn/gfbw/jsxd/16502634.html
-  "吉祥方舟"号医院船同中国第34批援赤几医疗队联合开展诊疗
-http://www.mod.gov.cn/gfbw/qwfb/16503716.html
-  2026西太海军论坛人道主义救援减灾研讨与桌面推演开幕
+http://www.mod.gov.cn/gfbw/jsxd/16504062.html
+  中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/sy/tt_214026/16503749.html
   中央军委印发《关于加强和改进选人用人工作的若干措施》
 http://www.mod.gov.cn/gfbw/gfjy_index/16503554.html
@@ -74,8 +76,6 @@ http://www.mod.gov.cn/gfbw/sy/rt/16503986.html
   海军参加第十六届中国航展舰艇编队抵达珠海
 http://www.mod.gov.cn/gfbw/qwfb/16502206.html
   2026年11月国防部例行记者会文字实录
-http://www.mod.gov.cn/gfbw/qwfb/16503983.html
-  海军参加第十六届中国航展舰艇编队抵达珠海
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16502840.html
@@ -318,20 +318,20 @@ http://www.mod.gov.cn/gfbw/qwfb/16503217.html
   习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/qwfb/16503155.html
   习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表
-http://www.mod.gov.cn/gfbw/qwfb/16503187.html
-  经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》
+http://www.mod.gov.cn/gfbw/qwfb/16504056.html
+  以管党治党新成效开创强军兴军新局面——全军学习贯彻党的二十届五中全会精神宣讲团宣讲活动综述
 http://www.mod.gov.cn/gfbw/qwfb/16502206.html
   2026年11月国防部例行记者会文字实录
+http://www.mod.gov.cn/gfbw/qwfb/16503187.html
+  经中央军委批准 中央军委办公厅印发《关于恢复和弘扬人民军队优良传统的意见》
+http://www.mod.gov.cn/gfbw/qwfb/16504041.html
+  中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.mod.gov.cn/gfbw/qwfb/16501865.html
   中央宣传部、中央军委国防动员部联合印发《全民国防教育“十五五”规划》
 http://www.mod.gov.cn/gfbw/qwfb/16501866.html
   答记者问
 http://www.mod.gov.cn/gfbw/qwfb/16502144.html
   国防部介绍全军学习贯彻党的二十届五中全会精神宣讲团巡回宣讲情况
-http://www.mod.gov.cn/gfbw/qwfb/16503716.html
-  2026西太海军论坛人道主义救援减灾研讨与桌面推演开幕
-http://www.mod.gov.cn/gfbw/qwfb/16503983.html
-  海军参加第十六届中国航展舰艇编队抵达珠海
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16502877.html
@@ -348,14 +348,14 @@ http://www.mod.gov.cn/gfbw/wzll/16503942.html
   陆军某旅打破惯例立起为战选才用才导向
 http://www.mod.gov.cn/gfbw/wzll/16503849.html
   中国军队陆海空多型装备集中亮相第十六届中国航展
-http://www.mod.gov.cn/gfbw/jsxd/16502077.html
-  中柬“金龙-2026”联合演习开始
+http://www.mod.gov.cn/gfbw/jsxd/16504062.html
+  中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
+http://www.mod.gov.cn/gfbw/jsxd/16503953.html
+  中柬“金龙-2026”联合演习海空方向专项训练时突遇渔民落水
 http://www.mod.gov.cn/gfbw/jsxd/16503713.html
   中柬“金龙-2026”联合演习适应性训练见闻
 http://www.mod.gov.cn/gfbw/jsxd/16503009.html
   东盟防长扩大会维和实兵演习开幕
-http://www.mod.gov.cn/gfbw/jsxd/16502634.html
-  "吉祥方舟"号医院船同中国第34批援赤几医疗队联合开展诊疗
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n11y/index.html
   2026年11月例行记者会专题
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n10y/index.html
@@ -510,7 +510,7 @@ http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503176_666f13925f88f1d
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/05/16503986_63b743e3f2fc7313256f6b9297baeedd.jpg
 http://www.mod.gov.cn/gfbw/jswj/_attachment/2026/12/03/16503600_ef7a5e2c6b39a9194ff71c34e77496b8.jpg
 http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/04/16503747_d83b4be79ccfe66759edf4dfcbb7db8d.jpg
-http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/11/26/16502077_2dcb60398959d3e6227bc38381a38398.jpg
+http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/12/05/16504062_bf714994a7083b68d55379c26740baa2.jpg
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/_attachment/2026/11/27/16502340_b4500982e95aa13f5f1a94331a23527b.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd172560b04f0f1c3c562d47bb.png
 http://www.mod.gov.cn/template/tenant207/t179/img/brief.jpg
