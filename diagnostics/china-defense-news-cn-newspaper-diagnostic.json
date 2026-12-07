@@ -1,95 +1,87 @@
 {
-  "issue_date": "2026-12-04",
+  "issue_date": "2026-12-07",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-04&paperName=zggfb&paperNumber=01",
-      "links": 73,
-      "article_links": 5
-    },
-    {
-      "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-04&paperName=zggfb&paperNumber=02",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-07&paperName=zggfb&paperNumber=01",
       "links": 73,
       "article_links": 4
     },
     {
-      "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-04&paperName=zggfb&paperNumber=03",
+      "paper_number": "02",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-07&paperName=zggfb&paperNumber=02",
       "links": 71,
-      "article_links": 5
+      "article_links": 4
+    },
+    {
+      "paper_number": "03",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-07&paperName=zggfb&paperNumber=03",
+      "links": 69,
+      "article_links": 3
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-04&paperName=zggfb&paperNumber=04",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-07&paperName=zggfb&paperNumber=04",
       "links": 67,
-      "article_links": 2
+      "article_links": 3
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=01&articleid=991796",
-      "anchor_title": "现地课堂感悟忠诚"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=01&articleid=991967",
+      "anchor_title": "打通人才成长快车道"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=01&articleid=991795",
-      "anchor_title": "红歌连南北 薪火映童心"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=01&articleid=991966",
+      "anchor_title": "老胡有件“百宝箱”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=01&articleid=991797",
-      "anchor_title": "山茱萸红了 乡亲们富了"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=01&articleid=991968",
+      "anchor_title": "画出精武强能路线图"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=01&articleid=991798",
-      "anchor_title": "廉洁家书滋润心田"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=01&articleid=991970",
+      "anchor_title": "一张共享清单盘活训练资源"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=01&articleid=991799",
-      "anchor_title": "“雏鹰”进军营"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=02&articleid=991958",
+      "anchor_title": "立起英雄像 砥砺后来人"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=02&articleid=991787",
-      "anchor_title": "铁证“归乡”：让历史昭示未来"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=02&articleid=991959",
+      "anchor_title": "“云涛母女，你们在哪里”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=02&articleid=991786",
-      "anchor_title": "守护海岸线上的“绿色长城”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=02&articleid=991961",
+      "anchor_title": "“我们为他感到骄傲”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=02&articleid=991788",
-      "anchor_title": "一站式服务温暖退役学子"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=02&articleid=991962",
+      "anchor_title": "拓印留古韵 迷彩绘新景"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=02&articleid=991790",
-      "anchor_title": "一地一特色 一县一品牌"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=03&articleid=991985",
+      "anchor_title": "瓷都景德镇：千载窑火照丹心"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=03&articleid=991801",
-      "anchor_title": "于都河畔沉甸甸的爱"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=03&articleid=991984",
+      "anchor_title": "当好烈士纪念设施保护“前哨”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=03&articleid=991802",
-      "anchor_title": "永远做人民的“周老官”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=03&articleid=991988",
+      "anchor_title": "小小一副货郎担，挑出一个收藏馆"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=03&articleid=991804",
-      "anchor_title": "灯火里的“哨位”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=04&articleid=991963",
+      "anchor_title": "意大利启动核动力航母论证"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=03&articleid=991803",
-      "anchor_title": "记录荣光，记住荣光"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=04&articleid=991964",
+      "anchor_title": "北约强化战机分散部署演练"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=03&articleid=991805",
-      "anchor_title": "春涧鸣泉"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=04&articleid=991792",
-      "anchor_title": "欧盟防务“体检表”暴露多重隐忧"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-04&paperNumber=04&articleid=991793",
-      "anchor_title": "法瑞首次举行前沿威慑演习"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-07&paperNumber=04&articleid=991965",
+      "anchor_title": "欧盟拓展“安全圈”考验重重"
     }
   ]
 }

@@ -426,7 +426,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 865,
       "matches": 1
     },
     {
@@ -456,7 +456,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 865,
       "matches": 2
     },
     {
@@ -486,8 +486,8 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
-      "matches": 2
+      "total": 866,
+      "matches": 1
     },
     {
       "category": "行政法规",
@@ -516,8 +516,8 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
-      "matches": 1
+      "total": 866,
+      "matches": 2
     },
     {
       "category": "行政法规",
@@ -546,7 +546,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 866,
       "matches": 0
     },
     {
@@ -576,7 +576,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 866,
       "matches": 4
     },
     {
@@ -606,7 +606,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 866,
       "matches": 4
     },
     {
@@ -636,7 +636,7 @@
       },
       "error": "",
       "rows": 100,
-      "total": 857,
+      "total": 866,
       "matches": 2
     },
     {
@@ -665,8 +665,8 @@
         "pageSize": 100
       },
       "error": "",
-      "rows": 57,
-      "total": 857,
+      "rows": 66,
+      "total": 866,
       "matches": 1
     }
   ],
