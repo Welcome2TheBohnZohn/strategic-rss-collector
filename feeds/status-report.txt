@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-07 08:35:44 UTC
+Generated: 2026-12-08 02:21:04 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 530
+  Links discovered: 529
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -103,7 +103,7 @@ FAILED = Source could not be retrieved
   Start URL: https://flk.npc.gov.cn/law-search/search/list
   Resolved URL: https://flk.npc.gov.cn/law-search/search/list
   HTTP: 200
-  Links discovered: 1606
+  Links discovered: 1610
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -135,10 +135,10 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 7
-  Items/articles with text: 7
-  Items/articles with dates: 7
-  RSS feed items: 7
+  Attempted items/articles: 5
+  Items/articles with text: 5
+  Items/articles with dates: 5
+  RSS feed items: 5
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
@@ -293,14 +293,14 @@ Call log:
 [OK] china-defense-news-cn - China National Defense News
   Source type: newspaper
   Start URL: http://www.81.cn/szb_223187/gfbszblb/index.html
-  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-07&paperName=zggfb&paperNumber=01
+  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-08&paperName=zggfb&paperNumber=01
   HTTP: 200
-  Links discovered: 280
-  Candidate links/items: 14
-  Attempted items/articles: 12
-  Items/articles with text: 12
-  Items/articles with dates: 12
-  RSS feed items: 12
+  Links discovered: 276
+  Candidate links/items: 11
+  Attempted items/articles: 11
+  Items/articles with text: 11
+  Items/articles with dates: 11
+  RSS feed items: 11
   SSL verification: ON
   Request timeout: 30s
   Max retries: 4
@@ -329,7 +329,7 @@ Call log:
   HTTP: 200
   Links discovered: 1947
   Candidate links/items: 50
-  Attempted items/articles: 13
+  Attempted items/articles: 14
   Items/articles with text: 12
   Items/articles with dates: 8
   RSS feed items: 12
