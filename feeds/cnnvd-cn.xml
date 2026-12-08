@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 08 Dec 2026 02:21:04 +0000</lastBuildDate><item><title>CNNVD-2026-47870727 - BDCOM Boa Web Interface Router 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47870727</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47870727</guid><description>BDCOM Boa Web Interface Router 授权问题漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-47870727</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47870727&lt;/p&gt;&lt;pre&gt;BDCOM Boa Web Interface Router 授权问题漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-47870727&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-90600695 - Elinktek UZ801 4G LTE USB Dongle 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90600695</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90600695</guid><description>Elinktek UZ801 4G LTE USB Dongle 命令注入漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-90600695</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90600695&lt;/p&gt;&lt;pre&gt;Elinktek UZ801 4G LTE USB Dongle 命令注入漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-90600695&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54070286 - Zipware 处理逻辑错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54070286</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54070286</guid><description>Zipware 处理逻辑错误漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 08 Dec 2026 18:46:15 +0000</lastBuildDate><item><title>CNNVD-2026-31145374 - Open WebUI 跨站请求伪造漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31145374</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31145374</guid><description>Open WebUI 跨站请求伪造漏洞
 危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-54070286</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54070286&lt;/p&gt;&lt;pre&gt;Zipware 处理逻辑错误漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:26:37
+CNNVD编号: CNNVD-2026-31145374</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31145374&lt;/p&gt;&lt;pre&gt;Open WebUI 跨站请求伪造漏洞
 危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:42
-CNNVD编号: CNNVD-2026-54070286&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-89573515 - Elinktek UZ801 4G LTE USB Dongle 处理逻辑错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89573515</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89573515</guid><description>Elinktek UZ801 4G LTE USB Dongle 处理逻辑错误漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:26:37
+CNNVD编号: CNNVD-2026-31145374&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-65187896 - LF Edge eKuiper 路径遍历漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65187896</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65187896</guid><description>LF Edge eKuiper 路径遍历漏洞
+危害等级: 中危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:30
+CNNVD编号: CNNVD-2026-65187896</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65187896&lt;/p&gt;&lt;pre&gt;LF Edge eKuiper 路径遍历漏洞
+危害等级: 中危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:30
+CNNVD编号: CNNVD-2026-65187896&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-33670981 - HCL AppScan Standard 日志信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33670981</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33670981</guid><description>HCL AppScan Standard 日志信息泄露漏洞
+危害等级: 中危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-33670981</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33670981&lt;/p&gt;&lt;pre&gt;HCL AppScan Standard 日志信息泄露漏洞
+危害等级: 中危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-33670981&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-36254766 - Ericsson Core Network Operations Manager 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36254766</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36254766</guid><description>Ericsson Core Network Operations Manager 输入验证错误漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-36254766</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36254766&lt;/p&gt;&lt;pre&gt;Ericsson Core Network Operations Manager 输入验证错误漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-36254766&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16198362 - Genians Genian ZTNA 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16198362</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16198362</guid><description>Genians Genian ZTNA 输入验证错误漏洞
 危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-89573515</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89573515&lt;/p&gt;&lt;pre&gt;Elinktek UZ801 4G LTE USB Dongle 处理逻辑错误漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-16198362</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16198362&lt;/p&gt;&lt;pre&gt;Genians Genian ZTNA 输入验证错误漏洞
 危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-89573515&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-55726183 - Qt 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55726183</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55726183</guid><description>Qt 资源管理错误漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:29
+CNNVD编号: CNNVD-2026-16198362&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-49667875 - Gruntwork Terragrunt 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-49667875</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-49667875</guid><description>Gruntwork Terragrunt 命令注入漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-49667875</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-49667875&lt;/p&gt;&lt;pre&gt;Gruntwork Terragrunt 命令注入漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-49667875&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-25748216 - Google Android 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25748216</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25748216</guid><description>Google Android 安全漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-25748216</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25748216&lt;/p&gt;&lt;pre&gt;Google Android 安全漏洞
+危害等级: 高危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-25748216&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-32649381 - OpenBao 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-32649381</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-32649381</guid><description>OpenBao 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-32649381</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-32649381&lt;/p&gt;&lt;pre&gt;OpenBao 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:28
+CNNVD编号: CNNVD-2026-32649381&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-46958207 - Zephyr Project Zephyr 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46958207</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46958207</guid><description>Zephyr Project Zephyr 竞争条件问题漏洞
 危害等级: 低危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-55726183</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55726183&lt;/p&gt;&lt;pre&gt;Qt 资源管理错误漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:27
+CNNVD编号: CNNVD-2026-46958207</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46958207&lt;/p&gt;&lt;pre&gt;Zephyr Project Zephyr 竞争条件问题漏洞
 危害等级: 低危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-55726183&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-85692095 - Ladybird 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-85692095</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-85692095</guid><description>Ladybird 权限许可和访问控制问题漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-85692095</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-85692095&lt;/p&gt;&lt;pre&gt;Ladybird 权限许可和访问控制问题漏洞
-危害等级: 高危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-85692095&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-45865655 - Elinktek UZ801 4G LTE USB Dongle 信任管理问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45865655</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45865655</guid><description>Elinktek UZ801 4G LTE USB Dongle 信任管理问题漏洞
-危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-45865655</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45865655&lt;/p&gt;&lt;pre&gt;Elinktek UZ801 4G LTE USB Dongle 信任管理问题漏洞
-危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:41
-CNNVD编号: CNNVD-2026-45865655&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-70510119 - BDCOM Boa Web Interface Router 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70510119</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70510119</guid><description>BDCOM Boa Web Interface Router 命令注入漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:27
+CNNVD编号: CNNVD-2026-46958207&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-13420643 - Zephyr Project Zephyr 异常处理不当漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13420643</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13420643</guid><description>Zephyr Project Zephyr 异常处理不当漏洞
 危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-70510119</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70510119&lt;/p&gt;&lt;pre&gt;BDCOM Boa Web Interface Router 命令注入漏洞
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:27
+CNNVD编号: CNNVD-2026-13420643</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13420643&lt;/p&gt;&lt;pre&gt;Zephyr Project Zephyr 异常处理不当漏洞
 危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-70510119&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-38180844 - IBM i 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38180844</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38180844</guid><description>IBM i 授权问题漏洞
-危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-38180844</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-38180844&lt;/p&gt;&lt;pre&gt;IBM i 授权问题漏洞
-危害等级: 超危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-38180844&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-29492416 - Silicon Labs Z-Wave SDK 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29492416</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29492416</guid><description>Silicon Labs Z-Wave SDK 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-29492416</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-29492416&lt;/p&gt;&lt;pre&gt;Silicon Labs Z-Wave SDK 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-07 | 更新时间: 2026-12-07 16:37:40
-CNNVD编号: CNNVD-2026-29492416&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-08 | 更新时间: 2026-12-08 15:24:27
+CNNVD编号: CNNVD-2026-13420643&lt;/pre&gt;</content:encoded></item></channel></rss>
