@@ -10,6 +10,8 @@ All links discovered: 227
 
 === MATCHED CANDIDATES ===
 
+https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html
+  2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html
   《中国妇女发展纲要（2021—2030年）》中期统计监测报告
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html
@@ -22,16 +24,14 @@ https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html
   2026年11月中旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html
   2026年10月份70个大中城市商品住宅销售价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202611/t20261113_1965820.html
-  2026年11月上旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html
   2026年1—10月份社会消费品零售总额增长1.0%
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html
   2026年10月份规模以上工业增加值增长4.8%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html
+  2026年11月份居民消费价格同比上涨0.6%
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html
   2026年1—10月份全国固定资产投资基本情况
-https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html
-  2026年10月份居民消费价格同比上涨0.7%
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965840.html
   2026年1—10月份全国房地产市场基本情况
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html
@@ -71,6 +71,10 @@ https://www.stats.gov.cn/zt_18555/
   专题
 https://www.stats.gov.cn/sj/zxfb/
   数据发布
+https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html
+  2026年11月份居民消费价格同比上涨0.6%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html
+  2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html
   2026年11月下旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html
@@ -97,10 +101,6 @@ https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965837.html
   2026年10月份能源生产情况
 https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html
   2026年10月份70个大中城市商品住宅销售价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202611/t20261113_1965820.html
-  2026年11月上旬流通领域重要生产资料市场价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html
-  2026年10月份居民消费价格同比上涨0.7%
 http://www.gov.cn/
   中央人民政府门户网站
 http://www.fmprc.gov.cn/

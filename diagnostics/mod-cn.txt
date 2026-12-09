@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 243
+All links discovered: 242
 
 === MATCHED CANDIDATES ===
 
@@ -18,10 +18,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16504103.html
   中央军委政治工作部中央军委纪律检查委员会中央军委监察委员会联合表彰全军纪检监察工作先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16504041.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16504641.html
+http://www.mod.gov.cn/gfbw/qwfb/16504850.html
   习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
-http://www.mod.gov.cn/gfbw/qwfb/16504357.html
-  征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16503174.html
   中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16504694.html
@@ -32,8 +30,8 @@ http://www.mod.gov.cn/gfbw/jsxd/16503953.html
   中柬"金龙-2026"联合演习海空方向专项训练时突遇渔民落水
 http://www.mod.gov.cn/gfbw/tp_214132/16503999.html
   军网记者带你看航展丨海军三艘主战舰艇集中抵达广东珠海参加航展
-http://www.mod.gov.cn/gfbw/qwfb/16504606.html
-  习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16504849.html
+  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
 http://www.mod.gov.cn/gfbw/jsxd/16504062.html
   中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/gfjy_index/16503554.html
@@ -48,8 +46,8 @@ http://www.mod.gov.cn/gfbw/xwfyr/16502159.html
   空军33型60余件装备体系化参加第十六届中国航展
 http://www.mod.gov.cn/gfbw/gffw/16504131.html
   海军青岛特勤疗养中心借助前沿科技开展航空生理训练
-http://www.mod.gov.cn/gfbw/jmsd/16504244.html
-  思想战线丨增强制度治党、依规治党的自觉性和坚定性
+http://www.mod.gov.cn/gfbw/jmsd/16504759.html
+  坚决摒弃“差不多”的思想，树牢“做到底”的高标准
 http://www.mod.gov.cn/gfbw/tp_214132/16504120.html
   武警宁夏总队吴忠支队同心中队军政军民团结工作掠影
 http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
@@ -74,6 +72,8 @@ http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16502840.html
   外国军人眼中的长征丨长征精神不只属于历史
+http://www.mod.gov.cn/gfbw/wzll/16504762.html
+  军营观察丨195天，为祖国守住那扇“门”
 http://www.mod.gov.cn/gfbw/wzll/16504226.html
   武警新疆总队：强固组织优势 赋能练兵备战
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
@@ -82,10 +82,12 @@ http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
 http://www.mod.gov.cn/gfbw/gfdy/16503558.html
   山东省济南市天桥区人武部狠抓民兵专业训练
+http://www.mod.gov.cn/gfbw/sy/rt/16504615.html
+  2026年12月上旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16504846.html
+  习近平致电祝贺内韦斯当选连任佛得角总统
 http://www.mod.gov.cn/gfbw/qwfb/16504589.html
   2026年12月上旬国防部例行新闻发布
-http://www.mod.gov.cn/gfbw/wzll/16504242.html
-  军营观察丨测地兵：雷霆背后的“精算师”
 http://www.mod.gov.cn/gfbw/gffw/16504109.html
   全国双拥模范城甘肃省武威市双拥工作实践
 http://www.mod.gov.cn/gfbw/gfjy_index/16503718.html
@@ -98,18 +100,16 @@ http://www.mod.gov.cn/gfbw/gfdy/16503306.html
   探索预征预储新兴领域通用装备有效方法
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16503457.html
   冬日，海军航空大学某部开展飞行训练
-http://www.mod.gov.cn/gfbw/qwfb/16504056.html
-  以管党治党新成效开创强军兴军新局面
 http://www.mod.gov.cn/gfbw/qwfb/16504598.html
   国防部：公理昭彰容不得日方狡辩抵赖
+http://www.mod.gov.cn/gfbw/qwfb/16504592.html
+  国防部：美方应慎之又慎处理台湾问题
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/gffw/16503970.html
   专家登岛指导，农技服务送抵海防一线
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
-http://www.mod.gov.cn/gfbw/fgwx/16448582.html
-  中华人民共和国民族团结进步促进法
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,40 +298,38 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16503744.html
   陆军某部开展实弹射击训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16503457.html
   冬日，海军航空大学某部开展飞行训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16504641.html
-  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16504645.html
-  讲话全文
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16504849.html
+  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
 http://www.mod.gov.cn/gfbw/sy/rt/16504694.html
   习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16504676.html
   习近平会见波兰总理图斯克
-http://www.mod.gov.cn/gfbw/sy/rt/16503414.html
-  习近平和彭丽媛同金正恩夫妇茶叙
 http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
   习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/sy/rt/16503174.html
   中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16504615.html
+  2026年12月上旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16504846.html
+  习近平致电祝贺内韦斯当选连任佛得角总统
+http://www.mod.gov.cn/gfbw/qwfb/16504850.html
+  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
 http://www.mod.gov.cn/gfbw/qwfb/16504674.html
   习近平会见波兰总理图斯克
-http://www.mod.gov.cn/gfbw/qwfb/16504606.html
-  习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电
-http://www.mod.gov.cn/gfbw/qwfb/16504357.html
-  征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16504041.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.mod.gov.cn/gfbw/qwfb/16504103.html
   中央军委政治工作部中央军委纪律检查委员会中央军委监察委员会联合表彰全军纪检监察工作先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16504589.html
   2026年12月上旬国防部例行新闻发布
-http://www.mod.gov.cn/gfbw/qwfb/16504056.html
-  以管党治党新成效开创强军兴军新局面
 http://www.mod.gov.cn/gfbw/qwfb/16504587.html
   中国军队多型装备全域联动亮相中国航展
 http://www.mod.gov.cn/gfbw/qwfb/16504598.html
   国防部：公理昭彰容不得日方狡辩抵赖
 http://www.mod.gov.cn/gfbw/qwfb/16504595.html
   国防部：反对任何无端渲染所谓“中国太空威胁”的行为
+http://www.mod.gov.cn/gfbw/qwfb/16504592.html
+  国防部：美方应慎之又慎处理台湾问题
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16504199.html
@@ -340,8 +338,8 @@ http://www.mod.gov.cn/gfbw/jswj/16502877.html
   中国海军第49批护航编队岳阳舰抵达埃及进行友好访问
 http://www.mod.gov.cn/gfbw/jswj/16502840.html
   外国军人眼中的长征丨长征精神不只属于历史
-http://www.mod.gov.cn/gfbw/wzll/16504242.html
-  军营观察丨测地兵：雷霆背后的“精算师”
+http://www.mod.gov.cn/gfbw/wzll/16504762.html
+  军营观察丨195天，为祖国守住那扇“门”
 http://www.mod.gov.cn/gfbw/wzll/16504559.html
   峡谷间，一场实战背景下的夜间战斗搜救训练骤然打响
 http://www.mod.gov.cn/gfbw/wzll/16504540.html
@@ -405,12 +403,12 @@ http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
 http://www.mod.gov.cn/gfbw/jmsd/16503701.html
   解放军报评论员：着力提高选人用人科学性和公信力
-http://www.mod.gov.cn/gfbw/jmsd/16504539.html
-  强军论坛丨统筹规范督查检查考核
-http://www.mod.gov.cn/gfbw/jmsd/16504244.html
-  思想战线丨增强制度治党、依规治党的自觉性和坚定性
-http://www.mod.gov.cn/gfbw/jmsd/16504235.html
-  强军论坛丨精准科学选人用人
+http://www.mod.gov.cn/gfbw/jmsd/16504761.html
+  强军要论丨驰而不息正风肃纪
+http://www.mod.gov.cn/gfbw/jmsd/16504760.html
+  实事求是就是“最大的党性”
+http://www.mod.gov.cn/gfbw/jmsd/16504759.html
+  坚决摒弃“差不多”的思想，树牢“做到底”的高标准
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
 http://www.mod.gov.cn/gfbw/gfdy/16503558.html
@@ -507,11 +505,11 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/04/16503744_5088c1a1
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/02/16503457_f0ad3fe69185d739621649f2dce0132d.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504694_e73f047f534320fdb36aa242444f852f.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504676_882aed80fb54ad634b51e72be9c0d6c9.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/02/16503414_ff1c1f6493120b2ae2ef50bda981fb68.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503185_35c4384de30692754f967f3e83e9f48d.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503174_0ca9aa8b301da9b6025cd777f7bac787.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504615_e3ed5bb693723870235cac520e580bd6.jpg
 http://www.mod.gov.cn/gfbw/jswj/_attachment/2026/12/03/16503600_ef7a5e2c6b39a9194ff71c34e77496b8.jpg
-http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/07/16504242_37b3dbf225e81d32fc0b9c544024b59a.jpg
+http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/09/16504762_0f28b8ba5c3c57bb00f62693c9d09b05.jpg
 http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/12/05/16504062_bf714994a7083b68d55379c26740baa2.jpg
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/_attachment/2026/11/27/16502340_b4500982e95aa13f5f1a94331a23527b.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd172560b04f0f1c3c562d47bb.png
