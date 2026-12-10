@@ -14,8 +14,6 @@ http://www.mod.gov.cn/gfbw/fgwx/16482016.html
   全国人大常委会表决通过新修订的国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
-http://www.mod.gov.cn/gfbw/qwfb/16504103.html
-  中央军委政治工作部中央军委纪律检查委员会中央军委监察委员会联合表彰全军纪检监察工作先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16504041.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.mod.gov.cn/gfbw/qwfb/16504850.html
@@ -28,9 +26,7 @@ http://www.mod.gov.cn/gfbw/jswj/16504199.html
   "吉祥方舟"赴纳米比亚高校交流:"我们共同构成一剂非凡良方"
 http://www.mod.gov.cn/gfbw/jsxd/16503953.html
   中柬"金龙-2026"联合演习海空方向专项训练时突遇渔民落水
-http://www.mod.gov.cn/gfbw/tp_214132/16503999.html
-  军网记者带你看航展丨海军三艘主战舰艇集中抵达广东珠海参加航展
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16504849.html
+http://www.mod.gov.cn/gfbw/qwfb/16504848.html
   中央军委主席习近平签署命令 发布《军队战略规划工作条例》
 http://www.mod.gov.cn/gfbw/gfjy_index/16504975.html
   她沿着父辈走过的路,把散落在天南海北的名字,一个个找回来
@@ -52,6 +48,8 @@ http://www.mod.gov.cn/gfbw/gffw/16504131.html
   海军青岛特勤疗养中心借助前沿科技开展航空生理训练
 http://www.mod.gov.cn/gfbw/tp_214132/16504120.html
   武警宁夏总队吴忠支队同心中队军政军民团结工作掠影
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16505084.html
+  中央经济工作会议在北京举行 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
   习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/xwfyr/16502165.html
@@ -72,6 +70,8 @@ http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
   赴山河 从头越——追随统帅回望长征之路丨本色
 http://www.mod.gov.cn/gfbw/jmsd/16504928.html
   长城瞭望丨加强党的政治建设，永葆先进性纯洁性
+http://www.mod.gov.cn/gfbw/sy/rt/16505106.html
+  习近平出席中央经济工作会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/wzll/16504762.html
@@ -84,8 +84,6 @@ http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
 http://www.mod.gov.cn/gfbw/gfdy/16503558.html
   山东省济南市天桥区人武部狠抓民兵专业训练
-http://www.mod.gov.cn/gfbw/sy/rt/16504615.html
-  2026年12月上旬国防部例行新闻发布
 http://www.mod.gov.cn/gfbw/qwfb/16504846.html
   习近平致电祝贺内韦斯当选连任佛得角总统
 http://www.mod.gov.cn/gfbw/qwfb/16504589.html
@@ -110,6 +108,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16504592.html
   国防部：美方应慎之又慎处理台湾问题
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
+http://www.mod.gov.cn/gfbw/gffw/16503970.html
+  专家登岛指导，农技服务送抵海防一线
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,8 +298,10 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16503744.html
   陆军某部开展实弹射击训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16503457.html
   冬日，海军航空大学某部开展飞行训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16504849.html
-  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16505084.html
+  中央经济工作会议在北京举行 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16505106.html
+  习近平出席中央经济工作会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16504694.html
   习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16504676.html
@@ -308,8 +310,8 @@ http://www.mod.gov.cn/gfbw/sy/rt/16503185.html
   习近平同朝鲜劳动党总书记、国务委员长金正恩会谈
 http://www.mod.gov.cn/gfbw/sy/rt/16503174.html
   中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话
-http://www.mod.gov.cn/gfbw/sy/rt/16504615.html
-  2026年12月上旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16504848.html
+  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
 http://www.mod.gov.cn/gfbw/qwfb/16504846.html
   习近平致电祝贺内韦斯当选连任佛得角总统
 http://www.mod.gov.cn/gfbw/qwfb/16504850.html
@@ -318,8 +320,6 @@ http://www.mod.gov.cn/gfbw/qwfb/16504674.html
   习近平会见波兰总理图斯克
 http://www.mod.gov.cn/gfbw/qwfb/16504041.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
-http://www.mod.gov.cn/gfbw/qwfb/16504103.html
-  中央军委政治工作部中央军委纪律检查委员会中央军委监察委员会联合表彰全军纪检监察工作先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16504589.html
   2026年12月上旬国防部例行新闻发布
 http://www.mod.gov.cn/gfbw/qwfb/16504587.html
@@ -449,6 +449,8 @@ http://www.mod.gov.cn/gfbw/tp_214132/jsjs/index.html
   军事纪实
 http://www.mod.gov.cn/gfbw/tp_214132/tsjs/index.html
   图说军史
+http://www.mod.gov.cn/gfbw/tp_214132/16505039.html
+  空军某部开展飞行训练
 http://www.mod.gov.cn/gfbw/tp_214132/16504931.html
   退伍季特别策划丨驼铃声声，老兵们坚持站好“最后一班岗”
 http://www.mod.gov.cn/gfbw/tp_214132/16504289.html
@@ -457,8 +459,6 @@ http://www.mod.gov.cn/gfbw/tp_214132/16504286.html
   海军航空大学某团开展飞行训练
 http://www.mod.gov.cn/gfbw/tp_214132/16504120.html
   武警宁夏总队吴忠支队同心中队军政军民团结工作掠影
-http://www.mod.gov.cn/gfbw/tp_214132/16503999.html
-  军网记者带你看航展丨海军三艘主战舰艇集中抵达广东珠海参加航展
 http://www.gfbzb.gov.cn/
   全国征兵网
 http://www.xinhuanet.com/
@@ -503,11 +503,11 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/06/16504144_90a64157
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/04/16503745_835e2308b9fb2129392d77909219f090.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/04/16503744_5088c1a1f38dfccb6c49b36f34a26dcf.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/02/16503457_f0ad3fe69185d739621649f2dce0132d.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/10/16505106_9d4f24f7d704c27623817c6d7e1db49f.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504694_e73f047f534320fdb36aa242444f852f.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504676_882aed80fb54ad634b51e72be9c0d6c9.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503185_35c4384de30692754f967f3e83e9f48d.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/01/16503174_0ca9aa8b301da9b6025cd777f7bac787.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504615_e3ed5bb693723870235cac520e580bd6.jpg
 http://www.mod.gov.cn/gfbw/jswj/_attachment/2026/12/03/16503600_ef7a5e2c6b39a9194ff71c34e77496b8.jpg
 http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/09/16504762_0f28b8ba5c3c57bb00f62693c9d09b05.jpg
 http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/12/05/16504062_bf714994a7083b68d55379c26740baa2.jpg
@@ -528,11 +528,11 @@ http://www.mod.gov.cn/gfbw/jmsd/_attachment/2024/01/07/16504979_7d66e8b7929e28d5
 http://www.mod.gov.cn/gfbw/gfdy/_attachment/2026/12/04/16503751_01f683e02e9326c4788b6b44bb443bd4.jpg
 http://www.mod.gov.cn/gfbw/gfjy_index/_attachment/2026/12/03/16503554_89886fe059f900370a6063eb4d358130.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/10/16505039_77c811f972f1951acb159c4ea7f5acb3.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/10/16504931_c83cb819f80a08f1bb63700eda1b445a.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/07/16504289_4494ce9b0183a8f2768c4895d48aede0.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/07/16504286_e87d7dcda92ff0043720b5c417a3d7c7.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/06/16504120_e8a002d726e49cee482e5f0040a0ce4d.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/05/16503999_2ebe8aef941079518785bc48cafb728b.jpg
 http://www.81.cn/page/report.htm
 http://www.mod.gov.cn/template/tenant207/t179/js/javascript.js?v=20224291
 http://www.mod.gov.cn/material/js/jquery.s2t.js?v=2022
