@@ -6,7 +6,7 @@ Include regex: cssc\.net\.cn/n5/n18/c\d+/content\.html
 Include text regex: 
 
 Candidate links: 10
-All links discovered: 288
+All links discovered: 289
 
 === MATCHED CANDIDATES ===
 
@@ -16,6 +16,10 @@ http://www.cssc.net.cn/n5/n18/c34453/content.html
   第十六届中国国际航空航天博览会开幕 徐鹏王国强出席开幕式
 http://www.cssc.net.cn/n5/n18/c34451/content.html
   向海图强 智领深蓝——中船集团亮相第十六届中国航展
+http://www.cssc.net.cn/n5/n18/c34467/content.html
+  喜报！6个中船青年集体获全国青年文明号命名
+http://www.cssc.net.cn/n5/n18/c34466/content.html
+  千米岸线，向海而练！大国重器高栏港见
 http://www.cssc.net.cn/n5/n18/c34452/content.html
   仲传讲科普｜一起探秘航展里的深蓝舰队
 http://www.cssc.net.cn/n5/n18/c34454/content.html
@@ -24,12 +28,8 @@ http://www.cssc.net.cn/n5/n18/c34448/content.html
   光荣榜｜中船青年们载誉而归
 http://www.cssc.net.cn/n5/n18/c34450/content.html
   今日大雪｜中船二十四节气
-http://www.cssc.net.cn/n5/n18/c34443/content.html
-  倒计时3天！珠海见！
 http://www.cssc.net.cn/n5/n18/c34446/content.html
   倒计时1天！
-http://www.cssc.net.cn/n5/n18/c34445/content.html
-  倒计时2天！
 
 === ALL DISCOVERED LINKS ===
 
@@ -77,6 +77,10 @@ http://www.cssc.net.cn/n5/n1255/index.html
   头条新闻
 http://www.cssc.net.cn/n5/n1390/index.html
   上市公司
+http://www.cssc.net.cn/n5/n18/c34467/content.html
+  喜报！6个中船青年集体获全国青年文明号命名
+http://www.cssc.net.cn/n5/n18/c34466/content.html
+  千米岸线，向海而练！大国重器高栏港见
 http://www.cssc.net.cn/n5/n18/c34454/content.html
   一图读懂｜珠海航展中船集团展台亮点
 http://www.cssc.net.cn/n5/n18/c34453/content.html
@@ -93,10 +97,6 @@ http://www.cssc.net.cn/n5/n18/c34448/content.html
   光荣榜｜中船青年们载誉而归
 http://www.cssc.net.cn/n5/n18/c34446/content.html
   倒计时1天！
-http://www.cssc.net.cn/n5/n18/c34445/content.html
-  倒计时2天！
-http://www.cssc.net.cn/n5/n18/c34443/content.html
-  倒计时3天！珠海见！
 http://www.cssc.net.cn/n5/n18/index_6204_1.html
 http://www.cssc.net.cn/n5/n18/index_6204_2.html
 http://www.cssc.net.cn/n5/n18/index_6204_3.html
@@ -312,6 +312,7 @@ http://www.cssc.net.cn/n5/n18/index_6204_212.html
 http://www.cssc.net.cn/n5/n18/index_6204_213.html
 http://www.cssc.net.cn/n5/n18/index_6204_214.html
 http://www.cssc.net.cn/n5/n18/index_6204_215.html
+http://www.cssc.net.cn/n5/n18/index_6204_216.html
 http://www.cssc.net.cn/n129/n131/index.html
   联系我们
 http://www.cssc.net.cn/n129/n133/index.html

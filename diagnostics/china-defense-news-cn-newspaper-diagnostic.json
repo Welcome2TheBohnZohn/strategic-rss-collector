@@ -1,99 +1,71 @@
 {
-  "issue_date": "2026-12-09",
+  "issue_date": "2026-12-10",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-09&paperName=zggfb&paperNumber=01",
-      "links": 73,
-      "article_links": 6
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-10&paperName=zggfb&paperNumber=01",
+      "links": 71,
+      "article_links": 3
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-09&paperName=zggfb&paperNumber=02",
-      "links": 73,
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-10&paperName=zggfb&paperNumber=02",
+      "links": 75,
       "article_links": 4
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-09&paperName=zggfb&paperNumber=03",
-      "links": 73,
-      "article_links": 4
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-10&paperName=zggfb&paperNumber=03",
+      "links": 63,
+      "article_links": 1
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-09&paperName=zggfb&paperNumber=04",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-10&paperName=zggfb&paperNumber=04",
       "links": 67,
-      "article_links": 3
+      "article_links": 2
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992123",
-      "anchor_title": "纪检监察组全程介入"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=01&articleid=992187",
+      "anchor_title": "全域联动走活“一盘棋”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992124",
-      "anchor_title": "“随行监督员”时时相伴"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=01&articleid=992186",
+      "anchor_title": "从“单点保通”到“链路抗袭”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992122",
-      "anchor_title": "跨越75年的“重逢”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=01&articleid=992189",
+      "anchor_title": "变化的战位 不变的追求"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992125",
-      "anchor_title": "苏沪协同筑牢安全防线"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=02&articleid=992193",
+      "anchor_title": "接力栽新苗 沙海变绿洲"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992126",
-      "anchor_title": "一把旧扳手 见证赤子心"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=02&articleid=992194",
+      "anchor_title": "线下人气旺 线上“不打烊”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=01&articleid=992127",
-      "anchor_title": "打造“假期+国防教育”品牌"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=02&articleid=992196",
+      "anchor_title": "惠民水渠暖人心"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=02&articleid=992117",
-      "anchor_title": "让“清澈的爱”滋润更多青年心田"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=02&articleid=992198",
+      "anchor_title": "一人一档 分类推送"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=02&articleid=992116",
-      "anchor_title": "“烈士在这里不孤单”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=03&articleid=992191",
+      "anchor_title": "追寻万里不觉远"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=02&articleid=992118",
-      "anchor_title": "“戎兄弟”情暖老兵"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=04&articleid=992199",
+      "anchor_title": "军事打击与统战争取的典范战例"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=02&articleid=992120",
-      "anchor_title": "红色研学有了“自选课堂”"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=03&articleid=992129",
-      "anchor_title": "山雄有脊 房固因梁"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=03&articleid=992130",
-      "anchor_title": "“让孩子们愿意听喜欢学”"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=03&articleid=992131",
-      "anchor_title": "“福地洞天”似画卷"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=03&articleid=992133",
-      "anchor_title": "苔花如米小 也学牡丹开"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=04&articleid=992134",
-      "anchor_title": "美评估报告为造舰计划“泼冷水”"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=04&articleid=992135",
-      "anchor_title": "防务资讯"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-09&paperNumber=04&articleid=992136",
-      "anchor_title": "英欲借北约合作实现太空战略目标"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-10&paperNumber=04&articleid=992200",
+      "anchor_title": "承前启后，复兴兵学"
     }
   ]
 }
