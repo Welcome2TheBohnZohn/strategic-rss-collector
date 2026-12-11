@@ -1,7 +1,0 @@
-# Iranian Foreign Minister meets with Qatari counterpart in Doha
-
-Published: 2026-12-06 00:00:00
-
-Source: https://en.mfa.gov.ir/portal/newsview/798917
-
-Seyed Abbas Araghchi, Minister of Foreign Affairs of the Islamic Republic of Iran, who is in Qatar to attend the annual Doha Forum, met with Sheikh Mohammed bin Abdulrahman Al Thani, Prime Minister and Minister of Foreign Affairs of Qatar, on Sunday afternoon on the sidelines of the forum. During the meeting, the Iranian foreign minister thanked Qatar for successfully hosting this year's Doha Forum, which is being held under the theme "Redefining Trust at the Global Level." He stressed the importance of comprehensive efforts by countries to prevent gross violations of international norms and the erosion of trust among nations. He also underscored the important role of regional and global initiatives, including the Doha Forum, in facilitating and sustaining dialogue among countries to advance this goal. Referring to the insecurity imposed on the region as a result of the US and Zionist regime military aggression against Iran, Araghchi emphasized that all countries in the region, as permanent neighbors sharing historical, cultural and religious ties, have a duty to play their part in strengthening trust and creating a secure region based on mutual respect and interests, free from the destructive interference of actors from outside the region. The two sides also discussed bilateral relations and the latest efforts to prevent an escalation of tensions in the region.

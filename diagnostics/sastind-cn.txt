@@ -6,22 +6,24 @@ Include regex: sastind\.gov\.cn/.+
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 69
+All links discovered: 70
 
 === MATCHED CANDIDATES ===
 
 https://www.sastind.gov.cn/n10086200/n10086344/c10820619/content.html
   工作动态 | 国家国防科工局举行2026年新任职局管干部...
-https://www.sastind.gov.cn/n10086200/n10086344/c10820562/content.html
-  工作动态 | 国家国防科工局召开社会组织新任职负责同志集...
 https://www.sastind.gov.cn/n10624520/c10717080/content.html
   国家国防科工局党组理论学习中心组召开扩大会议 深入学习贯彻习...
 https://www.sastind.gov.cn/n10624520/c10712789/content.html
   国家国防科工局党组召开全体党员干部大会 传达学习贯彻党的二...
+https://www.sastind.gov.cn/n10086167/n10086216/c10822680/content.html
+  通知公告 | 国家国防科技工业局军工项目审核中心劳动合同制...
 https://www.sastind.gov.cn/n10086167/n10086216/c10807620/content.html
   通知公告 | 探月与航天工程中心2026年首次拟招聘合同制...
 https://www.sastind.gov.cn/n10086205/n10086408/n10104265/c10817333/content.html
   科普文化 | 火箭“回家”各显神通——我国两种回收路线大揭...
+https://www.sastind.gov.cn/n10086200/n10086344/c10822620/content.html
+  工作动态 | 高水平开放合作赋能核工业高质量发展座谈会在...
 https://www.sastind.gov.cn/n10624520/c10708010/content.html
   国家国防科工局召开2025年机关退休干部大会暨半年情况通报会
 https://www.sastind.gov.cn/n10624520/c10705260/content.html
@@ -34,10 +36,10 @@ https://www.sastind.gov.cn/n10086200/n10086319/c10821796/content.html
   习近平：在中国文联十二大、中国作协十一大开幕式上...
 https://www.sastind.gov.cn/n10086200/n10086319/c10821782/content.html
   习近平在中国文联第十二次全国代表大会 中国作协第...
-https://www.sastind.gov.cn/n10086200/n10086319/c10821586/content.html
-  “书写生生不息的人民史诗”——习近平总书记引领社...
 https://www.sastind.gov.cn/n10086200/n10086344/c10821340/content.html
   工作动态 | 国家国防科工局展台亮相第十六届中国航展
+https://www.sastind.gov.cn/n10086200/n10086319/c10822600/content.html
+  中央经济工作会议在北京举行 习近平发表重要讲话
 https://www.sastind.gov.cn/n10624520/c10712740/content.html
   国家国防科工局党组召开第三轮巡视集中反馈会议
 https://www.sastind.gov.cn/n10086200/n10086344/c10822440/content.html
@@ -108,8 +110,6 @@ https://www.sastind.gov.cn/n10086200/n10086361/index.html
   专题专栏
 https://www.sastind.gov.cn/n10086200/n10100131/index.html
   媒体报道
-https://www.sastind.gov.cn/n10086205/n10086403/index.html
-  军工文化
 
 === ALL DISCOVERED LINKS ===
 
@@ -179,6 +179,8 @@ https://www.sastind.gov.cn/n10624520/c10708010/content.html
   国家国防科工局召开2025年机关退休干部大会暨半年情况通报会
 https://www.sastind.gov.cn/n10624520/c10705260/content.html
   国家国防科工局召开《习近平谈治国理政》第五卷学习部署会
+https://www.sastind.gov.cn/n10086200/n10086319/c10822600/content.html
+  中央经济工作会议在北京举行 习近平发表重要讲话
 https://www.sastind.gov.cn/n10086200/n10086319/c10822412/content.html
   中央军委主席习近平签署命令 发布《军队战略规划工...
 https://www.sastind.gov.cn/n10086200/n10086319/c10822400/content.html
@@ -191,17 +193,17 @@ https://www.sastind.gov.cn/n10086200/n10086319/c10821796/content.html
   习近平：在中国文联十二大、中国作协十一大开幕式上...
 https://www.sastind.gov.cn/n10086200/n10086319/c10821782/content.html
   习近平在中国文联第十二次全国代表大会 中国作协第...
-https://www.sastind.gov.cn/n10086200/n10086319/c10821586/content.html
-  “书写生生不息的人民史诗”——习近平总书记引领社...
 https://www.sastind.gov.cn/n10086200/n10086361/n10812702/index.html
+https://www.sastind.gov.cn/n10086200/n10086344/c10822620/content.html
+  工作动态 | 高水平开放合作赋能核工业高质量发展座谈会在...
 https://www.sastind.gov.cn/n10086200/n10086344/c10822440/content.html
   工作动态 | 第十六届中国航展在广东珠海开幕
 https://www.sastind.gov.cn/n10086200/n10086344/c10821340/content.html
   工作动态 | 国家国防科工局展台亮相第十六届中国航展
 https://www.sastind.gov.cn/n10086200/n10086344/c10820619/content.html
   工作动态 | 国家国防科工局举行2026年新任职局管干部...
-https://www.sastind.gov.cn/n10086200/n10086344/c10820562/content.html
-  工作动态 | 国家国防科工局召开社会组织新任职负责同志集...
+https://www.sastind.gov.cn/n10086167/n10086216/c10822680/content.html
+  通知公告 | 国家国防科技工业局军工项目审核中心劳动合同制...
 https://www.sastind.gov.cn/n10086167/n10086216/c10807620/content.html
   通知公告 | 探月与航天工程中心2026年首次拟招聘合同制...
 https://www.sastind.gov.cn/n10086205/n10086408/n10104265/c10817333/content.html

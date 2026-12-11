@@ -1,0 +1,7 @@
+# Iranian foreign minister meets Iraqi prime minister in Baghdad
+
+Published: 2026-12-10 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/799148
+
+Iranian Foreign Minister Seyed Abbas Araghchi met with Iraqi Prime Minister Ali al-Zaidi in Baghdad on Wednesday afternoon, as part of his ongoing consultations with senior Iraqi officials. During the meeting, Araghchi expressed satisfaction with the ongoing and constructive consultations between Iran and Iraq at various levels and appreciated Iraq's efforts, particularly those of the prime minister personally, to help strengthen peace and stability in the region. Highlighting the Islamic Republic of Iran's commitment to consolidating relations with neighboring countries, the foreign minister reaffirmed Iran's readiness to expand ties with Iraq in all areas of mutual interest. Araghchi described the deep-rooted bonds between the two nations as a solid foundation for further strengthening bilateral relations. He expressed confidence that these special ties, together with the two countries' considerable economic and trade capacities, as well as mutual trust and interests, would prevent third parties from sowing discord and disrupting relations between the two countries. The two sides also reviewed the progress of bilateral cooperation in various fields and exchanged views on regional and international developments, as well as the need to strengthen consultations and coordination to safeguard peace and stability in the region.

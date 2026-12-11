@@ -1,0 +1,7 @@
+# Iranian foreign minister meets Iraqi parliament speaker in Baghdad
+
+Published: 2026-12-09 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/799145
+
+Iranian Foreign Minister Seyed Abbas Araghchi, who is visiting Baghdad for an official visit to Iraq, met with Iraqi Parliament Speaker Haibat al-Halbousi on Tuesday evening. During the meeting, Araghchi highlighted the deep-rooted historical, religious and cultural ties between the Iranian and Iraqi peoples, stressing the Islamic Republic of Iran’s determination to strengthen friendly and brotherly relations between the two countries. The Iranian foreign minister also underscored Iraq’s important position in the region, describing stability and security in the country as crucial to regional security. He commended the Iraqi government’s efforts to play a constructive role in regional developments. For his part, the Iraqi parliament speaker outlined political developments in his country and expressed hope that, through prudence, wisdom and cooperation among all regional countries, the shadow of war and threats would be lifted as soon as possible. The latest developments in West Asia, particularly the growing threats stemming from the Israeli regime’s occupation and crimes in the occupied Palestinian territories and Lebanon, developments in the Arabian Peninsula, as well as the consequences of the US and Israeli military aggression against Iran, were among the main topics discussed by the two sides.

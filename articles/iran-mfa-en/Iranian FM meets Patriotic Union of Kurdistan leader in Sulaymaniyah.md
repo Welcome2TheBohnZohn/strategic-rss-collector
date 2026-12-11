@@ -1,0 +1,7 @@
+# Iranian FM meets Patriotic Union of Kurdistan leader in Sulaymaniyah
+
+Published: 2026-12-10 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/799152
+
+Iranian Foreign Minister Seyed Abbas Araghchi arrived in Sulaymaniyah on Thursday as part of his official visit to Iraq, where he was welcomed upon arrival by Bafel Talabani, leader of the Patriotic Union of Kurdistan (PUK). Araghchi then joined Bafel Talabani in visiting the grave of the late Jalal Talabani, former president of Iraq. They paid tribute to Mam Jalal's memory and honored his valuable role in strengthening the historic and brotherly relations between the Iranian and Iraqi nations. During their meeting, the Iranian foreign minister and the PUK leader discussed the historical background and longstanding ties between the Islamic Republic of Iran and the Patriotic Union of Kurdistan, as well as existing potential for expanding cooperation in various areas of mutual interest. They also stressed the importance of strengthening relations with the Kurdistan Region within the framework of relations between the Islamic Republic of Iran and the Republic of Iraq. Preserving Iraq's unity and territorial integrity, enhancing cooperation to ensure lasting security along the common borders, resolving differences through dialogue and mutual understanding, and reviewing the latest regional developments were among other topics discussed at the meeting.
