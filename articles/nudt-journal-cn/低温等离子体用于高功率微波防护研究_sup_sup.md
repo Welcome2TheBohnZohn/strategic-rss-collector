@@ -699,7 +699,7 @@ Fig.
 Schematic diagram of the experimental test
 下载:
 全尺寸图片
-(106)
+(107)
 图
 5
 发射功率为170 kW、等离子体未开启情况下的测试结果
@@ -895,13 +895,12 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30146
+30155
 HTML全文浏览量:
-4747
+4755
 PDF下载量:
-10249
+10252
 被引次数:
-0
 图
 1
 高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
@@ -972,7 +971,7 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-3786
+4700
 位访客
 总访问量：
 366329073
