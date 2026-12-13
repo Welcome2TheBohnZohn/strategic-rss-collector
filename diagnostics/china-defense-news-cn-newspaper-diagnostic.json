@@ -1,103 +1,71 @@
 {
-  "issue_date": "2026-12-11",
+  "issue_date": "2026-12-14",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-11&paperName=zggfb&paperNumber=01",
-      "links": 73,
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-14&paperName=zggfb&paperNumber=01",
+      "links": 71,
       "article_links": 4
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-11&paperName=zggfb&paperNumber=02",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-14&paperName=zggfb&paperNumber=02",
       "links": 73,
       "article_links": 4
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-11&paperName=zggfb&paperNumber=03",
-      "links": 73,
-      "article_links": 6
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-14&paperName=zggfb&paperNumber=03",
+      "links": 65,
+      "article_links": 2
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-11&paperName=zggfb&paperNumber=04",
-      "links": 69,
-      "article_links": 4
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-14&paperName=zggfb&paperNumber=04",
+      "links": 63,
+      "article_links": 0
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=01&articleid=992256",
-      "anchor_title": "刷题闯关，国防知识一起答"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=01&articleid=992423",
+      "anchor_title": "铭记国殇之痛 长鸣历史警钟"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=01&articleid=992255",
-      "anchor_title": "履新“第一课”开在红色场馆"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=01&articleid=992422",
+      "anchor_title": "历史定论不容颠覆 坚决捍卫公理正义"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=01&articleid=992258",
-      "anchor_title": "科技搭台，沉浸课堂共同学"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=01&articleid=992425",
+      "anchor_title": "不出营门也能“赶集”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=01&articleid=992259",
-      "anchor_title": "小村庄的军号声"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=01&articleid=992426",
+      "anchor_title": "“半日儿女”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=02&articleid=992268",
-      "anchor_title": "“等胜利了，我带你们去北京”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=02&articleid=992415",
+      "anchor_title": "背篓里装着一辈子的牵挂"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=02&articleid=992267",
-      "anchor_title": "“雷锋兵”金城龙的入党之路"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=02&articleid=992416",
+      "anchor_title": "湘水悠悠忆忠魂"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=02&articleid=992269",
-      "anchor_title": "公交车成为流动国防课堂"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=02&articleid=992418",
+      "anchor_title": "跨域协作 尊崇畅行"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=02&articleid=992272",
-      "anchor_title": "看病有优待 服务全周期"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=02&articleid=992420",
+      "anchor_title": "红色旧址来了“寻根医疗队”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992261",
-      "anchor_title": "长征战斗精神沉思录"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=03&articleid=992427",
+      "anchor_title": "战鹰列阵处，跃动“中国心”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992262",
-      "anchor_title": "长在掌心的勋章"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992263",
-      "anchor_title": "满树橘红"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992264",
-      "anchor_title": "村西那座衣冠冢"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992266",
-      "anchor_title": "篆刻"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=03&articleid=992265",
-      "anchor_title": "秋山行"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=04&articleid=992274",
-      "anchor_title": "德国军费创新高引发担忧"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=04&articleid=992273",
-      "anchor_title": "加拿大战机采购“骑虎难下”"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=04&articleid=992276",
-      "anchor_title": "日本加速海保厅准军事化"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-11&paperNumber=04&articleid=992275",
-      "anchor_title": "美军陆基高超声速导弹入列"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-14&paperNumber=03&articleid=992428",
+      "anchor_title": "国防卫我 我为国防"
     }
   ]
 }
