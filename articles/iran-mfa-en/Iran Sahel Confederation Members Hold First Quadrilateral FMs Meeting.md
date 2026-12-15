@@ -1,0 +1,7 @@
+# Iran Sahel Confederation Members Hold First Quadrilateral FMs Meeting
+
+Published: 2026-12-14 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/799365
+
+The first quadrilateral meeting of the foreign ministers of the Islamic Republic of Iran and the three member states of the Alliance of Sahel States (Niger, Burkina Faso and Mali) was held on Monday afternoon, local time, hosted by Niger's foreign minister. Opening the meeting, Niger's foreign minister pointed to the Sahel countries' determination to develop and strengthen relations with the Islamic Republic of Iran, saying that all three member states, recognizing the importance of safeguarding their independence, dignity and national sovereignty, were seeking to diversify their relations in today's world. He said the countries wanted to demonstrate that international security and the economic well-being of nations depend on countries' freedom to choose friendly cooperation with one another and on non-interference in the internal affairs of states. The Nigerien foreign minister condemned the US and Israeli regime's aggression against Iran and expressed solidarity with the Iranian people, stressing that the Alliance of Sahel States seeks a multipolar world and is committed to upholding the rule of law and international law. He expressed hope that the historic event would mark the beginning of a fruitful new chapter in relations between the Alliance of Sahel States and the Islamic Republic of Iran.

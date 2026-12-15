@@ -80,26 +80,22 @@ https://www.ncpssd.cn/Literature/articleinfo
   articleinfo
 https://www.ncpssd.cn/topics/detailsList?id=4&wfColumn=1&resourceType=0
   建设中国特色新型智库
-https://www.ncpssd.cn/message?id=22739
-  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
 https://www.ncpssd.cn/message?id=18622
   积极助力现代公共文化服务体系建设 ——国家哲学社会科学文献中心走进贵州省“两会”
+https://www.ncpssd.cn/message?id=22789
+  习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话
 https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=18580
   国家哲学社会科学文献中心为贵阳市“两会”提供学术资源服务
-https://www.ncpssd.cn/message?id=22740
-  习近平：在中国文联十二大、中国作协十一大开幕式上的讲话
-https://www.ncpssd.cn/message?id=22743
-  中央经济工作会议在北京举行 习近平发表重要讲话
+https://www.ncpssd.cn/message?id=22788
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
 https://www.ncpssd.cn/message?id=19563
   国家哲学社会科学文献中心发布最受欢迎期刊报告
 https://www.ncpssd.cn/message?id=19564
   《在学术期刊中合理应用人工智能的倡议书》发布
 https://www.ncpssd.cn/js/jquery-1.11.1.min.js
   jquery-1.11.1.min.js
-https://www.ncpssd.cn/message?id=22742
-  习近平致电祝贺内韦斯当选连任佛得角总统
 https://www.ncpssd.cn/css/jquery.hiSlider.css
   jquery.hiSlider.css
 https://www.ncpssd.cn/sso/getTokenCurrentUser?ssoClient=xwkEN
@@ -114,8 +110,12 @@ https://www.ncpssd.cn/js/sensorsdata.min.js
   sensorsdata.min.js
 https://www.ncpssd.cn/Literature/ancientbooklistNew
   ancientbooklistNew
+https://www.ncpssd.cn/message?id=22792
+  习近平：扎扎实实建设现代化产业体系
 https://www.ncpssd.cn/js/jquery.base64.js
   jquery.base64.js
+https://www.ncpssd.cn/searchHandler/getautocomplete
+  getautocomplete
 
 === ALL DISCOVERED LINKS ===
 
@@ -159,16 +159,16 @@ https://www.ncpssd.cn/messages
 https://www.ncpssd.cn/message?id=22735
 https://www.ncpssd.cn/message?id=22734
 https://www.ncpssd.cn/message?id=22673
-https://www.ncpssd.cn/message?id=22743
-  中央经济工作会议在北京举行 习近平发表重要讲话
-https://www.ncpssd.cn/message?id=22742
-  习近平致电祝贺内韦斯当选连任佛得角总统
-https://www.ncpssd.cn/message?id=22741
-  习近平会见波兰总理图斯克
-https://www.ncpssd.cn/message?id=22740
-  习近平：在中国文联十二大、中国作协十一大开幕式上的讲话
-https://www.ncpssd.cn/message?id=22739
-  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
+https://www.ncpssd.cn/message?id=22792
+  习近平：扎扎实实建设现代化产业体系
+https://www.ncpssd.cn/message?id=22791
+  习近平会见法国总统马克龙
+https://www.ncpssd.cn/message?id=22790
+  习近平会见英国首相伯纳姆
+https://www.ncpssd.cn/message?id=22789
+  习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话
+https://www.ncpssd.cn/message?id=22788
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
 https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=19563

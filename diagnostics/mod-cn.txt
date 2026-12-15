@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 242
+All links discovered: 244
 
 === MATCHED CANDIDATES ===
 
@@ -14,102 +14,102 @@ http://www.mod.gov.cn/gfbw/fgwx/16482016.html
   全国人大常委会表决通过新修订的国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
-http://www.mod.gov.cn/gfbw/qwfb/16504850.html
-  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
-http://www.mod.gov.cn/gfbw/sy/rt/16504694.html
-  习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话
+http://www.mod.gov.cn/gfbw/qwfb/16505925.html
+  习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）
 http://www.mod.gov.cn/gfbw/jswj/16504199.html
   "吉祥方舟"赴纳米比亚高校交流:"我们共同构成一剂非凡良方"
 http://www.mod.gov.cn/gfbw/jsxd/16503953.html
   中柬"金龙-2026"联合演习海空方向专项训练时突遇渔民落水
-http://www.mod.gov.cn/gfbw/qwfb/16504848.html
-  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
-http://www.mod.gov.cn/gfbw/gfjy_index/16504975.html
-  她沿着父辈走过的路,把散落在天南海北的名字,一个个找回来
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16505927.html
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16505939.html
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16505929.html
+  新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会
+http://www.mod.gov.cn/gfbw/qwfb/16506043.html
+  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/jsxd/16504062.html
   中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/tp_214132/16504931.html
   退伍季特别策划丨驼铃声声，老兵们坚持站好“最后一班岗”
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16505659.html
-  习近平抵达迈阿密出席二十国集团领导人第二十一次峰会
-http://www.mod.gov.cn/gfbw/sy/rt/16505666.html
-  习近平抵达迈阿密出席二十国集团领导人第二十一次峰会
+http://www.mod.gov.cn/gfbw/wzll/16505697.html
+  深化政治整训·一线见闻丨“猛士跑得快，要靠头车带”
+http://www.mod.gov.cn/gfbw/gffw/16505736.html
+  七省（市）签署退役军人服务保障区域协调联动框架协议
 http://www.mod.gov.cn/gfbw/gffw/16505546.html
   心血管疾病的隐形风险藏在哪里？这些因素需要引起重视
+http://www.mod.gov.cn/gfbw/qwfb/16505752.html
+  习近平对甘肃白银市会宁县5.8级地震作出重要指示
+http://www.mod.gov.cn/gfbw/qwfb/16506048.html
+  国防部：强大的祖国和人民军队才是台湾最坚实的靠山
+http://www.mod.gov.cn/gfbw/wzll/16505672.html
+  沙场点兵看新风丨信息支援部队某部优化训练考核模式
 http://www.mod.gov.cn/gfbw/xwfyr/16502159.html
   空军33型60余件装备体系化参加第十六届中国航展
-http://www.mod.gov.cn/gfbw/gffw/16504131.html
-  海军青岛特勤疗养中心借助前沿科技开展航空生理训练
+http://www.mod.gov.cn/gfbw/gffw/16505735.html
+  全国“最美拥军人物”3位藏族老阿妈的44年拥军路
 http://www.mod.gov.cn/gfbw/jmsd/16505150.html
   解放军报评论员：奏响强国建设、民族复兴的时代强音
 http://www.mod.gov.cn/gfbw/gfdy/16505530.html
   福建省龙岩军分区发挥协调军地职能助力乡村全面振兴
-http://www.mod.gov.cn/gfbw/qwfb/16505270.html
-  中央经济工作会议在北京举行 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/xwfyr/16502165.html
   中国军队卫生代表团参加第46届世界军事医学大会
 http://www.mod.gov.cn/gfbw/gfdy/16504921.html
   山东省军区帮扶济南市长清区双泉庄村发展特色产业
-http://www.mod.gov.cn/gfbw/qwfb/16505476.html
-  第17期中德高级军官安全政策研讨班在德国举行
+http://www.mod.gov.cn/gfbw/gfjy_index/16505693.html
+  从国防教育视角看第十六届中国国际航空航天博览会
+http://www.mod.gov.cn/gfbw/qwfb/16506052.html
+  日本右翼势力不择手段狂热推进“新型军国主义”
 http://www.mod.gov.cn/gfbw/jswj/16504874.html
   中国海军“吉祥方舟”号医院船结束访问纳米比亚
-http://www.mod.gov.cn/gfbw/wzll/16505165.html
-  从人工跑腿到云端监控，飞行保障迎来“智能+”
 http://www.mod.gov.cn/gfbw/spbb_214126/16495168.html
   赴山河 从头越——追随统帅回望长征之路丨接力
 http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
   赴山河 从头越——追随统帅回望长征之路丨本色
-http://www.mod.gov.cn/gfbw/jmsd/16505376.html
-  解放军报评论员：坚持和加强党对文艺工作的领导
+http://www.mod.gov.cn/gfbw/jmsd/16505675.html
+  强军论坛丨推进政治监督具体化、精准化、常态化
 http://www.mod.gov.cn/gfbw/gfjy_index/16505176.html
   强军文化专刊·文化号角｜那声声擂响的精神鼓点
-http://www.mod.gov.cn/gfbw/qwfb/16505472.html
-  中老两军合作协调委员会第十次会议在老挝举行
-http://www.mod.gov.cn/gfbw/wzll/16505373.html
-  武警第二机动总队某支队提升部队快打快撤能力
-http://www.mod.gov.cn/gfbw/sy/rt/16505106.html
-  习近平出席中央经济工作会议并发表重要讲话
+http://www.mod.gov.cn/gfbw/qwfb/16506045.html
+  中国国防部将举办上海合作组织高级军官研讨班
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
-http://www.mod.gov.cn/gfbw/wzll/16505525.html
-  军报记者基层行丨轰鸣中，聆听战鹰“心跳”
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
-http://www.mod.gov.cn/gfbw/gfdy/16503558.html
-  山东省济南市天桥区人武部狠抓民兵专业训练
 http://www.mod.gov.cn/gfbw/gfjy_index/16505469.html
   海报｜今天，一起向南京大屠杀遇难同胞致哀
-http://www.mod.gov.cn/gfbw/qwfb/16504846.html
-  习近平致电祝贺内韦斯当选连任佛得角总统
-http://www.mod.gov.cn/gfbw/qwfb/16504589.html
-  2026年12月上旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/sy/rt/16506040.html
+  习近平出席二十国集团领导人峰会欢迎晚宴
+http://www.mod.gov.cn/gfbw/qwfb/16506049.html
+  2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/wzll/16506112.html
+  人民子弟兵千方百计保障灾区群众基本生活
 http://www.mod.gov.cn/gfbw/jsxd/16505386.html
   我第25批赴黎巴嫩维和部队第一梯队出征
 http://www.mod.gov.cn/gfbw/jsxd/16504883.html
   中柬“金龙-2026”联合演习落下帷幕
 http://www.mod.gov.cn/gfbw/gffw/16504109.html
   全国双拥模范城甘肃省武威市双拥工作实践
+http://www.mod.gov.cn/gfbw/qwfb/16506057.html
+  《求是》杂志发表习近平总书记重要文章
 http://www.mod.gov.cn/gfbw/jswj/16504886.html
   “吉祥方舟”首临纳米比亚中医诊疗见闻
-http://www.mod.gov.cn/gfbw/gffw/16504122.html
-  军人健康丨预警干预从“血压升高”开始
+http://www.mod.gov.cn/gfbw/jmsd/16505682.html
+  锐言｜不容篡改的历史 不可忘却的记忆
+http://www.mod.gov.cn/gfbw/gfdy/16505974.html
+  安徽省南陵县加强零散烈士纪念设施保护
+http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505932.html
+  全力投入救援救治 切实保障群众生活
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
-http://www.mod.gov.cn/gfbw/gfjy_index/16504978.html
-  国防教育从“软任务”走向“硬约束”
 http://www.mod.gov.cn/gfbw/fgwx/16448582.html
   中华人民共和国民族团结进步促进法
-http://www.mod.gov.cn/gfbw/tp_214132/16504289.html
-  陆军某旅炮兵分队开展实弹射击训练
-http://www.mod.gov.cn/gfbw/qwfb/16505274.html
-  中美举行第20次国防部工作会晤
-http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n11y/index.html
-  2026年11月例行记者会专题
+http://www.mod.gov.cn/gfbw/qwfb/16506085.html
+  《扎扎实实建设现代化产业体系》
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,38 +298,42 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16503745.html
   第73集团军某旅组织飞行训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16503744.html
   陆军某部开展实弹射击训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16505659.html
-  习近平抵达迈阿密出席二十国集团领导人第二十一次峰会
-http://www.mod.gov.cn/gfbw/sy/rt/16505666.html
-  习近平抵达迈阿密出席二十国集团领导人第二十一次峰会
-http://www.mod.gov.cn/gfbw/sy/rt/16505664.html
-  图讯｜习近平抵达迈阿密
-http://www.mod.gov.cn/gfbw/sy/rt/16505106.html
-  习近平出席中央经济工作会议并发表重要讲话
-http://www.mod.gov.cn/gfbw/sy/rt/16504694.html
-  习近平出席中国文联十二大、中国作协十一大开幕式并发表重要讲话
-http://www.mod.gov.cn/gfbw/sy/rt/16504676.html
-  习近平会见波兰总理图斯克
-http://www.mod.gov.cn/gfbw/qwfb/16505270.html
-  中央经济工作会议在北京举行 习近平发表重要讲话
-http://www.mod.gov.cn/gfbw/qwfb/16504848.html
-  中央军委主席习近平签署命令 发布《军队战略规划工作条例》
-http://www.mod.gov.cn/gfbw/qwfb/16504846.html
-  习近平致电祝贺内韦斯当选连任佛得角总统
-http://www.mod.gov.cn/gfbw/qwfb/16504850.html
-  习近平：坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面
-http://www.mod.gov.cn/gfbw/qwfb/16504674.html
-  习近平会见波兰总理图斯克
-http://www.mod.gov.cn/gfbw/qwfb/16504589.html
-  2026年12月上旬国防部例行新闻发布
-http://www.mod.gov.cn/gfbw/qwfb/16505476.html
-  第17期中德高级军官安全政策研讨班在德国举行
-http://www.mod.gov.cn/gfbw/qwfb/16505472.html
-  中老两军合作协调委员会第十次会议在老挝举行
-http://www.mod.gov.cn/gfbw/qwfb/16505274.html
-  中美举行第20次国防部工作会晤
-http://www.mod.gov.cn/gfbw/qwfb/16505255.html
-  中英两军举行防务战略磋商
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16505927.html
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16505939.html
+  习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/rt/16506040.html
+  习近平出席二十国集团领导人峰会欢迎晚宴
+http://www.mod.gov.cn/gfbw/sy/rt/16505988.html
+  习近平会见法国总统马克龙
+http://www.mod.gov.cn/gfbw/sy/rt/16505986.html
+  习近平会见英国首相伯纳姆
+http://www.mod.gov.cn/gfbw/sy/rt/16505929.html
+  新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会
+http://www.mod.gov.cn/gfbw/qwfb/16505925.html
+  习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）
+http://www.mod.gov.cn/gfbw/qwfb/16505990.html
+  习近平会见英国首相伯纳姆
+http://www.mod.gov.cn/gfbw/qwfb/16505998.html
+  习近平会见法国总统马克龙
+http://www.mod.gov.cn/gfbw/qwfb/16505752.html
+  习近平对甘肃白银市会宁县5.8级地震作出重要指示
+http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505932.html
+  全力投入救援救治 切实保障群众生活
+http://www.mod.gov.cn/gfbw/qwfb/16506057.html
+  《求是》杂志发表习近平总书记重要文章
+http://www.mod.gov.cn/gfbw/qwfb/16506085.html
+  《扎扎实实建设现代化产业体系》
+http://www.mod.gov.cn/gfbw/qwfb/16506049.html
+  2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16506043.html
+  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
+http://www.mod.gov.cn/gfbw/qwfb/16506045.html
+  中国国防部将举办上海合作组织高级军官研讨班
+http://www.mod.gov.cn/gfbw/qwfb/16506052.html
+  日本右翼势力不择手段狂热推进“新型军国主义”
+http://www.mod.gov.cn/gfbw/qwfb/16506048.html
+  国防部：强大的祖国和人民军队才是台湾最坚实的靠山
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16504886.html
@@ -338,14 +342,14 @@ http://www.mod.gov.cn/gfbw/jswj/16504874.html
   中国海军“吉祥方舟”号医院船结束访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16504199.html
   "吉祥方舟"赴纳米比亚高校交流:"我们共同构成一剂非凡良方"
-http://www.mod.gov.cn/gfbw/wzll/16505373.html
-  武警第二机动总队某支队提升部队快打快撤能力
-http://www.mod.gov.cn/gfbw/wzll/16505525.html
-  军报记者基层行丨轰鸣中，聆听战鹰“心跳”
-http://www.mod.gov.cn/gfbw/wzll/16505187.html
-  中国航展：蓝天下的和平宣言
-http://www.mod.gov.cn/gfbw/wzll/16505165.html
-  从人工跑腿到云端监控，飞行保障迎来“智能+”
+http://www.mod.gov.cn/gfbw/wzll/16505672.html
+  沙场点兵看新风丨信息支援部队某部优化训练考核模式
+http://www.mod.gov.cn/gfbw/wzll/16506112.html
+  人民子弟兵千方百计保障灾区群众基本生活
+http://www.mod.gov.cn/gfbw/wzll/16505791.html
+  考核场增设“无人+”附加题
+http://www.mod.gov.cn/gfbw/wzll/16505697.html
+  深化政治整训·一线见闻丨“猛士跑得快，要靠头车带”
 http://www.mod.gov.cn/gfbw/jsxd/16504062.html
   中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/jsxd/16505386.html
@@ -385,12 +389,12 @@ http://cbs.81.cn/
 https://weibo.com/u/5611549371
 http://www.mod.gov.cn/gfbw/gffw/16504109.html
   全国双拥模范城甘肃省武威市双拥工作实践
+http://www.mod.gov.cn/gfbw/gffw/16505736.html
+  七省（市）签署退役军人服务保障区域协调联动框架协议
+http://www.mod.gov.cn/gfbw/gffw/16505735.html
+  全国“最美拥军人物”3位藏族老阿妈的44年拥军路
 http://www.mod.gov.cn/gfbw/gffw/16505546.html
   心血管疾病的隐形风险藏在哪里？这些因素需要引起重视
-http://www.mod.gov.cn/gfbw/gffw/16504131.html
-  海军青岛特勤疗养中心借助前沿科技开展航空生理训练
-http://www.mod.gov.cn/gfbw/gffw/16504122.html
-  军人健康丨预警干预从“血压升高”开始
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
@@ -403,28 +407,28 @@ http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
 http://www.mod.gov.cn/gfbw/jmsd/16505150.html
   解放军报评论员：奏响强国建设、民族复兴的时代强音
+http://www.mod.gov.cn/gfbw/jmsd/16505682.html
+  锐言｜不容篡改的历史 不可忘却的记忆
+http://www.mod.gov.cn/gfbw/jmsd/16505675.html
+  强军论坛丨推进政治监督具体化、精准化、常态化
 http://www.mod.gov.cn/gfbw/jmsd/16505627.html
   历史不容篡改 正义不容亵渎
-http://www.mod.gov.cn/gfbw/jmsd/16505527.html
-  八一锐评丨勿忘历史 捍卫和平
-http://www.mod.gov.cn/gfbw/jmsd/16505376.html
-  解放军报评论员：坚持和加强党对文艺工作的领导
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
+http://www.mod.gov.cn/gfbw/gfdy/16505974.html
+  安徽省南陵县加强零散烈士纪念设施保护
 http://www.mod.gov.cn/gfbw/gfdy/16505530.html
   福建省龙岩军分区发挥协调军地职能助力乡村全面振兴
 http://www.mod.gov.cn/gfbw/gfdy/16504921.html
   山东省军区帮扶济南市长清区双泉庄村发展特色产业
-http://www.mod.gov.cn/gfbw/gfdy/16503558.html
-  山东省济南市天桥区人武部狠抓民兵专业训练
+http://www.mod.gov.cn/gfbw/gfjy_index/16505693.html
+  从国防教育视角看第十六届中国国际航空航天博览会
+http://www.mod.gov.cn/gfbw/gfjy_index/16505976.html
+  读懂红军标语“一字重描”的分量
 http://www.mod.gov.cn/gfbw/gfjy_index/16505469.html
   海报｜今天，一起向南京大屠杀遇难同胞致哀
 http://www.mod.gov.cn/gfbw/gfjy_index/16505176.html
   强军文化专刊·文化号角｜那声声擂响的精神鼓点
-http://www.mod.gov.cn/gfbw/gfjy_index/16504978.html
-  国防教育从“软任务”走向“硬约束”
-http://www.mod.gov.cn/gfbw/gfjy_index/16504975.html
-  她沿着父辈走过的路,把散落在天南海北的名字,一个个找回来
 http://www.81.cn/zt/2026nzt/zmxsdgmjr_252984/index.html
   最美新时代革命军人
 http://www.81.cn/zt/2026nzt/lyyxfcl/index.html
@@ -449,6 +453,8 @@ http://www.mod.gov.cn/gfbw/tp_214132/jsjs/index.html
   军事纪实
 http://www.mod.gov.cn/gfbw/tp_214132/tsjs/index.html
   图说军史
+http://www.mod.gov.cn/gfbw/tp_214132/16505727.html
+  陆军某部官兵执行巡逻任务
 http://www.mod.gov.cn/gfbw/tp_214132/16505403.html
   海军某潜艇支队开展训练
 http://www.mod.gov.cn/gfbw/tp_214132/16505226.html
@@ -457,8 +463,6 @@ http://www.mod.gov.cn/gfbw/tp_214132/16505039.html
   空军某部开展飞行训练
 http://www.mod.gov.cn/gfbw/tp_214132/16504931.html
   退伍季特别策划丨驼铃声声，老兵们坚持站好“最后一班岗”
-http://www.mod.gov.cn/gfbw/tp_214132/16504289.html
-  陆军某旅炮兵分队开展实弹射击训练
 http://www.gfbzb.gov.cn/
   全国征兵网
 http://www.xinhuanet.com/
@@ -503,13 +507,13 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/08/16504546_fb943661
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/06/16504144_90a64157aaebfcadc54fceed2e78e0b8.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/04/16503745_835e2308b9fb2129392d77909219f090.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/04/16503744_5088c1a1f38dfccb6c49b36f34a26dcf.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/14/16505666_d42092dacaf221571d56b8f81997e5c7.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/14/16505664_5ab56410267797f8635b5e3ed370a381.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/10/16505106_9d4f24f7d704c27623817c6d7e1db49f.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504694_e73f047f534320fdb36aa242444f852f.jpg
-http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/08/16504676_882aed80fb54ad634b51e72be9c0d6c9.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/15/16505939_cb2c08f6c6b14cd1134a2a945defcafa.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/15/16506040_12f10f4a7a3cd6f024ac402df3a953a5.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/15/16505988_186f1c8de9219beae4dad6abd04bc504.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/15/16505986_288f0a4b05dca2408660aab79186ea9b.jpg
+http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/15/16505929_9f217b72a5facb985473e977daea5895.jpg
 http://www.mod.gov.cn/gfbw/jswj/_attachment/2026/12/03/16503600_ef7a5e2c6b39a9194ff71c34e77496b8.jpg
-http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/12/16505373_eb80a1de68370286a3ff72f236d654f5.jpg
+http://www.mod.gov.cn/gfbw/wzll/_attachment/2026/12/14/16505672_7c4eda1fd5c0726684d90d35c05550fc.jpg
 http://www.mod.gov.cn/gfbw/jsxd/_attachment/2026/12/05/16504062_bf714994a7083b68d55379c26740baa2.jpg
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/_attachment/2026/11/27/16502340_b4500982e95aa13f5f1a94331a23527b.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd172560b04f0f1c3c562d47bb.png
@@ -526,13 +530,13 @@ http://www.mod.gov.cn/gfbw/gffw/_attachment/2026/12/06/16504109_94d0d70be4d981b9
 http://www.mod.gov.cn/gfbw/fgwx/_attachment/2026/08/29/16482045_39fe87031f5e43b702cd40c766cbb855.jpg
 http://www.mod.gov.cn/gfbw/jmsd/_attachment/2023/09/01/16505150_5dfe751d310181877656525a7afae60b.jpg
 http://www.mod.gov.cn/gfbw/gfdy/_attachment/2026/12/04/16503751_01f683e02e9326c4788b6b44bb443bd4.jpg
-http://www.mod.gov.cn/gfbw/gfjy_index/_attachment/2026/12/12/16505469_d5e60503e9d0e8631d97321a142227ab.jpg
+http://www.mod.gov.cn/gfbw/gfjy_index/_attachment/2026/12/14/16505693_d8fa9929f3d743183e122eaaaddb636f.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/14/16505727_4c24354d91bc75595afad2d675964fec.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/12/16505403_654f3401c562c18e09ec62b4fdb2e187.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/11/16505226_cbf697171f098acfe8e679fb53cef8a9.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/10/16505039_77c811f972f1951acb159c4ea7f5acb3.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/10/16504931_c83cb819f80a08f1bb63700eda1b445a.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/07/16504289_4494ce9b0183a8f2768c4895d48aede0.jpg
 http://www.81.cn/page/report.htm
 http://www.mod.gov.cn/template/tenant207/t179/js/javascript.js?v=20224291
 http://www.mod.gov.cn/material/js/jquery.s2t.js?v=2022
