@@ -21,68 +21,68 @@ CNNVD动态
 重置
 收起 
 漏洞信息
-Microsoft ASP.NET Core 资源管理错误漏洞
+WordPress Astra 跨站脚本漏洞
 中危
-发布时间：2026-12-15
+发布时间：2026-12-16
 |
-更新时间: 2026-12-15 16:21:47
-CNNVD编号：CNNVD-2026-78453873
-Microsoft PowerShell 竞争条件问题漏洞
+更新时间: 2026-12-16 15:07:48
+CNNVD编号：CNNVD-2026-33431943
+WordPress Checkout Field Manager (Checkout Manager) for WooCommerce 跨站脚本漏洞
 高危
-发布时间：2026-12-15
+发布时间：2026-12-16
 |
-更新时间: 2026-12-15 15:25:52
-CNNVD编号：CNNVD-2026-64418262
-Microsoft PowerShell 缓冲区错误漏洞
-高危
-发布时间：2026-12-15
-|
-更新时间: 2026-12-15 15:25:51
-CNNVD编号：CNNVD-2026-33274139
-Microsoft PowerShell 缓冲区错误漏洞
-高危
-发布时间：2026-12-15
-|
-更新时间: 2026-12-15 15:25:51
-CNNVD编号：CNNVD-2026-44380289
-Microsoft PowerShell 加密问题漏洞
+更新时间: 2026-12-16 15:07:48
+CNNVD编号：CNNVD-2026-65220827
+WordPress SyntaxHighlighter Evolved 跨站脚本漏洞
 中危
-发布时间：2026-12-15
+发布时间：2026-12-16
 |
-更新时间: 2026-12-15 15:25:50
-CNNVD编号：CNNVD-2026-27539446
-Microsoft PowerShell 资源管理错误漏洞
-高危
-发布时间：2026-12-15
+更新时间: 2026-12-16 15:07:48
+CNNVD编号：CNNVD-2026-77510153
+WordPress Advanced Custom Fields 跨站脚本漏洞
+中危
+发布时间：2026-12-16
 |
-更新时间: 2026-12-15 15:25:50
-CNNVD编号：CNNVD-2026-88625064
-Microsoft PowerShell 软件供应链问题漏洞
-高危
-发布时间：2026-12-15
-|
-更新时间: 2026-12-15 15:25:49
-CNNVD编号：CNNVD-2026-79919831
-Microsoft PowerShell 权限许可和访问控制问题漏洞
-高危
-发布时间：2026-12-15
-|
-更新时间: 2026-12-15 15:25:49
-CNNVD编号：CNNVD-2026-96102992
-Microsoft PowerShell 竞争条件问题漏洞
-高危
-发布时间：2026-12-15
-|
-更新时间: 2026-12-15 15:25:49
-CNNVD编号：CNNVD-2026-45749016
-Red Hat exploit intelligence 授权问题漏洞
+更新时间: 2026-12-16 15:07:48
+CNNVD编号：CNNVD-2026-22403307
+ueberauth Überauth 信任管理问题漏洞
 超危
-发布时间：2026-12-15
+发布时间：2026-12-16
 |
-更新时间: 2026-12-15 15:25:42
-CNNVD编号：CNNVD-2026-72612861
-共 437125 条
-12345643713
+更新时间: 2026-12-16 15:07:48
+CNNVD编号：CNNVD-2026-73103270
+WordPress ShopLentor 跨站脚本漏洞
+中危
+发布时间：2026-12-16
+|
+更新时间: 2026-12-16 15:07:47
+CNNVD编号：CNNVD-2026-16515962
+WordPress ShopLentor 授权问题漏洞
+中危
+发布时间：2026-12-16
+|
+更新时间: 2026-12-16 15:07:47
+CNNVD编号：CNNVD-2026-25634357
+Cybozu Remote Service 授权问题漏洞
+高危
+发布时间：2026-12-16
+|
+更新时间: 2026-12-16 15:07:47
+CNNVD编号：CNNVD-2026-77446162
+Zenitel VSFT 授权问题漏洞
+超危
+发布时间：2026-12-16
+|
+更新时间: 2026-12-16 15:07:47
+CNNVD编号：CNNVD-2026-63902121
+Red Hat Migration Toolkit for Virtualization 授权问题漏洞
+高危
+发布时间：2026-12-16
+|
+更新时间: 2026-12-16 15:07:47
+CNNVD编号：CNNVD-2026-10581158
+共 438056 条
+12345643806
 前往页
 快速导航
 首页

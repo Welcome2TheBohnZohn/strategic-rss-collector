@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 15 Dec 2026 14:15:50 +0000</lastBuildDate><item><title>CNNVD-2026-78453873 - Microsoft ASP.NET Core 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78453873</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78453873</guid><description>Microsoft ASP.NET Core 资源管理错误漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 16 Dec 2026 08:51:53 +0000</lastBuildDate><item><title>CNNVD-2026-33431943 - WordPress Astra 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33431943</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33431943</guid><description>WordPress Astra 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 16:21:47
-CNNVD编号: CNNVD-2026-78453873</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78453873&lt;/p&gt;&lt;pre&gt;Microsoft ASP.NET Core 资源管理错误漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-33431943</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33431943&lt;/p&gt;&lt;pre&gt;WordPress Astra 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 16:21:47
-CNNVD编号: CNNVD-2026-78453873&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-64418262 - Microsoft PowerShell 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64418262</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64418262</guid><description>Microsoft PowerShell 竞争条件问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-33431943&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-65220827 - WordPress Checkout Field Manager (Checkout Manager) for WooCommerce 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65220827</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65220827</guid><description>WordPress Checkout Field Manager (Checkout Manager) for WooCommerce 跨站脚本漏洞
 危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:52
-CNNVD编号: CNNVD-2026-64418262</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64418262&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 竞争条件问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-65220827</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-65220827&lt;/p&gt;&lt;pre&gt;WordPress Checkout Field Manager (Checkout Manager) for WooCommerce 跨站脚本漏洞
 危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:52
-CNNVD编号: CNNVD-2026-64418262&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-33274139 - Microsoft PowerShell 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33274139</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33274139</guid><description>Microsoft PowerShell 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:51
-CNNVD编号: CNNVD-2026-33274139</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33274139&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:51
-CNNVD编号: CNNVD-2026-33274139&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-44380289 - Microsoft PowerShell 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-44380289</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-44380289</guid><description>Microsoft PowerShell 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:51
-CNNVD编号: CNNVD-2026-44380289</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-44380289&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:51
-CNNVD编号: CNNVD-2026-44380289&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27539446 - Microsoft PowerShell 加密问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27539446</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27539446</guid><description>Microsoft PowerShell 加密问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-65220827&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-77510153 - WordPress SyntaxHighlighter Evolved 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77510153</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77510153</guid><description>WordPress SyntaxHighlighter Evolved 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:50
-CNNVD编号: CNNVD-2026-27539446</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27539446&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 加密问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-77510153</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77510153&lt;/p&gt;&lt;pre&gt;WordPress SyntaxHighlighter Evolved 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:50
-CNNVD编号: CNNVD-2026-27539446&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-88625064 - Microsoft PowerShell 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88625064</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88625064</guid><description>Microsoft PowerShell 资源管理错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:50
-CNNVD编号: CNNVD-2026-88625064</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88625064&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 资源管理错误漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:50
-CNNVD编号: CNNVD-2026-88625064&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-79919831 - Microsoft PowerShell 软件供应链问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-79919831</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-79919831</guid><description>Microsoft PowerShell 软件供应链问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-79919831</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-79919831&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 软件供应链问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-79919831&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-96102992 - Microsoft PowerShell 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-96102992</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-96102992</guid><description>Microsoft PowerShell 权限许可和访问控制问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-96102992</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-96102992&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 权限许可和访问控制问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-96102992&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-45749016 - Microsoft PowerShell 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45749016</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45749016</guid><description>Microsoft PowerShell 竞争条件问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-45749016</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45749016&lt;/p&gt;&lt;pre&gt;Microsoft PowerShell 竞争条件问题漏洞
-危害等级: 高危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:49
-CNNVD编号: CNNVD-2026-45749016&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-72612861 - Red Hat exploit intelligence 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72612861</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72612861</guid><description>Red Hat exploit intelligence 授权问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-77510153&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-22403307 - WordPress Advanced Custom Fields 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22403307</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22403307</guid><description>WordPress Advanced Custom Fields 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-22403307</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22403307&lt;/p&gt;&lt;pre&gt;WordPress Advanced Custom Fields 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-22403307&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-73103270 - ueberauth Überauth 信任管理问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73103270</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73103270</guid><description>ueberauth Überauth 信任管理问题漏洞
 危害等级: 超危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:42
-CNNVD编号: CNNVD-2026-72612861</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-72612861&lt;/p&gt;&lt;pre&gt;Red Hat exploit intelligence 授权问题漏洞
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-73103270</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73103270&lt;/p&gt;&lt;pre&gt;ueberauth Überauth 信任管理问题漏洞
 危害等级: 超危
-发布时间：2026-12-15 | 更新时间: 2026-12-15 15:25:42
-CNNVD编号: CNNVD-2026-72612861&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:48
+CNNVD编号: CNNVD-2026-73103270&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16515962 - WordPress ShopLentor 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16515962</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16515962</guid><description>WordPress ShopLentor 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-16515962</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16515962&lt;/p&gt;&lt;pre&gt;WordPress ShopLentor 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-16515962&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-25634357 - WordPress ShopLentor 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25634357</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25634357</guid><description>WordPress ShopLentor 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-25634357</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25634357&lt;/p&gt;&lt;pre&gt;WordPress ShopLentor 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-25634357&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-77446162 - Cybozu Remote Service 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77446162</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77446162</guid><description>Cybozu Remote Service 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-77446162</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-77446162&lt;/p&gt;&lt;pre&gt;Cybozu Remote Service 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-77446162&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-63902121 - Zenitel VSFT 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-63902121</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-63902121</guid><description>Zenitel VSFT 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-63902121</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-63902121&lt;/p&gt;&lt;pre&gt;Zenitel VSFT 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-63902121&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-10581158 - Red Hat Migration Toolkit for Virtualization 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10581158</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10581158</guid><description>Red Hat Migration Toolkit for Virtualization 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-10581158</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10581158&lt;/p&gt;&lt;pre&gt;Red Hat Migration Toolkit for Virtualization 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-16 | 更新时间: 2026-12-16 15:07:47
+CNNVD编号: CNNVD-2026-10581158&lt;/pre&gt;</content:encoded></item></channel></rss>

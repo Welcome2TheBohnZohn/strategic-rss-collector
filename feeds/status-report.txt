@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-15 14:15:50 UTC
+Generated: 2026-12-16 08:51:53 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 534
+  Links discovered: 533
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -103,7 +103,7 @@ FAILED = Source could not be retrieved
   Start URL: https://flk.npc.gov.cn/law-search/search/list
   Resolved URL: https://flk.npc.gov.cn/law-search/search/list
   HTTP: 200
-  Links discovered: 1610
+  Links discovered: 1611
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -135,7 +135,7 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 16
+  Attempted items/articles: 17
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -250,7 +250,7 @@ Call log:
   Start URL: https://www.spacechina.com/n25/n2014789/index.html
   Resolved URL: https://www.spacechina.com/n25/n2014789/index.html
   HTTP: 200
-  Links discovered: 170
+  Links discovered: 171
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -293,10 +293,10 @@ Call log:
 [OK] china-defense-news-cn - China National Defense News
   Source type: newspaper
   Start URL: http://www.81.cn/szb_223187/gfbszblb/index.html
-  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-15&paperName=zggfb&paperNumber=01
+  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-16&paperName=zggfb&paperNumber=01
   HTTP: 200
-  Links discovered: 280
-  Candidate links/items: 16
+  Links discovered: 284
+  Candidate links/items: 13
   Attempted items/articles: 12
   Items/articles with text: 12
   Items/articles with dates: 12
@@ -329,7 +329,7 @@ Call log:
   HTTP: 200
   Links discovered: 1973
   Candidate links/items: 50
-  Attempted items/articles: 13
+  Attempted items/articles: 12
   Items/articles with text: 12
   Items/articles with dates: 9
   RSS feed items: 12
@@ -354,22 +354,21 @@ Call log:
   Max retries: 1
   Retry backoff: 1s
 
-[FAILED] stats-cn - National Bureau of Statistics of China
+[OK] stats-cn - National Bureau of Statistics of China
   Source type: html
   Start URL: https://www.stats.gov.cn/sj/zxfb/
   Resolved URL: https://www.stats.gov.cn/sj/zxfb/
-  HTTP: None
-  Links discovered: 0
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  HTTP: 200
+  Links discovered: 227
+  Candidate links/items: 15
+  Attempted items/articles: 12
+  Items/articles with text: 12
+  Items/articles with dates: 12
+  RSS feed items: 12
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: https://www.stats.gov.cn/sj/zxfb/ -> ReadTimeout: HTTPSConnectionPool(host='www.stats.gov.cn', port=443): Read timed out. (read timeout=12)
 
 [OK] cnnvd-cn - China National Vulnerability Database CNNVD
   Source type: cnnvd
@@ -388,7 +387,7 @@ Call log:
   Retry backoff: 1s
 
 SUMMARY
-Working: 19
+Working: 20
 Fetched but no items: 0
-Failed: 3
+Failed: 2
 Total sources: 22
