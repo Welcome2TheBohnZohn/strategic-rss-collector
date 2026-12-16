@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 244
+All links discovered: 242
 
 === MATCHED CANDIDATES ===
 
@@ -18,6 +18,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16506161.html
   习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）
 http://www.mod.gov.cn/gfbw/qwfb/16506160.html
   习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）
+http://www.mod.gov.cn/gfbw/qwfb/16506318.html
+  习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电
 http://www.mod.gov.cn/gfbw/jswj/16504199.html
   "吉祥方舟"赴纳米比亚高校交流:"我们共同构成一剂非凡良方"
 http://www.mod.gov.cn/gfbw/jsxd/16503953.html
@@ -34,6 +36,8 @@ http://www.mod.gov.cn/gfbw/gffw/16505736.html
   七省（市）签署退役军人服务保障区域协调联动框架协议
 http://www.mod.gov.cn/gfbw/gffw/16505546.html
   心血管疾病的隐形风险藏在哪里？这些因素需要引起重视
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16506362.html
+  习近平圆满结束出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/qwfb/16506048.html
   国防部：强大的祖国和人民军队才是台湾最坚实的靠山
 http://www.mod.gov.cn/gfbw/wzll/16505672.html
@@ -53,8 +57,6 @@ http://www.mod.gov.cn/gfbw/gfdy/16504921.html
 http://www.mod.gov.cn/gfbw/gfjy_index/16505693.html
   从国防教育视角看第十六届中国国际航空航天博览会
 http://www.mod.gov.cn/gfbw/sy/rt/16506163.html
-  习近平继续出席二十国集团领导人第二十一次峰会
-http://www.mod.gov.cn/gfbw/qwfb/16506153.html
   习近平继续出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/qwfb/16506052.html
   日本右翼势力不择手段狂热推进“新型军国主义”
@@ -90,15 +92,17 @@ http://www.mod.gov.cn/gfbw/jsxd/16504883.html
   中柬“金龙-2026”联合演习落下帷幕
 http://www.mod.gov.cn/gfbw/gffw/16504109.html
   全国双拥模范城甘肃省武威市双拥工作实践
+http://www.mod.gov.cn/gfbw/qwfb/16506322.html
+  习近平对高校思想政治工作作出重要指示
 http://www.mod.gov.cn/gfbw/jswj/16504886.html
   “吉祥方舟”首临纳米比亚中医诊疗见闻
 http://www.mod.gov.cn/gfbw/jmsd/16505682.html
   锐言｜不容篡改的历史 不可忘却的记忆
 http://www.mod.gov.cn/gfbw/gfdy/16505974.html
   安徽省南陵县加强零散烈士纪念设施保护
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16506242.html
-  习近平出席美国总统特朗普举行的晚宴
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
+  习近平出席美国总统特朗普举行的晚宴
+http://www.mod.gov.cn/gfbw/qwfb/16506240.html
   习近平出席美国总统特朗普举行的晚宴
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
@@ -106,10 +110,6 @@ http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
 http://www.mod.gov.cn/gfbw/fgwx/16448582.html
   中华人民共和国民族团结进步促进法
-http://www.mod.gov.cn/gfbw/qwfb/16506172.html
-  习近平同美国总统特朗普举行会晤
-http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n11y/index.html
-  2026年11月例行记者会专题
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,8 +298,8 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16504144.html
   新疆军区某部开展机动训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16503745.html
   第73集团军某旅组织飞行训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16506242.html
-  习近平出席美国总统特朗普举行的晚宴
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16506362.html
+  习近平圆满结束出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/sy/rt/16506163.html
   习近平继续出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
@@ -310,20 +310,16 @@ http://www.mod.gov.cn/gfbw/sy/rt/16506040.html
   习近平出席二十国集团领导人峰会欢迎晚宴
 http://www.mod.gov.cn/gfbw/sy/rt/16505939.html
   习近平出席二十国集团领导人第二十一次峰会并发表重要讲话
-http://www.mod.gov.cn/gfbw/qwfb/16506172.html
-  习近平同美国总统特朗普举行会晤
-http://www.mod.gov.cn/gfbw/qwfb/16506153.html
-  习近平继续出席二十国集团领导人第二十一次峰会
+http://www.mod.gov.cn/gfbw/qwfb/16506240.html
+  习近平出席美国总统特朗普举行的晚宴
 http://www.mod.gov.cn/gfbw/qwfb/16506161.html
   习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）
 http://www.mod.gov.cn/gfbw/qwfb/16506160.html
   习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）
-http://www.mod.gov.cn/gfbw/qwfb/16506165.html
-  习近平会见巴西总统卢拉、
-http://www.mod.gov.cn/gfbw/qwfb/16505998.html
-  法国总统马克龙、
-http://www.mod.gov.cn/gfbw/qwfb/16505990.html
-  英国首相伯纳姆
+http://www.mod.gov.cn/gfbw/qwfb/16506322.html
+  习近平对高校思想政治工作作出重要指示
+http://www.mod.gov.cn/gfbw/qwfb/16506318.html
+  习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电
 http://www.mod.gov.cn/gfbw/qwfb/16506049.html
   2026年12月中旬国防部例行新闻发布
 http://www.mod.gov.cn/gfbw/qwfb/16506043.html
