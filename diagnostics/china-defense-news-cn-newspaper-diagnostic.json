@@ -1,75 +1,91 @@
 {
-  "issue_date": "2026-12-17",
+  "issue_date": "2026-12-18",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-17&paperName=zggfb&paperNumber=01",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=01",
       "links": 71,
-      "article_links": 3
+      "article_links": 4
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-17&paperName=zggfb&paperNumber=02",
-      "links": 73,
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=02",
+      "links": 71,
       "article_links": 4
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-17&paperName=zggfb&paperNumber=03",
-      "links": 63,
-      "article_links": 1
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=03",
+      "links": 71,
+      "article_links": 5
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-17&paperName=zggfb&paperNumber=04",
-      "links": 67,
-      "article_links": 3
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=04",
+      "links": 69,
+      "article_links": 2
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=01&articleid=992641",
-      "anchor_title": "“兵头将尾”一线挑大梁"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992724",
+      "anchor_title": "江南与深蓝的双向奔赴"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=01&articleid=992640",
-      "anchor_title": "靠前听心声 及时解心结"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992725",
+      "anchor_title": "采茶戏里话国防"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=01&articleid=992643",
-      "anchor_title": "载一车温暖 护市民平安"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992727",
+      "anchor_title": "班子有调整 工作不断线"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=02&articleid=992646",
-      "anchor_title": "同心守边护家园"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992728",
+      "anchor_title": "“暖 冬”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=02&articleid=992647",
-      "anchor_title": "“把好事做到一百岁”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992716",
+      "anchor_title": "“擦亮”75年前的合影"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=02&articleid=992649",
-      "anchor_title": "山区学生有了新操场"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992715",
+      "anchor_title": "奔走不息，为了更多“相聚”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=02&articleid=992651",
-      "anchor_title": "助力老兵竞逐“新赛道”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992718",
+      "anchor_title": "追“星”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=03&articleid=992645",
-      "anchor_title": "红色薪火绵延江淮大地"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992719",
+      "anchor_title": "“兵妈妈”担任征兵宣传员"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=04&articleid=992652",
-      "anchor_title": "人在，支部就在"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992729",
+      "anchor_title": "听涛旅顺口"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=04&articleid=992653",
-      "anchor_title": "刀笔镌刻的抗战印记"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992730",
+      "anchor_title": "写好一个“德”字"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-17&paperNumber=04&articleid=992654",
-      "anchor_title": "红军浴血四坡村"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992731",
+      "anchor_title": "生命中不可复制的滋味"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992732",
+      "anchor_title": "梅花香自苦寒来"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992733",
+      "anchor_title": "笔尖划过纸页的轻响"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=04&articleid=992720",
+      "anchor_title": "韩国军工产业扩张遇多重阻力"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=04&articleid=992721",
+      "anchor_title": "英国谋求升级本土防御"
     }
   ]
 }
