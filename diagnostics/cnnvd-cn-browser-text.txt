@@ -21,68 +21,68 @@ CNNVD动态
 重置
 收起 
 漏洞信息
-WordPress Astra 跨站脚本漏洞
-中危
-发布时间：2026-12-16
-|
-更新时间: 2026-12-16 15:07:48
-CNNVD编号：CNNVD-2026-33431943
-WordPress Checkout Field Manager (Checkout Manager) for WooCommerce 跨站脚本漏洞
-高危
-发布时间：2026-12-16
-|
-更新时间: 2026-12-16 15:07:48
-CNNVD编号：CNNVD-2026-65220827
-WordPress SyntaxHighlighter Evolved 跨站脚本漏洞
-中危
-发布时间：2026-12-16
-|
-更新时间: 2026-12-16 15:07:48
-CNNVD编号：CNNVD-2026-77510153
-WordPress Advanced Custom Fields 跨站脚本漏洞
-中危
-发布时间：2026-12-16
-|
-更新时间: 2026-12-16 15:07:48
-CNNVD编号：CNNVD-2026-22403307
-ueberauth Überauth 信任管理问题漏洞
+Cisco Secure Firewall Adaptive Security Appliance 缓冲区错误漏洞
 超危
-发布时间：2026-12-16
+发布时间：2026-12-17
 |
-更新时间: 2026-12-16 15:07:48
-CNNVD编号：CNNVD-2026-73103270
-WordPress ShopLentor 跨站脚本漏洞
+更新时间: 2026-12-17 17:01:21
+CNNVD编号：CNNVD-2026-41688301
+Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
 中危
-发布时间：2026-12-16
+发布时间：2026-12-17
 |
-更新时间: 2026-12-16 15:07:47
-CNNVD编号：CNNVD-2026-16515962
-WordPress ShopLentor 授权问题漏洞
-中危
-发布时间：2026-12-16
-|
-更新时间: 2026-12-16 15:07:47
-CNNVD编号：CNNVD-2026-25634357
-Cybozu Remote Service 授权问题漏洞
+更新时间: 2026-12-17 17:00:19
+CNNVD编号：CNNVD-2026-78425798
+Cisco Secure Firewall Adaptive Security Appliance 授权问题漏洞
 高危
-发布时间：2026-12-16
+发布时间：2026-12-17
 |
-更新时间: 2026-12-16 15:07:47
-CNNVD编号：CNNVD-2026-77446162
-Zenitel VSFT 授权问题漏洞
+更新时间: 2026-12-17 16:59:34
+CNNVD编号：CNNVD-2026-66254765
+Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
+中危
+发布时间：2026-12-17
+|
+更新时间: 2026-12-17 16:58:41
+CNNVD编号：CNNVD-2026-39893819
+Strapi 授权问题漏洞
+中危
+发布时间：2026-12-17
+|
+更新时间: 2026-12-17 16:55:17
+CNNVD编号：CNNVD-2026-40576585
+WordPress Marin 跨站脚本漏洞
+高危
+发布时间：2026-12-17
+|
+更新时间: 2026-12-17 16:55:17
+CNNVD编号：CNNVD-2026-22509718
+WordPress Crypto AirDrop 跨站脚本漏洞
+高危
+发布时间：2026-12-17
+|
+更新时间: 2026-12-17 16:55:17
+CNNVD编号：CNNVD-2026-75659361
+JustSong One API 信任管理问题漏洞
 超危
-发布时间：2026-12-16
+发布时间：2026-12-17
 |
-更新时间: 2026-12-16 15:07:47
-CNNVD编号：CNNVD-2026-63902121
-Red Hat Migration Toolkit for Virtualization 授权问题漏洞
+更新时间: 2026-12-17 16:55:17
+CNNVD编号：CNNVD-2026-76887347
+Afterlogic WebMail Lite 跨站脚本漏洞
+中危
+发布时间：2026-12-17
+|
+更新时间: 2026-12-17 16:55:16
+CNNVD编号：CNNVD-2026-60320825
+Eclipse Grizzly 信息泄露漏洞
 高危
-发布时间：2026-12-16
+发布时间：2026-12-17
 |
-更新时间: 2026-12-16 15:07:47
-CNNVD编号：CNNVD-2026-10581158
-共 438056 条
-12345643806
+更新时间: 2026-12-17 16:55:16
+CNNVD编号：CNNVD-2026-26187254
+共 439421 条
+12345643943
 前往页
 快速导航
 首页
