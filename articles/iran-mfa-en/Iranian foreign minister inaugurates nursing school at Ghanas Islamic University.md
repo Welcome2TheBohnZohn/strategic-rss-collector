@@ -1,7 +1,0 @@
-# Iranian foreign minister inaugurates nursing school at Ghanas Islamic University
-
-Published: 2026-12-15 00:00:00
-
-Source: https://en.mfa.gov.ir/portal/newsview/799422
-
-Iranian Foreign Minister Seyed Abbas Araghchi, during his visit to Ghana, visited the country's Islamic University and inaugurated its School of Nursing and Midwifery as a branch of Iran University of Medical Sciences. Established in 2000, the Islamic University of Ghana has more than 800 students enrolled in various fields, including management, law and accounting. The university's School of Nursing and Midwifery has been established as a branch of Iran University of Medical Sciences and has begun its educational activities with the aim of training specialized healthcare professionals. The school currently offers undergraduate and postgraduate programs, with three Iranian professors, including one male and two female faculty members, teaching students. The development of scientific and academic cooperation, expansion of the activities of the School of Nursing and Midwifery, establishment of an artificial intelligence program, exchange of faculty members, provision of scholarships, and recruitment of Ghanaian students to study at Iranian universities are among the areas of cooperation being pursued by the two countries in this field. Strengthening the activities of the Iran Clinic in Accra and extending the memorandum of understanding on cooperation in handicrafts and cultural heritage are also among the other areas of cooperation between Iran and Ghana.

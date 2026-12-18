@@ -1,0 +1,7 @@
+# Iran condemns Israeli attack on UN peacekeepers in Syria
+
+Published: 2026-12-18 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/799613
+
+Iranian Foreign Ministry Spokesman Esmail Baqaei strongly condemned the Israeli regime’s attack on the position of the United Nations Disengagement Observer Force (UNDOF) in southern Syria, which left several peacekeepers dead and wounded. He expressed sympathy with the families and colleagues of those killed, as well as with the government of Nepal. Referring to the Israeli regime’s long record of attacks on the United Nations and its symbols, including the 1948 assassination of UN mediator for Palestine Folke Bernadotte, repeated attacks on UN peacekeepers in southern Lebanon, the killing of more than 400 UN staff members during the past three years of genocide in Gaza, and repeated attacks on the UN Relief and Works Agency for Palestine Refugees (UNRWA), Baqaei described the targeting of UN peacekeepers in Syria as an outright crime. He stressed the need for the UN Security Council to take immediate and serious action to hold the Israeli regime accountable and punish it for this crime. The Foreign Ministry spokesman said that inaction and appeasement in the face of the Israeli regime’s occupation, terrorism, genocide and aggression were the main reasons behind the continuation of its crimes. He stressed that all parties that contribute in any way to the regime’s impunity, particularly the United States, Germany and the United Kingdom, are accomplices to its crimes and must be held accountable.

@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-18 13:07:04 UTC
+Generated: 2026-12-18 22:15:24 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -43,7 +43,7 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/mod_russia_en
   Resolved URL: https://t.me/s/mod_russia_en
   HTTP: 200
-  Attempted items/articles: 17
+  Attempted items/articles: 19
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -114,32 +114,31 @@ FAILED = Source could not be retrieved
   Max retries: 2
   Retry backoff: 3s
 
-[FAILED] sastind-cn - SASTIND
+[OK] sastind-cn - SASTIND
   Source type: html
   Start URL: https://www.sastind.gov.cn/
   Resolved URL: https://www.sastind.gov.cn/
-  HTTP: None
-  Links discovered: 0
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  HTTP: 200
+  Links discovered: 69
+  Candidate links/items: 50
+  Attempted items/articles: 12
+  Items/articles with text: 12
+  Items/articles with dates: 12
+  RSS feed items: 12
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: https://www.sastind.gov.cn/ -> ConnectTimeout: HTTPSConnectionPool(host='www.sastind.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sastind.gov.cn', port=443) at 0x7f6d9d1b9450>, 'Connection to www.sastind.gov.cn timed out. (connect timeout=12)'))
 
 [OK] mid-ru-en - Russian Ministry of Foreign Affairs English - Official Telegram
   Source type: telegram
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 9
-  Items/articles with text: 9
-  Items/articles with dates: 9
-  RSS feed items: 9
+  Attempted items/articles: 7
+  Items/articles with text: 7
+  Items/articles with dates: 7
+  RSS feed items: 7
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
@@ -150,7 +149,7 @@ FAILED = Source could not be retrieved
   Start URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
   Resolved URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
   HTTP: 200
-  Attempted items/articles: 12
+  Attempted items/articles: 13
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -371,24 +370,24 @@ Call log:
   Max retries: 1
   Retry backoff: 1s
 
-[FETCHED/NO ITEMS] cnnvd-cn - China National Vulnerability Database CNNVD
+[OK] cnnvd-cn - China National Vulnerability Database CNNVD
   Source type: cnnvd
   Start URL: https://www.cnnvd.org.cn/frontend/loophole
   Resolved URL: https://www.cnnvd.org.cn/frontend/loophole
   HTTP: 200
-  Links discovered: 11
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
+  Links discovered: 24
+  Candidate links/items: 10
+  Attempted items/articles: 10
+  Items/articles with text: 10
   Items/articles with dates: 0
-  RSS feed items: 0
+  RSS feed items: 10
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
 
 SUMMARY
-Working: 18
-Fetched but no items: 1
-Failed: 3
+Working: 20
+Fetched but no items: 0
+Failed: 2
 Total sources: 22
