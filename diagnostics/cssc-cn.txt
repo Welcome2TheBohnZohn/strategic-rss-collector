@@ -6,14 +6,16 @@ Include regex: cssc\.net\.cn/n5/n18/c\d+/content\.html
 Include text regex: 
 
 Candidate links: 10
-All links discovered: 289
+All links discovered: 290
 
 === MATCHED CANDIDATES ===
 
 http://www.cssc.net.cn/n5/n18/c34480/content.html
   触摸深蓝 读懂海防——中船集团珠海航展互动体验区打造沉浸式国防教育课堂
-http://www.cssc.net.cn/n5/n18/c34475/content.html
-  王国强一行赴勐腊调研定点帮扶工作 深化央地合作推进乡村振兴
+http://www.cssc.net.cn/n5/n18/c34501/content.html
+  徐鹏与上海电气党委书记、董事长吴磊会谈 进一步深化战略合作伙伴关系
+http://www.cssc.net.cn/n5/n18/c34496/content.html
+  船音访谈｜探寻百年学堂遗址 回望中船集团八院向海图强的奋斗征程
 http://www.cssc.net.cn/n5/n18/c34495/content.html
   中国共产党中国船舶集团有限公司直属第二次党员代表大会召开
 http://www.cssc.net.cn/n5/n18/c34478/content.html
@@ -24,8 +26,6 @@ http://www.cssc.net.cn/n5/n18/c34482/content.html
   中船集团党组深入学习贯彻中央经济工作会议精神
 http://www.cssc.net.cn/n5/n18/c34484/content.html
   海天相约 品牌叙事——在中国航展看中船品牌
-http://www.cssc.net.cn/n5/n18/c34467/content.html
-  喜报！6个中船青年集体获全国青年文明号命名
 http://www.cssc.net.cn/n5/n18/c34491/content.html
   喜报 中船集团斩获5项作品奖、优秀组织奖
 http://www.cssc.net.cn/n5/n18/c34490/content.html
@@ -77,6 +77,10 @@ http://www.cssc.net.cn/n5/n1255/index.html
   头条新闻
 http://www.cssc.net.cn/n5/n1390/index.html
   上市公司
+http://www.cssc.net.cn/n5/n18/c34501/content.html
+  徐鹏与上海电气党委书记、董事长吴磊会谈 进一步深化战略合作伙伴关系
+http://www.cssc.net.cn/n5/n18/c34496/content.html
+  船音访谈｜探寻百年学堂遗址 回望中船集团八院向海图强的奋斗征程
 http://www.cssc.net.cn/n5/n18/c34495/content.html
   中国共产党中国船舶集团有限公司直属第二次党员代表大会召开
 http://www.cssc.net.cn/n5/n18/c34491/content.html
@@ -93,10 +97,6 @@ http://www.cssc.net.cn/n5/n18/c34480/content.html
   触摸深蓝 读懂海防——中船集团珠海航展互动体验区打造沉浸式国防教育课堂
 http://www.cssc.net.cn/n5/n18/c34478/content.html
   把一片海搬进主场馆——中船集团海洋沉浸式展台焕新亮相
-http://www.cssc.net.cn/n5/n18/c34475/content.html
-  王国强一行赴勐腊调研定点帮扶工作 深化央地合作推进乡村振兴
-http://www.cssc.net.cn/n5/n18/c34467/content.html
-  喜报！6个中船青年集体获全国青年文明号命名
 http://www.cssc.net.cn/n5/n18/index_6204_1.html
 http://www.cssc.net.cn/n5/n18/index_6204_2.html
 http://www.cssc.net.cn/n5/n18/index_6204_3.html
@@ -313,6 +313,7 @@ http://www.cssc.net.cn/n5/n18/index_6204_213.html
 http://www.cssc.net.cn/n5/n18/index_6204_214.html
 http://www.cssc.net.cn/n5/n18/index_6204_215.html
 http://www.cssc.net.cn/n5/n18/index_6204_216.html
+http://www.cssc.net.cn/n5/n18/index_6204_217.html
 http://www.cssc.net.cn/n129/n131/index.html
   联系我们
 http://www.cssc.net.cn/n129/n133/index.html

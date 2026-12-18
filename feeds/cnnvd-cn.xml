@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Thu, 17 Dec 2026 22:19:42 +0000</lastBuildDate><item><title>CNNVD-2026-41688301 - Cisco Secure Firewall Adaptive Security Appliance 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41688301</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41688301</guid><description>Cisco Secure Firewall Adaptive Security Appliance 缓冲区错误漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Fri, 18 Dec 2026 05:41:50 +0000</lastBuildDate><item><title>CNNVD-2026-23865450 - Google Chrome 处理逻辑错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23865450</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23865450</guid><description>Google Chrome 处理逻辑错误漏洞
 危害等级: 超危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 17:01:21
-CNNVD编号: CNNVD-2026-41688301</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-41688301&lt;/p&gt;&lt;pre&gt;Cisco Secure Firewall Adaptive Security Appliance 缓冲区错误漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:20:36
+CNNVD编号: CNNVD-2026-23865450</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23865450&lt;/p&gt;&lt;pre&gt;Google Chrome 处理逻辑错误漏洞
 危害等级: 超危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 17:01:21
-CNNVD编号: CNNVD-2026-41688301&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-78425798 - Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78425798</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78425798</guid><description>Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 17:00:19
-CNNVD编号: CNNVD-2026-78425798</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78425798&lt;/p&gt;&lt;pre&gt;Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 17:00:19
-CNNVD编号: CNNVD-2026-78425798&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-66254765 - Cisco Secure Firewall Adaptive Security Appliance 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66254765</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66254765</guid><description>Cisco Secure Firewall Adaptive Security Appliance 授权问题漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:20:36
+CNNVD编号: CNNVD-2026-23865450&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-14766168 - Tenable Nessus 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14766168</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14766168</guid><description>Tenable Nessus 缓冲区错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:59:34
-CNNVD编号: CNNVD-2026-66254765</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66254765&lt;/p&gt;&lt;pre&gt;Cisco Secure Firewall Adaptive Security Appliance 授权问题漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:11:16
+CNNVD编号: CNNVD-2026-14766168</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14766168&lt;/p&gt;&lt;pre&gt;Tenable Nessus 缓冲区错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:59:34
-CNNVD编号: CNNVD-2026-66254765&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-39893819 - Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39893819</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39893819</guid><description>Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:58:41
-CNNVD编号: CNNVD-2026-39893819</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39893819&lt;/p&gt;&lt;pre&gt;Cisco Secure Firewall Adaptive Security Appliance 权限许可和访问控制问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:58:41
-CNNVD编号: CNNVD-2026-39893819&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-40576585 - Strapi 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-40576585</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-40576585</guid><description>Strapi 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-40576585</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-40576585&lt;/p&gt;&lt;pre&gt;Strapi 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-40576585&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-22509718 - WordPress Marin 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22509718</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22509718</guid><description>WordPress Marin 跨站脚本漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:11:16
+CNNVD编号: CNNVD-2026-14766168&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-70563304 - Tenable Nessus 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70563304</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70563304</guid><description>Tenable Nessus 缓冲区错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-22509718</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22509718&lt;/p&gt;&lt;pre&gt;WordPress Marin 跨站脚本漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:11:14
+CNNVD编号: CNNVD-2026-70563304</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-70563304&lt;/p&gt;&lt;pre&gt;Tenable Nessus 缓冲区错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-22509718&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75659361 - WordPress Crypto AirDrop 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75659361</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75659361</guid><description>WordPress Crypto AirDrop 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-75659361</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75659361&lt;/p&gt;&lt;pre&gt;WordPress Crypto AirDrop 跨站脚本漏洞
-危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-75659361&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-76887347 - JustSong One API 信任管理问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76887347</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76887347</guid><description>JustSong One API 信任管理问题漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:11:14
+CNNVD编号: CNNVD-2026-70563304&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-36870561 - Tenable Nessus 软件供应链问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36870561</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36870561</guid><description>Tenable Nessus 软件供应链问题漏洞
 危害等级: 超危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-76887347</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-76887347&lt;/p&gt;&lt;pre&gt;JustSong One API 信任管理问题漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:10:45
+CNNVD编号: CNNVD-2026-36870561</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36870561&lt;/p&gt;&lt;pre&gt;Tenable Nessus 软件供应链问题漏洞
 危害等级: 超危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:17
-CNNVD编号: CNNVD-2026-76887347&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-60320825 - Afterlogic WebMail Lite 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60320825</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60320825</guid><description>Afterlogic WebMail Lite 跨站脚本漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 11:10:45
+CNNVD编号: CNNVD-2026-36870561&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-42203649 - FFmpeg 异常处理不当漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42203649</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42203649</guid><description>FFmpeg 异常处理不当漏洞
 危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:16
-CNNVD编号: CNNVD-2026-60320825</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60320825&lt;/p&gt;&lt;pre&gt;Afterlogic WebMail Lite 跨站脚本漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:38
+CNNVD编号: CNNVD-2026-42203649</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42203649&lt;/p&gt;&lt;pre&gt;FFmpeg 异常处理不当漏洞
 危害等级: 中危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:16
-CNNVD编号: CNNVD-2026-60320825&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-26187254 - Eclipse Grizzly 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26187254</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26187254</guid><description>Eclipse Grizzly 信息泄露漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:38
+CNNVD编号: CNNVD-2026-42203649&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75291894 - FFmpeg 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75291894</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75291894</guid><description>FFmpeg 资源管理错误漏洞
+危害等级: 中危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:30
+CNNVD编号: CNNVD-2026-75291894</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75291894&lt;/p&gt;&lt;pre&gt;FFmpeg 资源管理错误漏洞
+危害等级: 中危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:30
+CNNVD编号: CNNVD-2026-75291894&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-52844047 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52844047</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52844047</guid><description>FFmpeg 缓冲区错误漏洞
+危害等级: 中危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:27
+CNNVD编号: CNNVD-2026-52844047</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52844047&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
+危害等级: 中危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:27
+CNNVD编号: CNNVD-2026-52844047&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-58122603 - Apache Traffic Server 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-58122603</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-58122603</guid><description>Apache Traffic Server 资源管理错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:16
-CNNVD编号: CNNVD-2026-26187254</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26187254&lt;/p&gt;&lt;pre&gt;Eclipse Grizzly 信息泄露漏洞
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:14
+CNNVD编号: CNNVD-2026-58122603</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-58122603&lt;/p&gt;&lt;pre&gt;Apache Traffic Server 资源管理错误漏洞
 危害等级: 高危
-发布时间：2026-12-17 | 更新时间: 2026-12-17 16:55:16
-CNNVD编号: CNNVD-2026-26187254&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:14
+CNNVD编号: CNNVD-2026-58122603&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-31286523 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31286523</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31286523</guid><description>FFmpeg 缓冲区错误漏洞
+危害等级: 低危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:13
+CNNVD编号: CNNVD-2026-31286523</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-31286523&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
+危害等级: 低危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:13
+CNNVD编号: CNNVD-2026-31286523&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-86248345 - Apache Traffic Server 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86248345</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86248345</guid><description>Apache Traffic Server 缓冲区错误漏洞
+危害等级: 超危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:12
+CNNVD编号: CNNVD-2026-86248345</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86248345&lt;/p&gt;&lt;pre&gt;Apache Traffic Server 缓冲区错误漏洞
+危害等级: 超危
+发布时间：2026-12-18 | 更新时间: 2026-12-18 10:55:12
+CNNVD编号: CNNVD-2026-86248345&lt;/pre&gt;</content:encoded></item></channel></rss>
