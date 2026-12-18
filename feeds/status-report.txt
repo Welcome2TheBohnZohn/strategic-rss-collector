@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-18 05:41:50 UTC
+Generated: 2026-12-18 13:07:04 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -11,7 +11,7 @@ FAILED = Source could not be retrieved
   Start URL: https://www.mod.gov.cn/
   Resolved URL: http://www.mod.gov.cn/
   HTTP: 200
-  Links discovered: 242
+  Links discovered: 243
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 530
+  Links discovered: 531
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -129,17 +129,17 @@ FAILED = Source could not be retrieved
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: https://www.sastind.gov.cn/ -> ConnectTimeout: HTTPSConnectionPool(host='www.sastind.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sastind.gov.cn', port=443) at 0x7f93649ca710>, 'Connection to www.sastind.gov.cn timed out. (connect timeout=12)'))
+  Error: https://www.sastind.gov.cn/ -> ConnectTimeout: HTTPSConnectionPool(host='www.sastind.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sastind.gov.cn', port=443) at 0x7f6d9d1b9450>, 'Connection to www.sastind.gov.cn timed out. (connect timeout=12)'))
 
 [OK] mid-ru-en - Russian Ministry of Foreign Affairs English - Official Telegram
   Source type: telegram
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 12
-  Items/articles with text: 12
-  Items/articles with dates: 12
-  RSS feed items: 12
+  Attempted items/articles: 9
+  Items/articles with text: 9
+  Items/articles with dates: 9
+  RSS feed items: 9
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
@@ -328,7 +328,7 @@ Call log:
   Start URL: https://journal.nudt.edu.cn/
   Resolved URL: http://journal.nudt.edu.cn/
   HTTP: 200
-  Links discovered: 1966
+  Links discovered: 1959
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -371,24 +371,24 @@ Call log:
   Max retries: 1
   Retry backoff: 1s
 
-[OK] cnnvd-cn - China National Vulnerability Database CNNVD
+[FETCHED/NO ITEMS] cnnvd-cn - China National Vulnerability Database CNNVD
   Source type: cnnvd
   Start URL: https://www.cnnvd.org.cn/frontend/loophole
   Resolved URL: https://www.cnnvd.org.cn/frontend/loophole
   HTTP: 200
-  Links discovered: 23
-  Candidate links/items: 10
-  Attempted items/articles: 10
-  Items/articles with text: 10
+  Links discovered: 11
+  Candidate links/items: 0
+  Attempted items/articles: 0
+  Items/articles with text: 0
   Items/articles with dates: 0
-  RSS feed items: 10
+  RSS feed items: 0
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
 
 SUMMARY
-Working: 19
-Fetched but no items: 0
+Working: 18
+Fetched but no items: 1
 Failed: 3
 Total sources: 22

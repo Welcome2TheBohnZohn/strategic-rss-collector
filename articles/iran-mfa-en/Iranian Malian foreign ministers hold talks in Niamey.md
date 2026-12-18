@@ -1,7 +1,0 @@
-# Iranian Malian foreign ministers hold talks in Niamey
-
-Published: 2026-12-14 00:00:00
-
-Source: https://en.mfa.gov.ir/portal/newsview/799369
-
-Seyed Abbas Araghchi, Minister of Foreign Affairs of the Islamic Republic of Iran, who has traveled to Niamey for an official visit to Niger and to attend the first meeting of diplomatic consultations between Iran and the Alliance of Sahel States, met and held talks with Abdoulaye Diop, Minister of Foreign Affairs and International Cooperation of the Republic of Mali, on Monday afternoon. During the meeting, the Foreign Ministers of Iran and Mali reviewed the state of bilateral relations and exchanged views on ways to strengthen and expand cooperation and implement the agreements and understandings concluded between the two countries. The Iranian Foreign Minister described strengthening relations with African countries as a principled priority for Iran and expressed confidence that the holding of the first meeting of diplomatic consultations between Iran and the three member states of the Alliance of Sahel States would further pave the way for expanding cooperation between Iran and Mali in all areas of mutual interest. Araghchi also described Tehran-Bamako cooperation within international organizations as valuable and stressed the importance of continuing and deepening this cooperation with a view to securing shared interests and preventing the escaation of unilateralist and destructive trends.
