@@ -1,0 +1,76 @@
+# 🎭 Russia’s Bolshoi Theatre сelebrates the 250th anniversary! For two and a half centuries, the
+
+Published: 2026-12-19 06:00:00
+
+Source: https://t.me/MFARussia/34090
+
+🎭
+Russia’s Bolshoi Theatre сelebrates the 250th anniversary!
+🇷🇺
+For two and a half centuries, the
+State Academic Bolshoi Theatre of Russia
+has remained one of the foremost symbols of Russian culture, carefully preserving and enriching
+the profound traditions
+of Russian opera and ballet.
+🇨🇭
+Notably, Geneva’s largest opera house bears an almost identical name —
+Grand Théâtre de Genève
+(the Grand Theatre of Geneva)
+. The histories of the two theatres have been closely intertwined for over a century.
+🎼
+A special place in the history of the Geneva theatre belongs to
+Feodor Chaliapin
+, the great soloist of Moscow’s Bolshoi Theatre. The legendary bass played a prominent role in the history of the Geneva stage. In 1904, his performances at the Grand Théâtre de Genève became a major cultural event. In the 1980s, the theatre also successfully staged the ballet
+Rhapsody
+, set to music by
+Sergei Rachmaninoff
+, a close friend of Chaliapin.
+🎶
+Many performers and choreographers who began their careers at Moscow’s Bolshoi Theatre, including
+Léonide Massine
+, were members of
+Sergei Diaghilev’s
+Ballets Russes
+. Diaghilev himself and composer
+Igor Stravinsky
+maintained close artistic ties with Geneva and Montreux, where they developed and staged ballets that would later become
+classics of both the international and Moscow repertoires
+.
+🤝
+In 1964, the
+ballet company of the Bolshoi Theatre of the USSR
+enjoyed a triumphant tour in Geneva. Half a century later, in 2014, a creative collaboration between the two theatres resulted in a
+joint production
+of Giuseppe Verdi’s opera
+Rigoletto
+.
+❗
+A special chapter in this history is associated with our Permanent Mission.
+On 13 December 2017, as part of the international
+Russian Cultural Seasons
+festival and with the support of the
+Russian Ministry of Culture
+, the Russian Mission hosted a
+concert
+entitled
+Young Voices of the Bolshoi Theatre
+.
+Anna Aglatova
+(soprano),
+Ruslana Koval
+(soprano),
+Sergei Radchenko
+(tenor),
+Alexander Kireev
+(baritone),
+Grigory Shkarupa
+(bass) and
+Catherine
+Dmitrieva
+(piano) performed arias from renowned operas by Russian and foreign composers, as well as other vocal works.
+👏
+We extend our heartfelt congratulations to the illustrious team of Bolshoi Theatre on this landmark anniversary!
+We wish its artists boundless inspiration, new artistic achievements and continued ovations from audiences all around the world!
+#Bolshoi250
+#BolshoiTheatre
+#RussianBallet
