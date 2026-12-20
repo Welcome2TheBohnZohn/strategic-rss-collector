@@ -1,0 +1,31 @@
+# 🎭 The Bolshoi Theatre in Canada (Part II) The Return in 2012 #BolshoiTheatre250 On May 15, 2012, the Bolshoi Ballet opened its North American tour in Toronto.
+
+Published: 2026-12-20 07:40:23
+
+Source: https://t.me/MFARussia/34120
+
+🎭
+The Bolshoi Theatre in Canada (Part II)
+The Return in 2012
+#BolshoiTheatre250
+🇷🇺
+On May 15, 2012, the Bolshoi Ballet opened its North American tour in Toronto.
+Canadian audiences had waited
+3️⃣
+3️⃣
+years to see the company return.
+Over the next twelve days, the dancers gave eleven performances in two cities — six of Tchaikovsky’s Swan Lake in Toronto and five of Minkus’s Don Quixote in Ottawa. Canadian musicians joined them in the orchestra pit in both cities.
+📍
+Toronto | Swan Lake, May 15–19
+The curtain rose at the Sony Centre for the Performing Arts, known today as Meridian Hall. For longtime Toronto balletgoers, the stage held a memory of its own.
+On opening night, Maria Alexandrova danced the contrasting roles of Odette and Odile, the White Swan and the Black Swan. Ruslan Skvortsov was Prince Siegfried and Vladislav Lantratov the Evil Genius. Over the course of the week, audiences also saw Ekaterina Krysanova and Artem Ovcharenko, and Anna Nikulina and Semyon Chudin, in the central roles.
+The orchestra brought together musicians from three Toronto ensembles. Under Bolshoi conductor Pavel Klinichev, players from the Toronto Symphony Orchestra and the orchestras of the Canadian Opera Company and the National Ballet of Canada performed Tchaikovsky’s score.
+📍
+Ottawa | Don Quixote, May 23–26
+At Southam Hall, the Bolshoi and the National Arts Centre Orchestra brought Cervantes’s Spain to the Canadian capital. Marius Petipa had created Don Quixote for the Bolshoi in 1869. Ottawa saw Alexei Fadeyechev’s staging, set to Ludwig Minkus’s score, with costumes based on designs dating to 1903. On opening night, Ekaterina Krysanova danced Kitri opposite Vyacheslav Lopatin as Basilio.
+🩰
+There was also a chance for Canadian dancers to learn from the visitors. On the final Saturday,
+the NAC programme offered advanced students and professional dancers a morning masterclass with Bolshoi coach Alexander Vetrov
+.
+©
+ИТАР-ТАСС

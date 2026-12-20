@@ -6,12 +6,10 @@ Include regex: 81\.cn/.+/(content|article|index).*|81\.cn/.*\d{6,}
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 531
+All links discovered: 530
 
 === MATCHED CANDIDATES ===
 
-http://www.81.cn/xx_207779/16506972.html
-  不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响
 http://www.81.cn/jw_208551/16504046.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.81.cn/jw_208551/16503209.html
@@ -20,38 +18,38 @@ http://www.81.cn/lj_208555/16505353.html
   奋楫之“陆” 砺刃锋芒！12月12日，云观中国航展系列直播陆军场，等你来！
 http://www.81.cn/rw_208598/16506738.html
   最美新时代革命军人风采｜军事科学院国防科技创新研究院研究员常超：滚烫的心
-http://www.81.cn/yw_208727/16506994.html
-  述评丨聚合力　稳预期　谋共赢——从迈阿密之行看中国元首外交的格局与担当
 http://www.81.cn/yw_208727/16506929.html
   “贯彻落实好全面从严治党的根本性任务”系列谈丨用好锤炼党性的“大熔炉”
 http://www.81.cn/tp_207717/16506276.html
   第十六届中国航展现场 空军八一飞行表演队拉出6道白烟缅怀英烈告慰先辈
+http://www.81.cn/xx_207779/16507039.html
+  中国大市场 潜力如何变势能——学习领会中央经济工作会议精神述评之一
 http://www.81.cn/wj_208567/jdt_208568/16506849.html
   “扎根林”见证一代代官兵扎根祖国“北极”冻土，立起一座座不倒的岗哨
 http://www.81.cn/bg_208596/16506851.html
   “扎根林”见证一代代官兵扎根祖国“北极”冻土，立起一座座不倒的岗哨
 http://www.81.cn/lq_208565/jdt_208566/16495601.html
   高效应急保障服务备战打仗——郑州联勤保障中心采购战线求实为战纪实
-http://www.81.cn/yw_208727/16506710.html
-  中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
-http://www.81.cn/ss_208539/16506896.html
-  商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税
 http://www.81.cn/js_208592/16506831.html
   星火信物·征途回响丨从传家宝到红色文物，一把铜勺里的铁律与温情
-http://www.81.cn/yw_208727/16506786.html
-  国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会
+http://www.81.cn/xx_207779/16507009.html
+  学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”
+http://www.81.cn/ss_208539/16507020.html
+  撕下“专守防卫”伪装 加快“再军事化”进程 日本再开历史倒车
 http://www.81.cn/kj_208559/16505055.html
   预约！向蓝天报到——空军专场，12月11日8:30不见不散！
 http://www.81.cn/dy_208579/16506993.html
   新疆军区某团组织人员走进新疆乌什县库木布隆村，开展常态化巡诊
-http://www.81.cn/ss_208539/16506903.html
-  综述｜日本新版“安保三文件”引发国际社会坚决反对和强烈抗议
+http://www.81.cn/xx_207779/16507043.html
+  【讲习所·中国与世界】习近平:推动经济持续向新向优向好发展
 http://www.81.cn/jw_208551/16503817.html
   中央军委政治工作部通知要求做好2027年度党报党刊订阅工作
 http://www.81.cn/zq_208553/16506145.html
   西部战区搭建无人运输保障体系,雪域高原架起"空中补给走廊"
 http://www.81.cn/nb_208573/16474930.html
   不做解说词"复读机"而是时空"链接者"，她找到属于自己的光
+http://www.81.cn/jw_208551/16507025.html
+  中央军委主席习近平签署命令 发布《中外联合军事训练条例》
 http://www.81.cn/hjj_208561/16501425.html
   不为"留痕"多跑腿，火箭军某部推进文电"瘦身"为基层减负
 http://www.81.cn/lq_208565/16506260.html
@@ -64,10 +62,10 @@ http://www.81.cn/nb_208573/16476253.html
   联勤保障部队941医院重症医学科主任张瑛：人民军医为人民
 http://www.81.cn/wh_208575/16502703.html
   我赴阿卜耶伊维和直升机分队120名官兵被授予和平荣誉勋章
-http://www.81.cn/jy_208587/16502230.html
-  腹痛2个月，取出50余条活虫！消失20年的病竟藏在胆管里
 http://www.81.cn/lb_208583/jdt_208584/16505232.html
   2万余张照片!老兵伉俪记录各界对南京大屠杀遇难同胞的悼念
+http://www.81.cn/xx_207779/16507041.html
+  热解读 | G20谋发展：中国方案回应全球南方共同关切
 http://www.81.cn/lj_208555/16505197.html
   不刻意塑造“完美典型”，允许登台者原汁原味分享成长感悟
 http://www.81.cn/hj_208557/16505093.html
@@ -92,6 +90,8 @@ http://www.81.cn/js_208585/jdt_208586/16469323.html
   随军家属安置工作持续提质增效，一系列务实举措为军属解忧
 http://www.81.cn/yw_208727/16506935.html
   全军部队紧盯备战打仗需求开展高级军士（警士）选晋工作
+http://www.81.cn/ss_208539/16506903.html
+  日本新版“安保三文件”引发国际社会坚决反对和强烈抗议
 http://www.81.cn/bz_208549/16506665.html
   西部战区空军某雷达站与友邻部队完善常态化对抗训练机制
 http://www.81.cn/jw_208551/jdt_208552/16503818.html
@@ -106,10 +106,10 @@ http://www.81.cn/kj_208559/16505183.html
   聚焦第十六届中国航展丨空军试飞员群体代表亮相中国航展
 http://www.81.cn/hjj_208561/jdt_208562/16505189.html
   这次演练，导弹成功“点火”之后才是真正考验的开始……
+http://www.81.cn/wj_208567/16507004.html
+  潜绩同样是实绩，把“地平线之下”的功劳挖出来、晒出来
 http://www.81.cn/wj_208567/16506870.html
   从一首战歌入手，让官兵实现从“会唱”到“会做”的转变
-http://www.81.cn/jx_208569/16506860.html
-  赛场上的每一次突破，都将变成学员们备战卫勤战位的底气
 
 === ALL DISCOVERED LINKS ===
 
@@ -248,28 +248,26 @@ http://www.81.cn/zt/2026nzt/czsl90zn/index.html
 http://www.81.cn/zt/2026nzt/2026sjhlwdhwzfh/index.html
 https://www.xuexi.cn/
 http://www.81.cn/xxqj_207719/index.html
-http://www.81.cn/jwtt/16506709.html
-  中央军委主席习近平签署命令 发布《军队卫生条例》
-http://www.81.cn/yw_208727/16506700.html
-  《中外联合军事训练条例》
-http://www.81.cn/yw_208727/16506710.html
-  中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
-http://www.81.cn/yw_208727/16506784.html
-  习近平主席出席二十国集团领导人迈阿密峰会纪实
+http://www.81.cn/jwtt/16507023.html
+  全军开展树立和践行正确政绩观学习教育取得明显成效
 http://www.81.cn/yw_208727/16506910.html
   大国元首外交，跨山越海再谱新篇
-http://www.81.cn/yw_208727/16506786.html
-  国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会
+http://www.81.cn/yw_208727/16506784.html
+  习近平主席出席二十国集团领导人迈阿密峰会纪实
 http://www.81.cn/yw_208727/16506994.html
-  述评丨聚合力　稳预期　谋共赢——从迈阿密之行看中国元首外交的格局与担当
-http://www.81.cn/yw_208727/16506934.html
-  全军开展树立和践行正确政绩观学习教育取得明显成效
-http://www.81.cn/yw_208727/16506938.html
-  八一锐评丨年终总结报告贵在实
+  从迈阿密之行看中国元首外交的格局与担当
+http://www.81.cn/yw_208727/16507028.html
+  一个负责任大国自信站在世界舞台中央
 http://www.81.cn/yw_208727/16506935.html
   全军部队紧盯备战打仗需求开展高级军士（警士）选晋工作
+http://www.81.cn/yw_208727/16507013.html
+  人民日报整版聚焦：二〇二六，人民军队的铿锵足迹
+http://www.81.cn/yw_208727/16506938.html
+  八一锐评丨年终总结报告贵在实
 http://www.81.cn/yw_208727/16506929.html
   “贯彻落实好全面从严治党的根本性任务”系列谈丨用好锤炼党性的“大熔炉”
+http://www.81.cn/yw_208727/16507022.html
+  中国第25批赴黎维和部队全部部署到位
 http://www.81.cn/yw_208727/16506921.html
   火箭军某旅组建专业蓝军分队助推战斗力升级
 http://www.81.cn/yw_208727/16506925.html
@@ -290,6 +288,8 @@ http://www.81.cn/yw_208727/16506952.html
   空军某基地帮扶福建省武平县湘洋村，客家山村展新颜
 http://www.81.cn/yw_208727/16506953.html
   辽宁省沈阳市铁西区健全拥军门店管理机制
+http://www.81.cn/syjdt/16507029.html
+  92年前中革军委原始档案，多处红笔涂改，暗示了什么秘密？
 http://www.81.cn/syjdt/16506940.html
   砺剑深蓝 逐浪争锋——海军某支队甘孜舰海上训练影像
 http://www.81.cn/syjdt/16506881.html
@@ -302,22 +302,20 @@ http://www.81.cn/syjdt/16506776.html
   回望2026·奋斗强军这一年丨我军体系练兵驶入“合成赋能”快车道
 http://www.81.cn/syjdt/16506730.html
   【双语网评】讲一下｜台胞看航展:这是咱中国人共同的荣耀！
-http://www.81.cn/syjdt/16506768.html
-  琼崖纵队解放海南岛战役烈士纪念碑落成
-http://www.81.cn/xx_207779/16506973.html
-  习言道｜80秒回顾习近平美国之行重要时刻
-http://www.81.cn/xx_207779/16506972.html
-  不断推动农业农村现代化迈出坚实步伐——习近平总书记对做好“三农”工作作出的重要指示引发热烈反响
-http://www.81.cn/xx_207779/16506971.html
-  一个负责任大国自信站在世界舞台中央
-http://www.81.cn/xx_207779/16506904.html
-  瞭望·治国理政纪事丨深入推进兴边富民行动
-http://www.81.cn/xx_207779/16506900.html
-  习言道｜G20峰会期间唯一一场双边晚宴意味深远
-http://www.81.cn/xx_207779/16506895.html
-  学习快评丨交出重农爱农强农优异答卷
-http://www.81.cn/xx_207779/16506901.html
-  直面世界经济增长之困 习近平主席开出中国良方
+http://www.81.cn/xx_207779/16507041.html
+  热解读 | G20谋发展：中国方案回应全球南方共同关切
+http://www.81.cn/xx_207779/16507042.html
+  近镜头｜共商全球治理 共谋发展合作
+http://www.81.cn/xx_207779/16507043.html
+  【讲习所·中国与世界】习近平:推动经济持续向新向优向好发展
+http://www.81.cn/xx_207779/16507039.html
+  中国大市场 潜力如何变势能——学习领会中央经济工作会议精神述评之一
+http://www.81.cn/xx_207779/16507021.html
+  对中国经济发展的信心从何而来
+http://www.81.cn/xx_207779/16507009.html
+  学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”
+http://www.81.cn/xx_207779/16507008.html
+  人民领袖｜这首老歌，习近平为何常听常新
 http://tv.81.cn/jbmtd_211970/16506965.html
 https://weibo.com/jfjb
 http://www.81.cn/byds_206407/byds_206410/16504771.html
@@ -354,32 +352,32 @@ http://www.81.cn/fyr/16506090.html
   热点集萃丨2026年12月中旬国防部例行新闻发布
 http://www.81.cn/fyr/16505842.html
   外交部：中国将继续携手各国彼此成就、共同繁荣
-http://www.81.cn/ss_208539/16506977.html
-  澳门举行升旗仪式等活动庆祝回归祖国27周年
+http://www.81.cn/ss_208539/16507038.html
+  从波士顿到鼓浪屿：巨型管风琴奏响中美文化和声
+http://www.81.cn/ss_208539/16507037.html
+  李小孩“回家”：珍贵文物展现北朝至隋时代图景
+http://www.81.cn/ss_208539/16507033.html
+  澳门举行升旗仪式和酒会庆祝回归祖国27周年
+http://www.81.cn/ss_208539/16507015.html
+  连续10年超1300亿斤，解码“中原粮仓”丰收密码
+http://www.81.cn/ss_208539/16507014.html
+  世遗焕彩 一园千面——颐和园保护性修缮续文脉
+http://www.81.cn/ss_208539/16507020.html
+  撕下“专守防卫”伪装 加快“再军事化”进程 日本再开历史倒车
+http://www.81.cn/ss_208539/16507019.html
+  闻寒而动 多地协同保畅保供护民生
 http://www.81.cn/ss_208539/16506950.html
   日本各界持续发声批评新版“安保三文件”
 http://www.81.cn/ss_208539/16506909.html
   日本多地民众集会反对政府借新版“安保三文件”扩军
 http://www.81.cn/ss_208539/16506903.html
-  综述｜日本新版“安保三文件”引发国际社会坚决反对和强烈抗议
+  日本新版“安保三文件”引发国际社会坚决反对和强烈抗议
 http://www.81.cn/ss_208539/16506898.html
   国产大飞机C919新开上海至澳门航线
-http://www.81.cn/ss_208539/16506897.html
-  国际观察丨预算案涉险“过关” 法国财政困局难解
-http://www.81.cn/ss_208539/16506896.html
-  商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税
-http://www.81.cn/ss_208539/16506894.html
-  日本新“安保三文件”暴露“再军事化”野心
-http://www.81.cn/ss_208539/16506892.html
-  解读中央经济工作会议：创新实干谋长远
-http://www.81.cn/ss_208539/16506893.html
-  “三农”发展新图景丨产业向“新”富农家
-http://www.81.cn/ss_208539/16506890.html
-  寒冬里的健身暖流——全民健身服务保障观察
 http://www.81.cn/zt/2023nzt/xxgcxjpxsdzgtsshzysxztjy/index.html
 http://www.81.cn/zt/2023nzt/flsxjjbnmbjkjcsjyljd/index.html
-http://www.81.cn/bz_208549/jdt_208550/16506978.html
-  陆军某旅组织实弹射击训练
+http://www.81.cn/bz_208549/jdt_208550/16506999.html
+  逐浪争锋！海军某支队甘孜舰开展海上训练
 http://www.81.cn/bz_208549/16506976.html
   空军某部推动体系组网向末端延伸
 http://www.81.cn/bz_208549/16506969.html
@@ -392,16 +390,16 @@ http://www.81.cn/bz_208549/16506614.html
   我军体系练兵驶入“合成赋能”快车道
 http://www.81.cn/jw_208551/jdt_208552/16503818.html
   中央军委印发《关于加强和改进选人用人工作的若干措施》
+http://www.81.cn/jw_208551/16507024.html
+  中央军委主席习近平签署命令 发布《军队卫生条例》
+http://www.81.cn/jw_208551/16507025.html
+  中央军委主席习近平签署命令 发布《中外联合军事训练条例》
 http://www.81.cn/jw_208551/16504046.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.81.cn/jw_208551/16503817.html
   中央军委政治工作部通知要求做好2027年度党报党刊订阅工作
 http://www.81.cn/jw_208551/16503209.html
   全军学习贯彻党的二十届五中全会精神宣讲首场报告会举行 张升民会见宣讲团成员
-http://www.81.cn/jw_208551/16498086.html
-  张升民会见俄罗斯国防部长
-http://www.81.cn/jw_208551/16497151.html
-  张升民同志简历
 http://www.81.cn/zq_208553/jdt_208554/16503086.html
   老连长“回家”，满眼新变化
 http://www.81.cn/zq_208553/16506606.html
@@ -432,36 +430,36 @@ http://www.81.cn/lj_208555/16504679.html
   上重型装备！反恐战斗还能这么打？
 http://www.81.cn/lj_208555/16503300.html
   以一名士兵命名的标准，背后有着怎样的故事？
-http://www.81.cn/hj_208557/jdt_208558/16506982.html
-  海军某支队开展海上多科目训练
+http://www.81.cn/hj_208557/jdt_208558/16506998.html
+  逐浪争锋！海军某支队甘孜舰开展海上训练
 http://www.81.cn/hj_208557/16506684.html
   监测兵：透过冰冷的数字，捕捉战舰最细微的“情绪变化”
 http://www.81.cn/hj_208557/16506258.html
   海军某部联合驻地高校推出“军人荣誉读者证”
 http://www.81.cn/hj_208557/16505729.html
   南部战区海军某总站：从严管党治党 筑牢胜战根基
+http://www.81.cn/hj_208557/jdt_208558/16506982.html
+  海军某支队开展海上多科目训练
 http://www.81.cn/hj_208557/jdt_208558/16506960.html
   海军某支队组织海上训练
-http://www.81.cn/hj_208557/jdt_208558/16506837.html
-  北部战区海军某大队开展多科目训练
 http://www.81.cn/hj_208557/16505230.html
   军营观察丨飞行保障迎来“智能+”
 http://www.81.cn/hj_208557/16505093.html
   旧车场化身训练场，海军某部通过挖潜降耗践行勤俭建军要求
 http://www.81.cn/hj_208557/16504814.html
   波峰浪谷练体能
-http://www.81.cn/kj_208559/jdt_208560/16504785.html
-  航展视觉丨第十六届中国航展飞行表演现场高清大图纯享！
+http://www.81.cn/kj_208559/jdt_208560/16506997.html
+  空军某部“常胜模范连”传承红色基因掠影
 http://www.81.cn/kj_208559/16506991.html
   空军某基地帮扶福建省武平县湘洋村，客家山村展新颜
 http://www.81.cn/kj_208559/16506975.html
   空军某部推动体系组网向末端延伸
 http://www.81.cn/kj_208559/16506863.html
   军营观察丨“指挥员训练月”改变了什么
+http://www.81.cn/kj_208559/jdt_208560/16504785.html
+  航展视觉丨第十六届中国航展飞行表演现场高清大图纯享！
 http://www.81.cn/kj_208559/jdt_208560/16503061.html
   空军八一飞行表演队飞抵广东珠海 将亮相中国航展
-http://www.81.cn/kj_208559/jdt_208560/16502857.html
-  空军某部组织飞行训练
 http://www.81.cn/kj_208559/16505183.html
   聚焦第十六届中国航展丨空军试飞员群体代表亮相中国航展
 http://www.81.cn/kj_208559/16505055.html
@@ -508,20 +506,20 @@ http://www.81.cn/wj_208567/jdt_208568/16506987.html
   武警贵州总队黔南支队扎实开展战术演练
 http://www.81.cn/wj_208567/16506852.html
   一张选票见规矩,看武警广西总队某支队如何依法规范评功评奖
+http://www.81.cn/wj_208567/16507004.html
+  潜绩同样是实绩，把“地平线之下”的功劳挖出来、晒出来
 http://www.81.cn/wj_208567/16506870.html
   从一首战歌入手，让官兵实现从“会唱”到“会做”的转变
-http://www.81.cn/wj_208567/16506303.html
-  “把他救出来，其他的真的没有想过！”
 http://www.81.cn/wj_208567/jdt_208568/16506861.html
   武警安徽总队合肥支队举行群众性练兵比武
 http://www.81.cn/wj_208567/jdt_208568/16506849.html
   “扎根林”见证一代代官兵扎根祖国“北极”冻土，立起一座座不倒的岗哨
+http://www.81.cn/wj_208567/16506303.html
+  “把他救出来，其他的真的没有想过！”
 http://www.81.cn/wj_208567/16506262.html
   齐心协力、团结一致，这个中队用心用情关怀每一名士兵
 http://www.81.cn/wj_208567/16506130.html
   特写：一名年轻战士的淬火初征
-http://www.81.cn/wj_208567/16505737.html
-  改进机关工作作风为基层减负，公差派遣有了“硬杠杠”
 http://www.81.cn/jx_208569/jdt_208570/16505190.html
   从人工跑腿到云端监控，飞行保障迎来“智能+”
 http://www.81.cn/jx_208569/jdt_208570/16503089.html
@@ -564,10 +562,10 @@ http://www.81.cn/bg_208596/16506845.html
   一本磨破的小本子，连着这支连队每名官兵的心
 http://www.81.cn/bg_208596/16506800.html
   “流动银行”开进雪山哨卡，上门服务安心更暖心
+http://www.81.cn/bg_208596/16507003.html
+  有些事其实并不复杂，只要真正动手去做
 http://www.81.cn/bg_208596/16504271.html
   新疆军区某边防连组织官兵在高寒雪域开展刺杀训练
-http://www.81.cn/bg_208596/16501231.html
-  军嫂的执着：守望着爱人的守望
 http://www.81.cn/zt/2022nzt/lbqdzgjr/index.html
 http://www.81.cn/zt/2023nzt/jzpgzs_244884/index.html
 http://www.81.cn/ll_208543/jdt_208544/16501637.html
@@ -793,6 +791,8 @@ http://www.81.cn/wj_208604/16499474.html
   德国六代机合作艰难求破局
 http://www.81.cn/jy_208587/jdt_208588/16498980.html
   医点通丨天冷痛风易发作！这份痛风防治指南请查收
+http://www.81.cn/jy_208587/16507031.html
+  医点通丨冬训护肤有妙招 呵护肌肤保战力
 http://www.81.cn/jy_208587/16506756.html
   怕冷就喝羊肉汤？冬季养生关键不在“猛补”而在“辨体”
 http://www.81.cn/jy_208587/16506082.html
@@ -801,8 +801,6 @@ http://www.81.cn/jy_208587/16502694.html
   空军特色医学中心连续16年帮扶西藏两所县人民医院
 http://www.81.cn/jy_208587/16502584.html
   海军军医大学组织院士专家深入海防一线为官兵巡诊
-http://www.81.cn/jy_208587/16502230.html
-  腹痛2个月，取出50余条活虫！消失20年的病竟藏在胆管里
 http://www.81.cn/lb_208583/jdt_208584/16505232.html
   2万余张照片!老兵伉俪记录各界对南京大屠杀遇难同胞的悼念
 http://www.81.cn/lb_208583/16506760.html
@@ -827,10 +825,12 @@ http://www.81.cn/js_208585/16497333.html
   这一封家书、一个拥抱，是母亲生命里永恒的温情
 http://www.81.cn/js_208585/16497332.html
   父亲的荣耀
-http://eng.chinamil.com.cn/2025xb/H_251454/F_251457/16506763.html
-  Military vehicles maneuver through thick smoke
+http://eng.chinamil.com.cn/2025xb/H_251454/F_251457/16506885.html
+  ZTQ-15 light tank engages targets downrange
 http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16506739.html
   Xi signs order to promulgate regulations on Chinese-foreign joint military training
+http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507010.html
+  Flag-raising ceremony marking 27th anniv. of Macao's return to motherland held in Macao
 http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16506741.html
   China says Japan must fulfill its nuclear nonproliferation obligations
 http://eng.chinamil.com.cn/2025xb/V_251452/16506363.html
@@ -839,16 +839,14 @@ http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16506118.html
   China to hold SCO Senior-level Military Officers Seminar: Defense Spokesperson
 http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16506080.html
   Japan's right-wing forces frenzied and reckless in pushing for "Neo-militarism": Defense Spokesperson
-http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16505898.html
-  China issues outline on national defense education
+http://eng.chinamil.com.cn/2025xb/B/16506883.html
+  ZTQ-15 light tank engages targets downrange
 http://eng.chinamil.com.cn/2025xb/B/16506502.html
   Attack helicopters in flight
 http://eng.chinamil.com.cn/2025xb/B/16506328.html
   Soldiers provide food for quake-affected residents
 http://eng.chinamil.com.cn/2025xb/B/16505854.html
   ADMM-Plus "Aman Damai Shared Future 2026" Peacekeeping Exercise Concludes
-http://eng.chinamil.com.cn/2025xb/B/16505305.html
-  OUTPOST | The Devil Still Dances: "Blame China" Syndrome — Exposing the Twisted Psychology behind Japan's Victim Complex
 http://www.people.com.cn/
   人民网
 http://www.xinhuanet.com/
@@ -965,13 +963,13 @@ http://www.81.cn/zt/sytj/_attachment/2026/10/19/16494533_9bc3fdb4a357f1e7abb7306
 http://www.81.cn/zt/sytj/_attachment/2026/10/30/16497066_08ecda65b8fd5337e2425df60606c8b9.jpg
 http://www.81.cn/wzsy/Banner_207703/ztyc/_attachment/2020/03/03/9757973_0800279e7f7f1fc839f401.jpg
 http://www.81.cn/template/tenant207/t1774/img/xxqj.jpg
+http://www.81.cn/syjdt/_attachment/2026/12/20/16507029_61db33f70b5ff058eedd4f963ccaf8a2.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/20/16506940_7c695a9182b457d7225d437f71a9a20b.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/19/16506881_35444ac2b25373b3398eb0572809a2f1.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/19/16506846_a3968abb311ab1df936826932d5e3492.png
 http://www.81.cn/syjdt/_attachment/2026/12/18/16506781_6b552f09092c4f8eed378725912e026c.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/18/16506776_af4faeba80c0f3cc7d75be325a5d519e.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/18/16506730_81f1272d09ea44674a0259c8312138b8.png
-http://www.81.cn/syjdt/_attachment/2026/12/18/16506768_417c9db57304132740a2f31de58ca998.jpg
 http://www.81.cn/template/tenant207/t1774/img/brief.jpg
 http://www.plapic.com.cn/jfjhb/wqhg/_attachment/2026/12/01/16503063_0ce9662d23ad73c4355804b641099be5.jpg
 http://www.81.cn/template/tenant207/t1774/img/gfb.jpg
@@ -986,18 +984,18 @@ http://www.81.cn/template/tenant207/t1774/img/jfjb-weibo1.jpg
 http://www.81.cn/byds_206407/byds_206410/_attachment/2026/12/09/16504771_ef79fa938c4511c5523681d739b67183.png
 http://www.81.cn/wzsy/Banner_207703/ljy/_attachment/2023/04/14/16217016_2535c332a2450a31c2e8310a2331320d.png
 http://www.81.cn/wzsy/Banner_207703/ljy/_attachment/2023/08/31/16217015_5171ca201142e820b17b49869c704001.jpg
-http://www.81.cn/bz_208549/jdt_208550/_attachment/2026/12/20/16506978_3d0795e64ec250b7b62df1a2528e8e5b.jpg
+http://www.81.cn/bz_208549/jdt_208550/_attachment/2026/12/20/16506999_0ad7f2aed2925895677be94593f5fb74.jpg
 http://www.81.cn/jw_208551/jdt_208552/_attachment/2026/12/04/16503818_b09830a201432053d12fbd07370f47d2.jpg
 http://www.81.cn/zq_208553/jdt_208554/_attachment/2026/12/01/16503086_cc22cc32ea5249ec742becc776fe653f.jpg
 http://www.81.cn/lj_208555/jdt_208556/_attachment/2026/12/14/16505762_1b067f9b84376c49f96707c78ca2fde2.jpg
 http://www.81.cn/lj_208555/jdt_208556/_attachment/2026/12/10/16505203_54efdb17d7e377fdc052a76dc5832743.jpg
 http://www.81.cn/lj_208555/jdt_208556/_attachment/2026/12/11/16505191_5f16ad9af8782a0d90c5804c01fcb31e.jpg
+http://www.81.cn/hj_208557/jdt_208558/_attachment/2026/12/20/16506998_b2a0d3501277b01b5286d180df61a131.jpg
 http://www.81.cn/hj_208557/jdt_208558/_attachment/2026/12/20/16506982_1fe80accb9e9cbdfcc23d97ce9e6696f.jpg
 http://www.81.cn/hj_208557/jdt_208558/_attachment/2026/12/20/16506960_78c373b76d867121e86c2e815bf8fe0f.jpg
-http://www.81.cn/hj_208557/jdt_208558/_attachment/2026/12/19/16506837_7adc4964936520f1c08b329da2eab5c8.jpg
+http://www.81.cn/kj_208559/jdt_208560/_attachment/2026/12/20/16506997_cfc71e2115e5a509797a3bfb09095265.jpg
 http://www.81.cn/kj_208559/jdt_208560/_attachment/2026/12/09/16504785_3471c668e9d12cbc3e92a8c0762cb855.jpg
 http://www.81.cn/kj_208559/jdt_208560/_attachment/2026/12/01/16503061_3318a051056f343b3a6a79a679463206.jpg
-http://www.81.cn/kj_208559/jdt_208560/_attachment/2026/11/29/16502857_68113bb6ec67424ddc5562f56f4ae771.jpg
 http://www.81.cn/hjj_208561/jdt_208562/_attachment/2026/12/20/16506968_3ff7351342306d10153ea13e9ec6a426.jpg
 http://www.81.cn/hjj_208561/jdt_208562/_attachment/2026/12/18/16506705_62e5ee81a0a9c3421c5ad183380905b0.jpg
 http://www.81.cn/hjj_208561/jdt_208562/_attachment/2026/12/11/16505189_23b5c8e2952ff86a3e955881db3e387f.jpg
@@ -1039,7 +1037,7 @@ http://www.81.cn/wj_208604/jdt_208605/_attachment/2026/07/10/16472973_7b13b521e9
 http://www.81.cn/jy_208587/jdt_208588/_attachment/2026/11/10/16498980_c28f55f56a3db382fa81f8e1f847a00b.jpg
 http://www.81.cn/lb_208583/jdt_208584/_attachment/2026/12/11/16505232_118a4377199922d161b02c506f61797e.jpg
 http://www.81.cn/js_208585/jdt_208586/_attachment/2026/05/26/16469323_1259bdded6780f0acacbf574df89b3e3.jpg
-http://www.81.cn/ChinaMilitary/tjtw/_attachment/2026/12/18/16506877_29bb843f716ca58a8601efdab81b6c69.jpg
+http://www.81.cn/ChinaMilitary/tjtw/_attachment/2026/12/20/16507012_bdcfb9390279f2a9fff3aa9458b82655.jpg
 http://mail.chinamil.com.cn/
 http://www.81.cn/template/tenant207/t829/css/footer.css
 http://www.81.cn/template/tenant207/t1774/js/javascript.js?v=3.0.3
