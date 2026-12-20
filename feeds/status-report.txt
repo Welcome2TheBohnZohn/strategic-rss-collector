@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-19 21:34:50 UTC
+Generated: 2026-12-20 05:20:44 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -295,12 +295,12 @@ Call log:
   Start URL: http://www.81.cn/szb_223187/gfbszblb/index.html
   Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=01
   HTTP: 200
-  Links discovered: 282
-  Candidate links/items: 15
-  Attempted items/articles: 12
-  Items/articles with text: 12
-  Items/articles with dates: 12
-  RSS feed items: 12
+  Links discovered: 262
+  Candidate links/items: 11
+  Attempted items/articles: 11
+  Items/articles with text: 11
+  Items/articles with dates: 11
+  RSS feed items: 11
   SSL verification: ON
   Request timeout: 30s
   Max retries: 4

@@ -1,10 +1,11 @@
-# ▪️ #InMemoryOfDiplomats 10 years ago, on December 19, 2016 , a terrorist attack in Ankara tragically cut short the life of an outstanding Russian diplomat, Ambassador Extraordinary
+# ▪️ #InMemoryOfDiplomats #InMemoriam 10 years ago, on December 19, 2016 , a terrorist attack in Ankara tragically cut short the life of an outstanding Russian diplomat, Ambassador E
 
 Published: 2026-12-19 17:05:47
 
 Source: https://t.me/MFARussia/34112
 
 #InMemoryOfDiplomats
+#InMemoriam
 ▪️
 10 years ago, on December 19, 2016
 , a terrorist attack in Ankara tragically cut short the life of an outstanding Russian diplomat, Ambassador Extraordinary and Plenipotentiary of the Russian Federation to the Republic of Turkiye, Hero of Russia
