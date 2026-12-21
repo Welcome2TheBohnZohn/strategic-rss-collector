@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Mon, 21 Dec 2026 06:00:27 +0000</lastBuildDate><item><title>CNNVD-2026-19582457 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-19582457</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-19582457</guid><description>FFmpeg 缓冲区错误漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Mon, 21 Dec 2026 15:51:09 +0000</lastBuildDate><item><title>CNNVD-2026-25743916 - IBM Netezza Appliance CallHome 加密问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916</guid><description>IBM Netezza Appliance CallHome 加密问题漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:50
-CNNVD编号: CNNVD-2026-19582457</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-19582457&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:41
+CNNVD编号: CNNVD-2026-25743916</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916&lt;/p&gt;&lt;pre&gt;IBM Netezza Appliance CallHome 加密问题漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:50
-CNNVD编号: CNNVD-2026-19582457&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-91085836 - Apache SpamAssassin 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91085836</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91085836</guid><description>Apache SpamAssassin 资源管理错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:41
+CNNVD编号: CNNVD-2026-25743916&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18108955 - La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955</guid><description>La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞
+危害等级: 中危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:19
+CNNVD编号: CNNVD-2026-18108955</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955&lt;/p&gt;&lt;pre&gt;La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞
+危害等级: 中危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:19
+CNNVD编号: CNNVD-2026-18108955&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75852499 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499</guid><description>PHP 资源管理错误漏洞
 危害等级: 超危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:47
-CNNVD编号: CNNVD-2026-91085836</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91085836&lt;/p&gt;&lt;pre&gt;Apache SpamAssassin 资源管理错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:13
+CNNVD编号: CNNVD-2026-75852499</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
 危害等级: 超危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:47
-CNNVD编号: CNNVD-2026-91085836&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-11254283 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-11254283</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-11254283</guid><description>FFmpeg 缓冲区错误漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:46
-CNNVD编号: CNNVD-2026-11254283</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-11254283&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:46
-CNNVD编号: CNNVD-2026-11254283&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-36979535 - Wikimedia MediaWiki - SecurePoll Extension 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36979535</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36979535</guid><description>Wikimedia MediaWiki - SecurePoll Extension 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:41
-CNNVD编号: CNNVD-2026-36979535</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36979535&lt;/p&gt;&lt;pre&gt;Wikimedia MediaWiki - SecurePoll Extension 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:41
-CNNVD编号: CNNVD-2026-36979535&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-36773610 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36773610</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36773610</guid><description>FFmpeg 缓冲区错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:13
+CNNVD编号: CNNVD-2026-75852499&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18864557 - PHP 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557</guid><description>PHP 竞争条件问题漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:07
+CNNVD编号: CNNVD-2026-18864557</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557&lt;/p&gt;&lt;pre&gt;PHP 竞争条件问题漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:07
+CNNVD编号: CNNVD-2026-18864557&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16753221 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221</guid><description>PHP 资源管理错误漏洞
 危害等级: 高危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:41
-CNNVD编号: CNNVD-2026-36773610</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-36773610&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:02
+CNNVD编号: CNNVD-2026-16753221</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
 危害等级: 高危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:41
-CNNVD编号: CNNVD-2026-36773610&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-26482529 - FFmpeg 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26482529</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26482529</guid><description>FFmpeg 资源管理错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:02
+CNNVD编号: CNNVD-2026-16753221&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-17377243 - PHP 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243</guid><description>PHP 命令注入漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:56
+CNNVD编号: CNNVD-2026-17377243</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243&lt;/p&gt;&lt;pre&gt;PHP 命令注入漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:56
+CNNVD编号: CNNVD-2026-17377243&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-82359429 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429</guid><description>PHP 资源管理错误漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:51
+CNNVD编号: CNNVD-2026-82359429</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
+危害等级: 超危
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:51
+CNNVD编号: CNNVD-2026-82359429&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-64210469 - PHP 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469</guid><description>PHP 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:38
-CNNVD编号: CNNVD-2026-26482529</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-26482529&lt;/p&gt;&lt;pre&gt;FFmpeg 资源管理错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:49
+CNNVD编号: CNNVD-2026-64210469</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469&lt;/p&gt;&lt;pre&gt;PHP 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:38
-CNNVD编号: CNNVD-2026-26482529&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-61327690 - Kubernetes Clients Javascript Kubernetes Client 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-61327690</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-61327690</guid><description>Kubernetes Clients Javascript Kubernetes Client 授权问题漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:49
+CNNVD编号: CNNVD-2026-64210469&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-81782094 - PHP 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094</guid><description>PHP 缓冲区错误漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:36
-CNNVD编号: CNNVD-2026-61327690</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-61327690&lt;/p&gt;&lt;pre&gt;Kubernetes Clients Javascript Kubernetes Client 授权问题漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:46
+CNNVD编号: CNNVD-2026-81782094</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094&lt;/p&gt;&lt;pre&gt;PHP 缓冲区错误漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:36
-CNNVD编号: CNNVD-2026-61327690&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-89976054 - Wikimedia CheckUser 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89976054</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89976054</guid><description>Wikimedia CheckUser 输入验证错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:46
+CNNVD编号: CNNVD-2026-81782094&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-47310305 - PHP 侧信道信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305</guid><description>PHP 侧信道信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:35
-CNNVD编号: CNNVD-2026-89976054</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-89976054&lt;/p&gt;&lt;pre&gt;Wikimedia CheckUser 输入验证错误漏洞
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:44
+CNNVD编号: CNNVD-2026-47310305</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305&lt;/p&gt;&lt;pre&gt;PHP 侧信道信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:35
-CNNVD编号: CNNVD-2026-89976054&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-21355347 - Apache SpamAssassin 代码注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-21355347</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-21355347</guid><description>Apache SpamAssassin 代码注入漏洞
-危害等级: 高危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:34
-CNNVD编号: CNNVD-2026-21355347</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-21355347&lt;/p&gt;&lt;pre&gt;Apache SpamAssassin 代码注入漏洞
-危害等级: 高危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:34
-CNNVD编号: CNNVD-2026-21355347&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-17263335 - Apache Pinot 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17263335</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17263335</guid><description>Apache Pinot 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:33
-CNNVD编号: CNNVD-2026-17263335</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17263335&lt;/p&gt;&lt;pre&gt;Apache Pinot 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-18 | 更新时间: 2026-12-18 17:09:33
-CNNVD编号: CNNVD-2026-17263335&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:44
+CNNVD编号: CNNVD-2026-47310305&lt;/pre&gt;</content:encoded></item></channel></rss>

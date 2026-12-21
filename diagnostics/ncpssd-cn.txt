@@ -86,8 +86,6 @@ https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=22840
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
-https://www.ncpssd.cn/message?id=22799
-  习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电
 https://www.ncpssd.cn/message?id=18580
   国家哲学社会科学文献中心为贵阳市“两会”提供学术资源服务
 https://www.ncpssd.cn/message?id=22801
@@ -114,8 +112,10 @@ https://www.ncpssd.cn/js/sensorsdata.min.js
   sensorsdata.min.js
 https://www.ncpssd.cn/Literature/ancientbooklistNew
   ancientbooklistNew
-https://www.ncpssd.cn/message?id=22798
-  习近平出席美国总统特朗普举行的晚宴
+https://www.ncpssd.cn/js/jquery.base64.js
+  jquery.base64.js
+https://www.ncpssd.cn/searchHandler/getautocomplete
+  getautocomplete
 
 === ALL DISCOVERED LINKS ===
 
@@ -159,16 +159,16 @@ https://www.ncpssd.cn/messages
 https://www.ncpssd.cn/message?id=22797
 https://www.ncpssd.cn/message?id=22735
 https://www.ncpssd.cn/message?id=22734
+https://www.ncpssd.cn/message?id=22842
+  习近平听取李家超述职报告
+https://www.ncpssd.cn/message?id=22841
+  习近平听取岑浩辉述职报告
 https://www.ncpssd.cn/message?id=22840
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
 https://www.ncpssd.cn/message?id=22801
   习近平圆满结束出席二十国集团领导人第二十一次峰会
 https://www.ncpssd.cn/message?id=22800
   习近平对高校思想政治工作作出重要指示
-https://www.ncpssd.cn/message?id=22799
-  习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电
-https://www.ncpssd.cn/message?id=22798
-  习近平出席美国总统特朗普举行的晚宴
 https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=19563
