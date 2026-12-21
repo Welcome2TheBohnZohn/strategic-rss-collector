@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-20 21:52:32 UTC
+Generated: 2026-12-21 06:00:27 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -293,14 +293,14 @@ Call log:
 [OK] china-defense-news-cn - China National Defense News
   Source type: newspaper
   Start URL: http://www.81.cn/szb_223187/gfbszblb/index.html
-  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=01
+  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=01
   HTTP: 200
-  Links discovered: 282
-  Candidate links/items: 15
-  Attempted items/articles: 12
-  Items/articles with text: 12
-  Items/articles with dates: 12
-  RSS feed items: 12
+  Links discovered: 270
+  Candidate links/items: 10
+  Attempted items/articles: 10
+  Items/articles with text: 10
+  Items/articles with dates: 10
+  RSS feed items: 10
   SSL verification: ON
   Request timeout: 30s
   Max retries: 4
@@ -331,7 +331,7 @@ Call log:
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
-  Items/articles with dates: 9
+  Items/articles with dates: 8
   RSS feed items: 12
   SSL verification: OFF
   Request timeout: 12s

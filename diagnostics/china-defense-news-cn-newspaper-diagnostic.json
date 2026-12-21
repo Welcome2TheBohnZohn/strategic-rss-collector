@@ -1,91 +1,71 @@
 {
-  "issue_date": "2026-12-18",
+  "issue_date": "2026-12-21",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=01",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=01",
       "links": 71,
-      "article_links": 4
+      "article_links": 3
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=02",
-      "links": 71,
-      "article_links": 4
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=02",
+      "links": 69,
+      "article_links": 3
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=03",
-      "links": 71,
-      "article_links": 5
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=03",
+      "links": 63,
+      "article_links": 1
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-18&paperName=zggfb&paperNumber=04",
-      "links": 69,
-      "article_links": 2
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=04",
+      "links": 67,
+      "article_links": 3
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992724",
-      "anchor_title": "江南与深蓝的双向奔赴"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992884",
+      "anchor_title": "校门连营门 云端常相见"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992725",
-      "anchor_title": "采茶戏里话国防"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992883",
+      "anchor_title": "优质兵员预储有了“蓄水池”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992727",
-      "anchor_title": "班子有调整 工作不断线"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992886",
+      "anchor_title": "摘下“美颜镜” 找准“靶向药”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=01&articleid=992728",
-      "anchor_title": "“暖 冬”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992878",
+      "anchor_title": "来自中国航展的一组报道"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992716",
-      "anchor_title": "“擦亮”75年前的合影"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992879",
+      "anchor_title": "最后一跃，他还是那个“冲锋的兵”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992715",
-      "anchor_title": "奔走不息，为了更多“相聚”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992881",
+      "anchor_title": "为官兵开通就医“绿色通道”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992718",
-      "anchor_title": "追“星”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=03&articleid=992882",
+      "anchor_title": "“AI老师”走进国防课堂"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=02&articleid=992719",
-      "anchor_title": "“兵妈妈”担任征兵宣传员"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992889",
+      "anchor_title": "英国海军加强战备建设"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992729",
-      "anchor_title": "听涛旅顺口"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992888",
+      "anchor_title": "加拿大牵头组建国际防务银行"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992730",
-      "anchor_title": "写好一个“德”字"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992731",
-      "anchor_title": "生命中不可复制的滋味"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992732",
-      "anchor_title": "梅花香自苦寒来"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=03&articleid=992733",
-      "anchor_title": "笔尖划过纸页的轻响"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=04&articleid=992720",
-      "anchor_title": "韩国军工产业扩张遇多重阻力"
-    },
-    {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-18&paperNumber=04&articleid=992721",
-      "anchor_title": "英国谋求升级本土防御"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992890",
+      "anchor_title": "北约内部分歧继续凸显"
     }
   ]
 }

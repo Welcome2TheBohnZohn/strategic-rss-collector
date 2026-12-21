@@ -54,6 +54,8 @@ https://www.spacechina.com/n25/n2014789/n2014814/c4605995/content.html
   航天科技九院最新产业成果亮相汉诺威工业博览会
 https://www.spacechina.com/n25/n2014789/n2014814/c4600529/content.html
   长六火箭成功发射巴基斯坦PRSC-EO3卫星
+https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
+  长八甲火箭成功发射卫星互联网低轨32组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4782458/content.html
   长十二火箭成功发射卫星互联网低轨31组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4779781/content.html
@@ -80,14 +82,12 @@ https://www.spacechina.com/n25/n2014789/n2014809/c4781093/content.html
   航天科技一院一部天循任务管控系统升级侧记
 https://www.spacechina.com/n25/n2014789/n2014809/c4784003/content.html
   航天科技七院七部数智复合型人才交流侧记
-https://www.spacechina.com/n25/n2014789/n2014804/c4767221/content.html
-  一箭四星！长征六号丙运载火箭发射成功
 https://www.spacechina.com/n25/n2014789/n2014809/c4784041/content.html
   航天科技八院808所冲刺年度任务纪实
-https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
-  长六改火箭成功发射遥感五十号05星
 https://www.spacechina.com/n25/n2014789/n2014804/c4767261/content.html
   神舟二十三号载人飞船返回舱成功着陆
+https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
+  长六改火箭成功发射遥感五十号05星
 https://www.spacechina.com/n25/n2014789/n2014804/c4780021/content.html
   长四乙火箭成功发射高分七号02星
 https://www.spacechina.com/n25/n2014789/n2014799/c4371521/content.html
@@ -234,8 +234,8 @@ https://www.spacechina.com/n25/n1995122/n1997293/index.html
   企业信息
 https://www.spacechina.com/n25/n1995122/n1997298/index.html
   人才招聘
-https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
-  长六改火箭成功发射遥感五十号05星
+https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
+  长八甲火箭成功发射卫星互联网低轨32组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4782458/content.html
   长十二火箭成功发射卫星互联网低轨31组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4780021/content.html
@@ -244,8 +244,8 @@ https://www.spacechina.com/n25/n2014789/n2014804/c4779781/content.html
   长四乙火箭成功发射遥感五十六号22-27星
 https://www.spacechina.com/n25/n2014789/n2014804/c4767261/content.html
   神舟二十三号载人飞船返回舱成功着陆
-https://www.spacechina.com/n25/n2014789/n2014804/c4767221/content.html
-  一箭四星！长征六号丙运载火箭发射成功
+https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
+  长六改火箭成功发射遥感五十号05星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778569/content.html
   航天科技集团入选中央企业绿色低碳供...
 https://www.spacechina.com/n25/n2014789/n2014804/c4783367/content.html
@@ -318,12 +318,12 @@ https://www.stdaily.com/web/gdxw/2026-12/05/content_625118.html
 https://mp.weixin.qq.com/s/Qx-dlR4Y6MgfjZk0hP16nw
 https://www.news.cn/photo/20261125/077d13a18aa340d994a7d626eeb6f5bf/c.html
 https://www.stdaily.com/web/gdxw/2026-11/09/content_610578.html
+https://mp.weixin.qq.com/s/_mc1cU0JVJwY_SXDpj8-Ig
+  科技日报：长六改火箭成功发射遥感五十号05星
 https://www.stdaily.com/web/gdxw/2026-12/17/content_631465.html
   人民日报：国家太空领域“两个中心”挂牌运行
 https://www.stdaily.com/web/gdxw/2026-12/16/content_631158.html
   央视新闻：为载人登月积累技术储备 新型离子液体推进技术完成首...
-https://www.news.cn/20261215/fb2a626c1b18403aafef09911e523f05/c.html
-  新华社：中国空间站动态丨太空里的“绿色工厂”
 http://www.sasac.gov.cn/n2588025/n2643314/c36282021/content.html
   国务院国资委召开中央企业专业化整合推进会
 http://www.sasac.gov.cn/n2588025/n2643314/c35392672/content.html
@@ -331,10 +331,10 @@ http://www.sasac.gov.cn/n2588025/n2643314/c35351188/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34380965/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34041102/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c33954662/content.html
+http://www.sasac.gov.cn/n2588025/n2643314/c36382892/content.html
+  国务院国资委党委2026年第二轮巡视完成反馈
 http://www.sasac.gov.cn/n2588025/n2643314/c36288824/content.html
   国务院国资委领导出席第九届中国企业论坛中国青年企业家论坛
-http://www.sasac.gov.cn/n2588025/n2643314/c36288843/content.html
-  国务院国资委领导出席第九届中国企业论坛新媒体年会
 http://zhuanti.spacechina.com/n4772281/index.html
 http://zhuanti.spacechina.com/n4762785/
 http://zhuanti.spacechina.com/n4751523/index.html
