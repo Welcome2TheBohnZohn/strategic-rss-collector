@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 22 Dec 2026 00:52:09 +0000</lastBuildDate><item><title>CNNVD-2026-25743916 - IBM Netezza Appliance CallHome 加密问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916</guid><description>IBM Netezza Appliance CallHome 加密问题漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Tue, 22 Dec 2026 14:23:17 +0000</lastBuildDate><item><title>CNNVD-2026-66243797 - Sonatype Nexus Repository 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797</guid><description>Sonatype Nexus Repository 授权问题漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:41
-CNNVD编号: CNNVD-2026-25743916</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-25743916&lt;/p&gt;&lt;pre&gt;IBM Netezza Appliance CallHome 加密问题漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:33
+CNNVD编号: CNNVD-2026-66243797</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797&lt;/p&gt;&lt;pre&gt;Sonatype Nexus Repository 授权问题漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:41
-CNNVD编号: CNNVD-2026-25743916&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18108955 - La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955</guid><description>La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:33
+CNNVD编号: CNNVD-2026-66243797&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18691693 - Sonatype Nexus Repository 会话机制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693</guid><description>Sonatype Nexus Repository 会话机制问题漏洞
+危害等级: 超危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:31
+CNNVD编号: CNNVD-2026-18691693</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693&lt;/p&gt;&lt;pre&gt;Sonatype Nexus Repository 会话机制问题漏洞
+危害等级: 超危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:31
+CNNVD编号: CNNVD-2026-18691693&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-42091292 - FFmpeg 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292</guid><description>FFmpeg 资源管理错误漏洞
+危害等级: 低危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:55
+CNNVD编号: CNNVD-2026-42091292</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292&lt;/p&gt;&lt;pre&gt;FFmpeg 资源管理错误漏洞
+危害等级: 低危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:55
+CNNVD编号: CNNVD-2026-42091292&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-23182884 - WordPress ERP 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884</guid><description>WordPress ERP 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:19
-CNNVD编号: CNNVD-2026-18108955</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18108955&lt;/p&gt;&lt;pre&gt;La Suite numérique La Suite Docs 权限许可和访问控制问题漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:50
+CNNVD编号: CNNVD-2026-23182884</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884&lt;/p&gt;&lt;pre&gt;WordPress ERP 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 23:38:19
-CNNVD编号: CNNVD-2026-18108955&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75852499 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499</guid><description>PHP 资源管理错误漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:13
-CNNVD编号: CNNVD-2026-75852499</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75852499&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:13
-CNNVD编号: CNNVD-2026-75852499&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18864557 - PHP 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557</guid><description>PHP 竞争条件问题漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:07
-CNNVD编号: CNNVD-2026-18864557</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18864557&lt;/p&gt;&lt;pre&gt;PHP 竞争条件问题漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:07
-CNNVD编号: CNNVD-2026-18864557&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16753221 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221</guid><description>PHP 资源管理错误漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:50
+CNNVD编号: CNNVD-2026-23182884&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-37939692 - WordPress PostX 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692</guid><description>WordPress PostX 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:49
+CNNVD编号: CNNVD-2026-37939692</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692&lt;/p&gt;&lt;pre&gt;WordPress PostX 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:49
+CNNVD编号: CNNVD-2026-37939692&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-86400965 - WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965</guid><description>WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞
+危害等级: 低危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:47
+CNNVD编号: CNNVD-2026-86400965</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965&lt;/p&gt;&lt;pre&gt;WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞
+危害等级: 低危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:47
+CNNVD编号: CNNVD-2026-86400965&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27729059 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059</guid><description>FFmpeg 缓冲区错误漏洞
+危害等级: 中危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:46
+CNNVD编号: CNNVD-2026-27729059</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
+危害等级: 中危
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:46
+CNNVD编号: CNNVD-2026-27729059&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-37208517 - WordPress Ninja Job Board 跨站请求伪造漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517</guid><description>WordPress Ninja Job Board 跨站请求伪造漏洞
 危害等级: 高危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:02
-CNNVD编号: CNNVD-2026-16753221</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16753221&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:45
+CNNVD编号: CNNVD-2026-37208517</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517&lt;/p&gt;&lt;pre&gt;WordPress Ninja Job Board 跨站请求伪造漏洞
 危害等级: 高危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:31:02
-CNNVD编号: CNNVD-2026-16753221&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-17377243 - PHP 命令注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243</guid><description>PHP 命令注入漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:56
-CNNVD编号: CNNVD-2026-17377243</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-17377243&lt;/p&gt;&lt;pre&gt;PHP 命令注入漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:56
-CNNVD编号: CNNVD-2026-17377243&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-82359429 - PHP 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429</guid><description>PHP 资源管理错误漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:51
-CNNVD编号: CNNVD-2026-82359429</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-82359429&lt;/p&gt;&lt;pre&gt;PHP 资源管理错误漏洞
-危害等级: 超危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:51
-CNNVD编号: CNNVD-2026-82359429&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-64210469 - PHP 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469</guid><description>PHP 跨站脚本漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:45
+CNNVD编号: CNNVD-2026-37208517&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-87673500 - WordPress Pods 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500</guid><description>WordPress Pods 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:49
-CNNVD编号: CNNVD-2026-64210469</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-64210469&lt;/p&gt;&lt;pre&gt;PHP 跨站脚本漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:43
+CNNVD编号: CNNVD-2026-87673500</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500&lt;/p&gt;&lt;pre&gt;WordPress Pods 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:49
-CNNVD编号: CNNVD-2026-64210469&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-81782094 - PHP 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094</guid><description>PHP 缓冲区错误漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:43
+CNNVD编号: CNNVD-2026-87673500&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-60622325 - WordPress MetaSlider 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325</guid><description>WordPress MetaSlider 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:46
-CNNVD编号: CNNVD-2026-81782094</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81782094&lt;/p&gt;&lt;pre&gt;PHP 缓冲区错误漏洞
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:42
+CNNVD编号: CNNVD-2026-60622325</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325&lt;/p&gt;&lt;pre&gt;WordPress MetaSlider 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:46
-CNNVD编号: CNNVD-2026-81782094&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-47310305 - PHP 侧信道信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305</guid><description>PHP 侧信道信息泄露漏洞
-危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:44
-CNNVD编号: CNNVD-2026-47310305</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-47310305&lt;/p&gt;&lt;pre&gt;PHP 侧信道信息泄露漏洞
-危害等级: 中危
-发布时间：2026-12-21 | 更新时间: 2026-12-21 22:30:44
-CNNVD编号: CNNVD-2026-47310305&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:42
+CNNVD编号: CNNVD-2026-60622325&lt;/pre&gt;</content:encoded></item></channel></rss>

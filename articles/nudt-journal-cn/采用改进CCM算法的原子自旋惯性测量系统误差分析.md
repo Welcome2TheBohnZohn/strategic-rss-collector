@@ -34,7 +34,7 @@ Deepseek
 Kimi
 English
 引用本文:
-徐嘉明, 田皓文, 段利红, 等. 采用改进CCM算法的原子自旋惯性测量系统误差分析[J]. 国防科技大学学报, 2026, 48(6): 107 - 116.
+徐嘉明, 田皓文, 段利红, 等. 采用改进CCM算法的原子自旋惯性测量系统误差分析[J]. 国防科技大学学报, 2026, 48(6): 107-116.
 Citation:
 Xu Jiaming, Tian Haowen, Duan Lihong, et al. Error analysis of atomic spin inertia measurement system using an improved CCM algorithm[J]. Journal of National University of Defense Technology, 2026, 48(6): 107-116.
 采用改进CCM算法的原子自旋惯性测量系统误差分析
@@ -136,7 +136,7 @@ Affiliation:
 摘要
 HTML全文
 图(5)表(10)
-参考文献(19)
+参考文献
 相似文献
 出版信息
 访问统计
@@ -1934,128 +1934,6 @@ The nonlinear test results of the module 2 verification experiment
 Tab.
 10
 Results of module 2 validation experiment
-[1]
-李必军, 郭圆, 周剑, 等. 智能驾驶高精地图发展与展望[J]. 武汉大学学报(信息科学版), 2024, 49(4): 491-505.
-Li Bijun, Guo Yuan, Zhou Jian, et al. Development and prospects of high definition map for intelligent vehicle[J]. Geomatics and Information Science of Wuhan University, 2024, 49(4): 491-505. (in Chinese)
-[2]
-李欣怡, 李秀飞, 全伟. 基于F-P腔的激光频率稳定传递方法[J]. 北京航空航天大学学报, 2019, 45(4): 841-846.
-Li Xinyi, Li Xiufei, Quan Wei. Laser frequency stabilization transmission method based on an F-P cavity[J]. Journal of Beijing University of Aeronautics and Astronautics, 2019, 45(4): 841-846. (in Chinese)
-[3]
-Xue Liyue, Dong Haobin, Luo Wang, et al. Design of the self-oscillating loop of the optically pumped cesium magnetometer[J]. Journal of Physics: Conference Series, 2021, 1754: 012156.
-[4]
-Fang Xiujie, Ma Danyue, Zhao Tian, et al. Accurate and fast measurement of alkali-metal and noble-gas atoms spin polarizability based on frequency response in SERF co-magnetometer[J]. Measurement, 2023, 222: 113562.
-[5]
-Zhang C, Yuan H, Tang Z, et al. Inertial rotation measurement with atomic spins: from angular momentum conservation to quantum phase theory[J]. Applied Physics Reviews, 2016, 3: 041305.
-[6]
-Butler K, Feng Guanchao, Djurić P M. On causal discovery with convergent cross mapping[J]. IEEE Transactions on Signal Processing, 2023, 71: 2595-2607.
-[7]
-邢力, 全伟, 宋天骁, 等. SERF原子自旋惯性测量检测误差分析及抑制[J]. 北京航空航天大学学报, 2023, 49(9): 2345-2350.
-Xing Li, Quan Wei, Song Tianxiao, et al. Error analysis and suppression of probe system for SERF atomic spin co-magnetometer[J]. Journal of Beijing University of Aeronautics and Astronautics, 2023, 49(9): 2345-2350. (in Chinese)
-[8]
-Liu Ye, Fan Wenfeng, Fu Yang, et al. Suppression of low-frequency magnetic drift based on magnetic field sensitivity in K-Rb-
-21
-Ne atomic spin comagnetometer[J]. IEEE Transactions on Instrumentation and Measurement, 2022, 71: 1501708.
-[9]
-Pearl J. Causality: models, reasoning, and inference[M]. 2nd ed. New York: Cambridge University Press, 2009.
-[10]
-Granger C W J. Investigating causal relations by econometric models and cross-spectral methods[J]. Econometrica, 1969, 37(3): 424-438.
-[11]
-Sugihara G, May R, Ye Hao, et al. Detecting causality in complex ecosystems[J]. Science, 2012, 338: 496-500.
-[12]
-Yuan Tao, Qin S J. Root cause diagnosis of plant-wide oscillations using Granger causality[C]//8th IFAC Symposium on Advanced Control of Chemical Processes, 2012: 160-165.
-[13]
-Fan Haidong, Meng Yuwei, Wang Dou, et al. Detecting time-delayed causations in coal mill based on convergent cross mapping[C]//2020 35th Youth Academic Annual Conference of Chinese Association of Automation (YAC), 2020: 347-352.
-[14]
-Zhang Dongbo, Zhang Qian, Bao Junxiao, et al. Research on the Granger causality of pressures in the liquid oxygen kerosene rocket engine start-up process[C]//Advances in guidance, navigation and control (ICGNC 2022), 2023: 2434-2441.
-[15]
-Li Hongyang, Liu Xiaojie, Li Xin, et al. Causality analysis and prediction of blast furnace state based on convergence cross mapping[J]. Ironmaking & Steelmaking, 2022, 49(9): 875-886.
-[16]
-Quan Wei, Shen Kesheng, Zhai Yueyang, et al. Precision measurements of optically thick alkali metal number density within a hybrid alkali metal cell[J]. Applied Optics, 2018, 57(20): 5714-5719.
-[17]
-Wan Shuangai, Fang Jiancheng, Chen Yao. Drift error analysis of atomic spin gyroscope[J]. Applied Mechanics and Materials, 2012, 241/242/243/244: 488-493.
-[18]
-Huang Jiong, Fan Wenfeng, Wang Zhuo, et al. Analysis and suppression of the misalignment error for the pumping laser in the atomic comagnetometer[J]. Optics Express, 2022, 30(4): 6374-6387.
-[19]
-Rand D, Young L-S. Dynamical systems and turbulence[M]. Berlin: Springer, 1981: 366-381.
-[1]
-林雪,梁建成,李圣怡.
-改进的精密三点法——在线测量直线度方法的再探讨
-[J].国防科技大学学报,1994,16(4):36-41.
-[2]
-戴卫华,刘盛春,赵慎,彭华,张昊,黄志刚,李小林.
-采用局域像素匹配的随机抽样一致改进算法
-[J].国防科技大学学报,2021,43(4):38-43.
-[3]
-汪洋,黄海风,董臻,吴曼青.
-基于改进PLOW算法的干涉相位滤波
-[J].国防科技大学学报,2015,37(4).
-[4]
-董云龙,黄高东,李保珠,刘宁波.
-基于TSSH-EKF的组网雷达误差配准算法
-[J].兵器装备工程学报,2020,41(6).
-[5]
-谷宏强,马立元,郭利.
-速率捷联惯性测量系统的数学模型及误差标定
-[J].军械工程学院学报,1997(4).
-[6]
-艾宝利,武昌.
-基于改进粒子群算法的装备维修资源优化问题研究
-[J].军械工程学院学报,2008,20(2):13-15.
-[7]
-朱永文,娄寿春,韩小斌.
-双基地雷达测向交叉定位算法的误差模型
-[J].火力与指挥控制,2007,32(6):51-53.
-[8]
-张朝飞,杨孟兴,吴明强.
-一种改进的捷联惯导系统优化算法
-[J].现代防御技术,2012,40(5).
-[9]
-基于改进SPBO优化算法的飞机气动参数辨识
-[J].兵器装备工程学报
-[10]
-陈曼;周凤星.
-改进粒子群算法的舰载武器目标分配
-[J].火力与指挥控制,2018,43(11):72-76.
-[11]
-李俊杰,夏铭禹,裴桂艳.
-舰炮测量距离方向法对海射击改进及误差分析
-[J].指挥控制与仿真,2008,30(2):55-56,60.
-[12]
-朱肖平,沈志强,康青,唐远林.
-稳态法测量热系数的计算方法改进研究
-[J].后勤工程学院学报,2009,25(5):85-87,92.
-[13]
-李纪真,孟相如,崔文岩,杨婷.
-云模型改进惯性权重的混沌交替粒子群算法
-[J].火力与指挥控制,2016,41(5):56-61.
-[14]
-张伟,彭韬.
-改进的时域正交MOE盲干扰抑制算法
-[J].火力与指挥控制,2009,34(11).
-[15]
-刘双庆,杨臻,郁卫星,王永艳.
-基于改进PSO算法对榴弹最佳杀伤面积的计算
-[J].火力与指挥控制,2023,48(3):95-100.
-[16]
-王波,李瑞涛,王灿林,朱丹.
-一种改进的变异粒子群算法研究
-[J].军械工程学院学报,2006,18(3):50-52.
-[17]
-刘少楠.
-基于RSSI测距的改进DV-Hop定位算法
-[J].兵器装备工程学报,2020,41(2):129-133.
-[18]
-明乐,周峰.
-基于对数函数的归一化变步长LMS算法
-[J].火力与指挥控制,2018,43(8):173-175.
-[19]
-卢发兴,高波,邢昌风,王国根.
-测量站数量对多站测向交叉定位精度的影响
-[J].火力与指挥控制,2011,36(2):69-72.
-[20]
-王嵩乔,夏海宝,许蕴山,李德芳.
-降低OFDM雷达PAPR的SLM改进算法研究
-[J].现代防御技术,2018(4):163-168.
 PDF下载
 XML下载
 导出引用
@@ -2065,7 +1943,7 @@ XML下载
 表(10)
 手机扫码阅读
 引用本文
-徐嘉明, 田皓文, 段利红, 等. 采用改进CCM算法的原子自旋惯性测量系统误差分析[J]. 国防科技大学学报, 2026, 48(6): 107 - 116.
+徐嘉明, 田皓文, 段利红, 等. 采用改进CCM算法的原子自旋惯性测量系统误差分析[J]. 国防科技大学学报, 2026, 48(6): 107-116.
 复制
 Xu Jiaming, Tian Haowen, Duan Lihong, et al. Error analysis of atomic spin inertia measurement system using an improved CCM algorithm[J]. Journal of National University of Defense Technology, 2026, 48(6): 107-116.
 Copy
@@ -2200,7 +2078,6 @@ Rand D, Young L-S. Dynamical systems and turbulence[M]. Berlin: Springer, 1981: 
 扫码关注
 官方微信
 您是今天第
-3139
 位访客
 总访问量：
 372261482

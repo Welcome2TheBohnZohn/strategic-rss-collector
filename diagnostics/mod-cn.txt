@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 244
+All links discovered: 243
 
 === MATCHED CANDIDATES ===
 
@@ -14,16 +14,18 @@ http://www.mod.gov.cn/gfbw/fgwx/16482016.html
   全国人大常委会表决通过新修订的国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16507341.html
+  中共中央政治局常务委员会召开会议 中共中央总书记习近平主持会议
 http://www.mod.gov.cn/gfbw/qwfb/16506712.html
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
-http://www.mod.gov.cn/gfbw/qwfb/16507312.html
-  解放军和武警部队官兵、民兵投入甘肃会宁5.8级地震抢险救灾纪实
 http://www.mod.gov.cn/gfbw/wzll/16507279.html
   解放军和武警部队官兵、民兵投入甘肃会宁5.8级地震抢险救灾纪实
 http://www.mod.gov.cn/gfbw/jswj/16504199.html
   "吉祥方舟"赴纳米比亚高校交流:"我们共同构成一剂非凡良方"
 http://www.mod.gov.cn/gfbw/jsxd/16503953.html
   中柬"金龙-2026"联合演习海空方向专项训练时突遇渔民落水
+http://www.mod.gov.cn/gfbw/qwfb/16507378.html
+  三部门联合下发通知要求做好新年春节期间拥军优属拥政爱民工作
 http://www.mod.gov.cn/gfbw/gfjy_index/16507120.html
   记者追寻红25军长征足迹,感悟革命先辈对党和人民的无限赤诚
 http://www.mod.gov.cn/gfbw/gfjy_index/16507104.html
@@ -44,8 +46,6 @@ http://www.mod.gov.cn/gfbw/tp_214132/16506949.html
   砺剑深蓝 逐浪争锋——海军某支队甘孜舰海上训练影像
 http://www.mod.gov.cn/gfbw/qwfb/16506702.html
   中央军委主席习近平签署命令 发布《军队卫生条例》
-http://www.mod.gov.cn/gfbw/qwfb/16506048.html
-  国防部：强大的祖国和人民军队才是台湾最坚实的靠山
 http://www.mod.gov.cn/gfbw/xwfyr/16502159.html
   空军33型60余件装备体系化参加第十六届中国航展
 http://www.mod.gov.cn/gfbw/gffw/16505735.html
@@ -90,8 +90,6 @@ http://www.mod.gov.cn/gfbw/gfdy/16505974.html
   安徽省南陵县加强零散烈士纪念设施保护
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
   习近平出席美国总统特朗普举行的晚宴
-http://www.mod.gov.cn/gfbw/qwfb/16506240.html
-  习近平出席美国总统特朗普举行的晚宴
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
@@ -110,6 +108,8 @@ http://www.mod.gov.cn/gfbw/jmsd/16507055.html
   强军论坛丨擦亮对党忠诚的政治底色
 http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n11y/index.html
   2026年11月例行记者会专题
+http://www.mod.gov.cn/gfbw/wzll/16507126.html
+  我军军事科研加速向战斗力转化
 
 === ALL DISCOVERED LINKS ===
 
@@ -298,10 +298,8 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16506653.html
   陆军某旅开展机动训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16506229.html
   陆军某旅组织飞行训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16507245.html
-  习近平听取李家超、
-http://www.mod.gov.cn/gfbw/qwfb/16507215.html
-  岑浩辉述职报告
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16507341.html
+  中共中央政治局常务委员会召开会议 中共中央总书记习近平主持会议
 http://www.mod.gov.cn/gfbw/sy/rt/16507243.html
   习近平听取李家超述职报告
 http://www.mod.gov.cn/gfbw/sy/rt/16507241.html
@@ -312,6 +310,10 @@ http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
   习近平出席美国总统特朗普举行的晚宴
 http://www.mod.gov.cn/gfbw/sy/rt/16506174.html
   习近平会见巴西总统卢拉
+http://www.mod.gov.cn/gfbw/qwfb/16507214.html
+  习近平听取李家超述职报告
+http://www.mod.gov.cn/gfbw/qwfb/16507215.html
+  习近平听取岑浩辉述职报告
 http://www.mod.gov.cn/gfbw/qwfb/16506702.html
   中央军委主席习近平签署命令 发布《军队卫生条例》
 http://www.mod.gov.cn/gfbw/qwfb/16506701.html
@@ -320,20 +322,16 @@ http://www.mod.gov.cn/gfbw/qwfb/16506712.html
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
 http://www.mod.gov.cn/gfbw/qwfb/16506635.html
   习近平结束出席二十国集团领导人第二十一次峰会回到北京
-http://www.mod.gov.cn/gfbw/qwfb/16506240.html
-  习近平出席美国总统特朗普举行的晚宴
-http://www.mod.gov.cn/gfbw/qwfb/16506043.html
-  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/qwfb/16506049.html
   2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16507378.html
+  三部门联合下发通知要求做好新年春节期间拥军优属拥政爱民工作
+http://www.mod.gov.cn/gfbw/qwfb/16506043.html
+  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/qwfb/16506045.html
   中国国防部将举办上海合作组织高级军官研讨班
 http://www.mod.gov.cn/gfbw/qwfb/16506052.html
   日本右翼势力不择手段狂热推进“新型军国主义”
-http://www.mod.gov.cn/gfbw/qwfb/16506048.html
-  国防部：强大的祖国和人民军队才是台湾最坚实的靠山
-http://www.mod.gov.cn/gfbw/qwfb/16507312.html
-  解放军和武警部队官兵、民兵投入甘肃会宁5.8级地震抢险救灾纪实
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16504886.html
