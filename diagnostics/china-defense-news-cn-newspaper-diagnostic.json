@@ -1,71 +1,83 @@
 {
-  "issue_date": "2026-12-21",
+  "issue_date": "2026-12-22",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=01",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-22&paperName=zggfb&paperNumber=01",
       "links": 71,
-      "article_links": 3
+      "article_links": 5
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=02",
-      "links": 69,
-      "article_links": 3
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-22&paperName=zggfb&paperNumber=02",
+      "links": 73,
+      "article_links": 4
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=03",
-      "links": 63,
-      "article_links": 1
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-22&paperName=zggfb&paperNumber=03",
+      "links": 65,
+      "article_links": 2
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-21&paperName=zggfb&paperNumber=04",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-22&paperName=zggfb&paperNumber=04",
       "links": 67,
-      "article_links": 3
+      "article_links": 2
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992884",
-      "anchor_title": "校门连营门 云端常相见"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=01&articleid=992951",
+      "anchor_title": "低空新赛道 老兵新战位"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992883",
-      "anchor_title": "优质兵员预储有了“蓄水池”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=01&articleid=992950",
+      "anchor_title": "“荣军护”让关爱常伴身边"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=01&articleid=992886",
-      "anchor_title": "摘下“美颜镜” 找准“靶向药”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=01&articleid=992952",
+      "anchor_title": "传 承"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992878",
-      "anchor_title": "来自中国航展的一组报道"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=01&articleid=992954",
+      "anchor_title": "陪 诊"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992879",
-      "anchor_title": "最后一跃，他还是那个“冲锋的兵”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=01&articleid=992953",
+      "anchor_title": "突出实绩导向 选培精武人才"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=02&articleid=992881",
-      "anchor_title": "为官兵开通就医“绿色通道”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=02&articleid=992942",
+      "anchor_title": "忽闻乡音泪满襟"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=03&articleid=992882",
-      "anchor_title": "“AI老师”走进国防课堂"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=02&articleid=992941",
+      "anchor_title": "“只要我走得动，年年都去送”"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992889",
-      "anchor_title": "英国海军加强战备建设"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=02&articleid=992943",
+      "anchor_title": "分类查根源 闭环问实效"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992888",
-      "anchor_title": "加拿大牵头组建国际防务银行"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=02&articleid=992946",
+      "anchor_title": "光影重现烽火记忆"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-21&paperNumber=04&articleid=992890",
-      "anchor_title": "北约内部分歧继续凸显"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=03&articleid=992956",
+      "anchor_title": "吹响参军报国集结号"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=03&articleid=992955",
+      "anchor_title": "征兵宣传贵在精准施策"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=04&articleid=992948",
+      "anchor_title": "无人运输机：从“能飞”到“能运”"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-22&paperNumber=04&articleid=992947",
+      "anchor_title": "美军推进指控体系转型发展"
     }
   ]
 }
