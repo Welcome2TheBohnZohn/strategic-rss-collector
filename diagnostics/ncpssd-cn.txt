@@ -90,8 +90,6 @@ https://www.ncpssd.cn/message?id=22840
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
 https://www.ncpssd.cn/message?id=18580
   国家哲学社会科学文献中心为贵阳市“两会”提供学术资源服务
-https://www.ncpssd.cn/message?id=22801
-  习近平圆满结束出席二十国集团领导人第二十一次峰会
 https://www.ncpssd.cn/message?id=19563
   国家哲学社会科学文献中心发布最受欢迎期刊报告
 https://www.ncpssd.cn/message?id=19564
@@ -112,6 +110,8 @@ https://www.ncpssd.cn/js/sensorsdata.min.js
   sensorsdata.min.js
 https://www.ncpssd.cn/Literature/ancientbooklistNew
   ancientbooklistNew
+https://www.ncpssd.cn/message?id=22844
+  习近平对全国老干部工作作出重要指示
 https://www.ncpssd.cn/js/jquery.base64.js
   jquery.base64.js
 https://www.ncpssd.cn/searchHandler/getautocomplete
@@ -159,6 +159,8 @@ https://www.ncpssd.cn/messages
 https://www.ncpssd.cn/message?id=22797
 https://www.ncpssd.cn/message?id=22735
 https://www.ncpssd.cn/message?id=22734
+https://www.ncpssd.cn/message?id=22844
+  习近平对全国老干部工作作出重要指示
 https://www.ncpssd.cn/message?id=22843
   中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议
 https://www.ncpssd.cn/message?id=22842
@@ -167,8 +169,6 @@ https://www.ncpssd.cn/message?id=22841
   习近平听取岑浩辉述职报告
 https://www.ncpssd.cn/message?id=22840
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
-https://www.ncpssd.cn/message?id=22801
-  习近平圆满结束出席二十国集团领导人第二十一次峰会
 https://www.ncpssd.cn/message?id=22523
   国家哲学社会科学文献中心入选2026年“携手构建网络空间命运共同体精品案例”
 https://www.ncpssd.cn/message?id=19563

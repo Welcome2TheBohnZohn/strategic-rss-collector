@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-22 23:22:52 UTC
+Generated: 2026-12-23 06:21:29 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -114,22 +114,21 @@ FAILED = Source could not be retrieved
   Max retries: 2
   Retry backoff: 3s
 
-[FAILED] sastind-cn - SASTIND
+[OK] sastind-cn - SASTIND
   Source type: html
   Start URL: https://www.sastind.gov.cn/
   Resolved URL: https://www.sastind.gov.cn/
-  HTTP: None
-  Links discovered: 0
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  HTTP: 200
+  Links discovered: 69
+  Candidate links/items: 50
+  Attempted items/articles: 12
+  Items/articles with text: 12
+  Items/articles with dates: 12
+  RSS feed items: 12
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: https://www.sastind.gov.cn/ -> ConnectionError: HTTPSConnectionPool(host='www.sastind.gov.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='www.sastind.gov.cn', port=443): Failed to resolve 'www.sastind.gov.cn' ([Errno -3] Temporary failure in name resolution)"))
 
 [OK] mid-ru-en - Russian Ministry of Foreign Affairs English - Official Telegram
   Source type: telegram
@@ -180,7 +179,7 @@ FAILED = Source could not be retrieved
   HTTP: 200
   Links discovered: 179
   Candidate links/items: 50
-  Attempted items/articles: 12
+  Attempted items/articles: 13
   Items/articles with text: 12
   Items/articles with dates: 12
   RSS feed items: 12
@@ -204,10 +203,10 @@ FAILED = Source could not be retrieved
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: http://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+  Error: http://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.norincogroup.com.cn/
 Call log:
   - navigating to "http://www.norincogroup.com.cn/", waiting until "domcontentloaded"
- | http://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+ | http://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.norincogroup.com.cn/
 Call log:
   - navigating to "http://www.norincogroup.com.cn/", waiting until "domcontentloaded"
  | http://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://norincogroup.com.cn/
@@ -216,10 +215,10 @@ Call log:
  | http://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://norincogroup.com.cn/
 Call log:
   - navigating to "http://norincogroup.com.cn/", waiting until "domcontentloaded"
- | https://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+ | https://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.norincogroup.com.cn/
 Call log:
   - navigating to "https://www.norincogroup.com.cn/", waiting until "domcontentloaded"
- | https://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+ | https://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.norincogroup.com.cn/
 Call log:
   - navigating to "https://www.norincogroup.com.cn/", waiting until "domcontentloaded"
  | https://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://norincogroup.com.cn/
@@ -330,7 +329,7 @@ Call log:
   HTTP: 200
   Links discovered: 1959
   Candidate links/items: 50
-  Attempted items/articles: 12
+  Attempted items/articles: 13
   Items/articles with text: 12
   Items/articles with dates: 8
   RSS feed items: 12
@@ -388,7 +387,7 @@ Call log:
   Retry backoff: 1s
 
 SUMMARY
-Working: 19
+Working: 20
 Fetched but no items: 0
-Failed: 3
+Failed: 2
 Total sources: 22
