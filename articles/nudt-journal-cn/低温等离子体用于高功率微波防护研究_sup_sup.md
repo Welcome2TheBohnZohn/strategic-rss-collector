@@ -690,7 +690,7 @@ Fig.
 Time dependence of the axial electron density and electric field distribution in simulation calculation model
 下载:
 全尺寸图片
-(91)
+(92)
 图
 4
 实验测试示意图
@@ -717,7 +717,7 @@ Fig.
 Test results in condition of emission power 144 kW, plasma turned on
 下载:
 全尺寸图片
-(80)
+(82)
 表
 1
 氩等离子体内部碰撞反应方程及类型
@@ -816,11 +816,11 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30299
+30303
 HTML全文浏览量:
-4893
+4897
 PDF下载量:
-10322
+10325
 被引次数:
 0
 图
@@ -893,7 +893,7 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-9569
+2104
 位访客
 总访问量：
 372261482
