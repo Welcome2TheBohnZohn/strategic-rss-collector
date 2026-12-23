@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 23 Dec 2026 06:21:29 +0000</lastBuildDate><item><title>CNNVD-2026-66243797 - Sonatype Nexus Repository 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797</guid><description>Sonatype Nexus Repository 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:33
-CNNVD编号: CNNVD-2026-66243797</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-66243797&lt;/p&gt;&lt;pre&gt;Sonatype Nexus Repository 授权问题漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:33
-CNNVD编号: CNNVD-2026-66243797&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-18691693 - Sonatype Nexus Repository 会话机制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693</guid><description>Sonatype Nexus Repository 会话机制问题漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 23 Dec 2026 14:09:33 +0000</lastBuildDate><item><title>CNNVD-2026-16807095 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</guid><description>Linux kernel 安全漏洞
 危害等级: 超危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:31
-CNNVD编号: CNNVD-2026-18691693</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-18691693&lt;/p&gt;&lt;pre&gt;Sonatype Nexus Repository 会话机制问题漏洞
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
+CNNVD编号: CNNVD-2026-16807095</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
 危害等级: 超危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 19:06:31
-CNNVD编号: CNNVD-2026-18691693&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-42091292 - FFmpeg 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292</guid><description>FFmpeg 资源管理错误漏洞
-危害等级: 低危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:55
-CNNVD编号: CNNVD-2026-42091292</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-42091292&lt;/p&gt;&lt;pre&gt;FFmpeg 资源管理错误漏洞
-危害等级: 低危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:55
-CNNVD编号: CNNVD-2026-42091292&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-23182884 - WordPress ERP 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884</guid><description>WordPress ERP 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:50
-CNNVD编号: CNNVD-2026-23182884</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23182884&lt;/p&gt;&lt;pre&gt;WordPress ERP 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:50
-CNNVD编号: CNNVD-2026-23182884&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-37939692 - WordPress PostX 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692</guid><description>WordPress PostX 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:49
-CNNVD编号: CNNVD-2026-37939692</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37939692&lt;/p&gt;&lt;pre&gt;WordPress PostX 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:49
-CNNVD编号: CNNVD-2026-37939692&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-86400965 - WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965</guid><description>WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞
-危害等级: 低危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:47
-CNNVD编号: CNNVD-2026-86400965</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-86400965&lt;/p&gt;&lt;pre&gt;WordPress Customer Email Verification for WooCommerce 权限许可和访问控制问题漏洞
-危害等级: 低危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:47
-CNNVD编号: CNNVD-2026-86400965&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-27729059 - FFmpeg 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059</guid><description>FFmpeg 缓冲区错误漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:46
-CNNVD编号: CNNVD-2026-27729059</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27729059&lt;/p&gt;&lt;pre&gt;FFmpeg 缓冲区错误漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:46
-CNNVD编号: CNNVD-2026-27729059&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-37208517 - WordPress Ninja Job Board 跨站请求伪造漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517</guid><description>WordPress Ninja Job Board 跨站请求伪造漏洞
-危害等级: 高危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:45
-CNNVD编号: CNNVD-2026-37208517</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-37208517&lt;/p&gt;&lt;pre&gt;WordPress Ninja Job Board 跨站请求伪造漏洞
-危害等级: 高危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:45
-CNNVD编号: CNNVD-2026-37208517&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-87673500 - WordPress Pods 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500</guid><description>WordPress Pods 信息泄露漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:43
-CNNVD编号: CNNVD-2026-87673500</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-87673500&lt;/p&gt;&lt;pre&gt;WordPress Pods 信息泄露漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:43
-CNNVD编号: CNNVD-2026-87673500&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-60622325 - WordPress MetaSlider 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325</guid><description>WordPress MetaSlider 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:42
-CNNVD编号: CNNVD-2026-60622325</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-60622325&lt;/p&gt;&lt;pre&gt;WordPress MetaSlider 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-22 | 更新时间: 2026-12-22 17:07:42
-CNNVD编号: CNNVD-2026-60622325&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
+CNNVD编号: CNNVD-2026-16807095&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-59814997 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:43
+CNNVD编号: CNNVD-2026-59814997</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:43
+CNNVD编号: CNNVD-2026-59814997&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-97626460 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:37
+CNNVD编号: CNNVD-2026-97626460</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:37
+CNNVD编号: CNNVD-2026-97626460&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-84093725 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:36
+CNNVD编号: CNNVD-2026-84093725</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:36
+CNNVD编号: CNNVD-2026-84093725&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-95936139 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:35
+CNNVD编号: CNNVD-2026-95936139</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:35
+CNNVD编号: CNNVD-2026-95936139&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-48771334 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:32
+CNNVD编号: CNNVD-2026-48771334</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:32
+CNNVD编号: CNNVD-2026-48771334&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-45159963 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:30
+CNNVD编号: CNNVD-2026-45159963</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:30
+CNNVD编号: CNNVD-2026-45159963&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-46848086 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:29
+CNNVD编号: CNNVD-2026-46848086</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:29
+CNNVD编号: CNNVD-2026-46848086&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-28261318 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:27
+CNNVD编号: CNNVD-2026-28261318</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:27
+CNNVD编号: CNNVD-2026-28261318&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-35514168 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168</guid><description>Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:23
+CNNVD编号: CNNVD-2026-35514168</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
+危害等级: 超危
+发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:23
+CNNVD编号: CNNVD-2026-35514168&lt;/pre&gt;</content:encoded></item></channel></rss>

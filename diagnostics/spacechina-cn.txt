@@ -6,16 +6,16 @@ Include regex: spacechina\.com/n25/n2014789/.+
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 173
+All links discovered: 172
 
 === MATCHED CANDIDATES ===
 
 https://www.spacechina.com/n25/n2014789/n2014819/c3578292/content.html
   关于有关企业擅自将中国航天科技集团有限公司作为协办单位发布《2022中国（北京）国际航空航天技...
+https://www.spacechina.com/n25/n2014789/n2014799/c4788881/content.html
+  《学习时报》刊发航天科技集团党组署名文章《培养造就高素质专业化航天科技人才队伍》
 https://www.spacechina.com/n25/n2014789/n2014804/c4788401/content.html
   航天科技集团深入学习贯彻习近平总书记对中央企业工作作出的重要指示精神综述
-https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
-  航天科技集团党组同志深入基层一线宣讲党的二十届五中全会精神
 https://www.spacechina.com/n25/n2014789/n2014809/c4787340/content.html
   航天科技一院一部青年获全国人工智能应用 技术技能大赛一等奖
 https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html
@@ -66,14 +66,14 @@ https://www.spacechina.com/n25/n2014789/n2014819/c3566705/content.html
   关于公布打击假冒国企专项行动举报方式的公告
 https://www.spacechina.com/n25/n2014789/n2014804/c4778569/content.html
   航天科技集团入选中央企业绿色低碳供...
+https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
+  航天科技集团党组同志深入基层一线宣...
 https://www.spacechina.com/n25/n2014789/n2014799/c4780861/content.html
   航天科技集团党组传达学习中央经济工...
 https://www.spacechina.com/n25/n2014789/n2014799/c4759103/content.html
   航天科技集团党组理论学习中心组召开...
 https://www.spacechina.com/n25/n2014789/n2014799/c4750183/content.html
   航天科技集团召开2026年度发展战...
-https://www.spacechina.com/n25/n2014789/n2014799/c4746423/content.html
-  航天科技集团召开传达学习贯彻党的二...
 https://www.spacechina.com/n25/n2014789/n2014809/c4784003/content.html
   航天科技七院七部数智复合型人才交流侧记
 https://www.spacechina.com/n25/n2014789/n2014809/c4784041/content.html
@@ -90,8 +90,6 @@ https://www.spacechina.com/n25/n2014789/n2014804/c4780021/content.html
   长四乙火箭成功发射高分七号02星
 https://www.spacechina.com/n25/n2014789/n2014804/c4788381/content.html
   风云三号H星正式投入业务运行
-https://www.spacechina.com/n25/n2014789/n2014799/c4371521/content.html
-  陈鸣波讲授学习教育专题党课
 https://www.spacechina.com/n25/n2014789/n2014829/c3847455/content.html
   中国航天科技集团新媒体矩阵
 https://www.spacechina.com/n25/n2014789/n2014819/c4180123/content.html
@@ -110,6 +108,8 @@ https://www.spacechina.com/n25/n2014789/n2014829/c4066394/content.html
   《太空探索》
 https://www.spacechina.com/n25/n2014789/n2014819/c4707383/content.html
   严正声明
+https://www.spacechina.com/n25/n2014789/index.html
+  新闻中心
 
 === ALL DISCOVERED LINKS ===
 
@@ -252,8 +252,8 @@ https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
   长六改火箭成功发射遥感五十号05星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778569/content.html
   航天科技集团入选中央企业绿色低碳供...
-https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
-  航天科技集团党组同志深入基层一线宣讲党的二十届五中全会精神
+https://www.spacechina.com/n25/n2014789/n2014799/c4788881/content.html
+  《学习时报》刊发航天科技集团党组署名文章《培养造就高素质专业化航天科技人才队伍》
 https://www.spacechina.com/n25/n2014789/n2014799/c4641081/content.html
   航天科技集团召开“七一”大会暨树立和践行正确...
 https://www.spacechina.com/n25/n2014789/n2014799/c4544883/content.html
@@ -262,16 +262,14 @@ https://www.spacechina.com/n25/n2014789/n2014799/c4544191/content.html
   航天科技集团党组领导带队开展春节前安全检查并...
 https://www.spacechina.com/n25/n2014789/n2014799/c4544138/content.html
   航天科技集团党组领导春节前夕看望慰问航天老领...
-https://www.spacechina.com/n25/n2014789/n2014799/c4371521/content.html
-  陈鸣波讲授学习教育专题党课
+https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
+  航天科技集团党组同志深入基层一线宣...
 https://www.spacechina.com/n25/n2014789/n2014799/c4780861/content.html
   航天科技集团党组传达学习中央经济工...
 https://www.spacechina.com/n25/n2014789/n2014799/c4759103/content.html
   航天科技集团党组理论学习中心组召开...
 https://www.spacechina.com/n25/n2014789/n2014799/c4750183/content.html
   航天科技集团召开2026年度发展战...
-https://www.spacechina.com/n25/n2014789/n2014799/c4746423/content.html
-  航天科技集团召开传达学习贯彻党的二...
 https://www.spacechina.com/n25/n2014789/n2014809/c4788561/content.html
   航天科技八院806所全力锻造动力领域硬核实力侧记
 https://www.spacechina.com/n25/n2014789/n2014809/c4787621/content.html

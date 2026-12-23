@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-23 06:21:29 UTC
+Generated: 2026-12-23 14:09:34 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -135,10 +135,10 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 8
-  Items/articles with text: 8
-  Items/articles with dates: 8
-  RSS feed items: 8
+  Attempted items/articles: 9
+  Items/articles with text: 9
+  Items/articles with dates: 9
+  RSS feed items: 9
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
@@ -203,10 +203,10 @@ FAILED = Source could not be retrieved
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: http://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.norincogroup.com.cn/
+  Error: http://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
   - navigating to "http://www.norincogroup.com.cn/", waiting until "domcontentloaded"
- | http://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.norincogroup.com.cn/
+ | http://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
   - navigating to "http://www.norincogroup.com.cn/", waiting until "domcontentloaded"
  | http://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://norincogroup.com.cn/
@@ -215,10 +215,10 @@ Call log:
  | http://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://norincogroup.com.cn/
 Call log:
   - navigating to "http://norincogroup.com.cn/", waiting until "domcontentloaded"
- | https://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.norincogroup.com.cn/
+ | https://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
   - navigating to "https://www.norincogroup.com.cn/", waiting until "domcontentloaded"
- | https://www.norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.norincogroup.com.cn/
+ | https://www.norincogroup.com.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
 Call log:
   - navigating to "https://www.norincogroup.com.cn/", waiting until "domcontentloaded"
  | https://norincogroup.com.cn/ -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://norincogroup.com.cn/
@@ -250,7 +250,7 @@ Call log:
   Start URL: https://www.spacechina.com/n25/n2014789/index.html
   Resolved URL: https://www.spacechina.com/n25/n2014789/index.html
   HTTP: 200
-  Links discovered: 173
+  Links discovered: 172
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -327,7 +327,7 @@ Call log:
   Start URL: https://journal.nudt.edu.cn/
   Resolved URL: http://journal.nudt.edu.cn/
   HTTP: 200
-  Links discovered: 1959
+  Links discovered: 1961
   Candidate links/items: 50
   Attempted items/articles: 13
   Items/articles with text: 12

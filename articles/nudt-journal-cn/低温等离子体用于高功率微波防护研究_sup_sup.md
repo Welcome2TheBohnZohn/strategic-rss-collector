@@ -699,7 +699,7 @@ Fig.
 Schematic diagram of the experimental test
 下载:
 全尺寸图片
-(107)
+(109)
 图
 5
 发射功率为170 kW、等离子体未开启情况下的测试结果
@@ -717,7 +717,7 @@ Fig.
 Test results in condition of emission power 144 kW, plasma turned on
 下载:
 全尺寸图片
-(79)
+(80)
 表
 1
 氩等离子体内部碰撞反应方程及类型
@@ -816,11 +816,11 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30294
+30299
 HTML全文浏览量:
-4888
+4893
 PDF下载量:
-10319
+10322
 被引次数:
 0
 图
@@ -893,7 +893,7 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-5979
+9569
 位访客
 总访问量：
 372261482
