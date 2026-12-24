@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-24 14:15:52 UTC
+Generated: 2026-12-24 23:13:08 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 530
+  Links discovered: 529
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -135,29 +135,28 @@ FAILED = Source could not be retrieved
   Start URL: https://t.me/s/MFARussia
   Resolved URL: https://t.me/s/MFARussia
   HTTP: 200
-  Attempted items/articles: 8
-  Items/articles with text: 8
-  Items/articles with dates: 8
-  RSS feed items: 8
+  Attempted items/articles: 9
+  Items/articles with text: 9
+  Items/articles with dates: 9
+  RSS feed items: 9
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
   Retry backoff: 2s
 
-[FAILED] iran-mfa-en - Iran Ministry of Foreign Affairs English
+[OK] iran-mfa-en - Iran Ministry of Foreign Affairs English
   Source type: iran_mfa
   Start URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
   Resolved URL: https://en.mfa.gov.ir/portal/NewsAgencyShow/699
-  HTTP: None
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  HTTP: 200
+  Attempted items/articles: 13
+  Items/articles with text: 12
+  Items/articles with dates: 12
+  RSS feed items: 12
   SSL verification: ON
   Request timeout: 20s
   Max retries: 2
   Retry backoff: 2s
-  Error: Iran MFA archive endpoints could not be retrieved.
 
 [OK] irna-en - IRNA English
   Source type: rss
@@ -294,14 +293,14 @@ Call log:
 [OK] china-defense-news-cn - China National Defense News
   Source type: newspaper
   Start URL: http://www.81.cn/szb_223187/gfbszblb/index.html
-  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-24&paperName=zggfb&paperNumber=01
+  Resolved URL: http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-25&paperName=zggfb&paperNumber=01
   HTTP: 200
-  Links discovered: 264
-  Candidate links/items: 9
-  Attempted items/articles: 9
-  Items/articles with text: 9
-  Items/articles with dates: 9
-  RSS feed items: 9
+  Links discovered: 284
+  Candidate links/items: 16
+  Attempted items/articles: 12
+  Items/articles with text: 12
+  Items/articles with dates: 12
+  RSS feed items: 12
   SSL verification: ON
   Request timeout: 30s
   Max retries: 4
@@ -388,7 +387,7 @@ Call log:
   Retry backoff: 1s
 
 SUMMARY
-Working: 19
+Working: 20
 Fetched but no items: 0
-Failed: 3
+Failed: 2
 Total sources: 22

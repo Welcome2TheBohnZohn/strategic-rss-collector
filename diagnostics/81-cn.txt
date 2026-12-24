@@ -6,12 +6,16 @@ Include regex: 81\.cn/.+/(content|article|index).*|81\.cn/.*\d{6,}
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 530
+All links discovered: 529
 
 === MATCHED CANDIDATES ===
 
+http://www.81.cn/ChinaMilitary/rdxw_208665/16507814.html
+  China vows to continue playing constructive role in restoring peace to Middle East
 http://www.81.cn/ChinaMilitary/rdxw_208665/16507227.html
   China's aircraft carrier group conducts two-month training in distant waters
+http://www.81.cn/ChinaMilitary/rdxw_208665/16507815.html
+  China rescues 4 Malaysian sailors in South China Sea
 http://www.81.cn/jw_208551/16504046.html
   中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》
 http://www.81.cn/js_208592/16507769.html
@@ -22,6 +26,8 @@ http://www.81.cn/ss_208539/16507787.html
   我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务 任务标识向社会公开征集
 http://www.81.cn/jw_208551/16503209.html
   全军学习贯彻党的二十届五中全会精神宣讲首场报告会举行 张升民会见宣讲团成员
+http://www.81.cn/pl_208541/16507822.html
+  聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五
 http://www.81.cn/tp_207717/16506276.html
   第十六届中国航展现场 空军八一飞行表演队拉出6道白烟缅怀英烈告慰先辈
 http://www.81.cn/wj_208567/jdt_208568/16506849.html
@@ -30,8 +36,6 @@ http://www.81.cn/bg_208596/16506851.html
   “扎根林”见证一代代官兵扎根祖国“北极”冻土，立起一座座不倒的岗哨
 http://www.81.cn/lq_208565/jdt_208566/16495601.html
   高效应急保障服务备战打仗——郑州联勤保障中心采购战线求实为战纪实
-http://www.81.cn/yw_208727/16507622.html
-  回望2026·高质量发展这一年丨工业之基蓄底气 大国重器凌云起
 http://www.81.cn/ss_208539/16507764.html
   民营经济代表人士学习贯彻中央经济工作会议精神专题研讨班在京举办
 http://www.81.cn/js_208592/16506831.html
@@ -58,8 +62,6 @@ http://www.81.cn/xx_207779/16507795.html
   总书记的人民情怀 | “以高品质生态环境支撑高质量发展”
 http://www.81.cn/xx_207779/16507762.html
   【讲习所·中国与世界】习近平强调要以伙伴精神发展中欧关系
-http://www.81.cn/ss_208539/16507689.html
-  商务部发布《2026年美国履行世贸组织规则义务情况报告》
 http://www.81.cn/jw_208551/16507025.html
   中央军委主席习近平签署命令 发布《中外联合军事训练条例》
 http://www.81.cn/hj_208557/jdt_208558/16507525.html
@@ -78,18 +80,10 @@ http://www.81.cn/rw_208598/16507666.html
   我眼中的王戟 | 俞芳：王戟是生命不息、冲锋不止的代名词
 http://www.81.cn/lb_208583/jdt_208584/16507466.html
   "这盛世，如咱们所愿"，志愿军老兵触摸国产大飞机激动不已
-http://www.81.cn/yw_208727/16507621.html
-  《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》
-http://www.81.cn/yw_208727/16507620.html
-  最美新时代革命军人风采丨范汉杰：让“无形的枪”弹药充足
-http://www.81.cn/yw_208727/16507626.html
-  以体系治理筑牢飞行安全防线 第四届全军飞行安全年会举行
-http://www.81.cn/yw_208727/16507585.html
-  航天员张志远、黎家盈、齐尚·阿里返回地球后首次公开亮相
-http://www.81.cn/yw_208727/16507647.html
-  奋力开创军事文艺繁荣发展新局面丨用心感受官兵的心灵世界
-http://www.81.cn/yw_208727/16507633.html
-  一级做给一级看、一级带着一级干，身体力行是最有效的示范
+http://www.81.cn/yw_208727/16507836.html
+  失败概率50%，“金牌班组”在“大考”面前交出出色答卷
+http://www.81.cn/yw_208727/16507829.html
+  陆军某综合训练基地以暖心举措帮助新选调官兵加快融入集体
 http://www.81.cn/lj_208555/16505197.html
   不刻意塑造“完美典型”，允许登台者原汁原味分享成长感悟
 http://www.81.cn/hjj_208561/16503085.html
@@ -110,6 +104,12 @@ http://www.81.cn/bq_208581/16500392.html
   空天地融合网络无线通信安全认证：未来通信技术发展必答题
 http://www.81.cn/js_208585/jdt_208586/16469323.html
   随军家属安置工作持续提质增效，一系列务实举措为军属解忧
+http://www.81.cn/yw_208727/16507844.html
+  钱塘江畔，那座浸染英雄鲜血的大桥，那个从未远去的身影
+http://www.81.cn/ss_208539/16507770.html
+  高端访谈丨希望伊中关系不断发展——访伊朗议长卡利巴夫
+http://www.81.cn/bz_208549/16506665.html
+  西部战区空军某雷达站与友邻部队完善常态化对抗训练机制
 
 === ALL DISCOVERED LINKS ===
 
@@ -247,48 +247,46 @@ http://www.81.cn/zt/2026nzt/czsl90zn/index.html
 http://www.81.cn/zt/2026nzt/2026sjhlwdhwzfh/index.html
 https://www.xuexi.cn/
 http://www.81.cn/xxqj_207719/index.html
-http://www.81.cn/jwtt/16507544.html
-  习近平对全国老干部工作作出重要指示
-http://www.81.cn/yw_208727/16507621.html
-  《尺牍情深——习近平书信里的故事》第三集：《勇攀高峰》
+http://www.81.cn/jwtt/16507843.html
+  全军院校推进师资队伍能力转型升级
+http://www.81.cn/yw_208727/16507823.html
+  一见·听取述职报告，习近平主席牵挂港澳发展
 http://www.81.cn/yw_208727/16507754.html
   董军会见沙特国防大臣
-http://www.81.cn/yw_208727/16507618.html
-  回望2026·奋斗强军这一年丨我军"智慧联勤"建设跑出加速度
-http://www.81.cn/yw_208727/16507622.html
-  回望2026·高质量发展这一年丨工业之基蓄底气 大国重器凌云起
-http://www.81.cn/yw_208727/16507620.html
-  最美新时代革命军人风采丨范汉杰：让“无形的枪”弹药充足
-http://www.81.cn/yw_208727/16507626.html
-  以体系治理筑牢飞行安全防线 第四届全军飞行安全年会举行
+http://www.81.cn/yw_208727/16507831.html
+  强军先锋丨“我们的车辙始终通向胜战”
+http://www.81.cn/yw_208727/16507836.html
+  失败概率50%，“金牌班组”在“大考”面前交出出色答卷
+http://www.81.cn/yw_208727/16507824.html
+  参加珠海航展的陆军、海军、空军官兵探讨体系协同之道
+http://www.81.cn/yw_208727/16507826.html
+  强军论坛丨“小联合”也能释放大效能
+http://www.81.cn/yw_208727/16507838.html
+  用党的优良传统涵养党性
+http://www.81.cn/yw_208727/16507842.html
+  奋力开创军事文艺繁荣发展新局面丨让战歌在战位上传唱
+http://www.81.cn/yw_208727/16507840.html
+  掌握思想领导是掌握一切领导的基础
+http://www.81.cn/yw_208727/16507839.html
+  欲察实情应细听深思，把听真话作为一门必修课
+http://www.81.cn/yw_208727/16507844.html
+  钱塘江畔，那座浸染英雄鲜血的大桥，那个从未远去的身影
+http://www.81.cn/yw_208727/16507833.html
+  锐言｜以“综合国力”之名行扩军备战之实
 http://www.81.cn/yw_208727/16507616.html
   八一锐评丨用心用情推动老干部工作创新发展
-http://www.81.cn/yw_208727/16507614.html
-  军报记者基层行丨理论“星火”播撒一线战位
-http://www.81.cn/yw_208727/16507624.html
-  用中华优秀传统文化涵养党性
-http://www.81.cn/yw_208727/16507625.html
-  清风正气歌丨一张借条里的党性答卷
-http://www.81.cn/yw_208727/16507585.html
-  航天员张志远、黎家盈、齐尚·阿里返回地球后首次公开亮相
-http://www.81.cn/yw_208727/16507613.html
-  和有关航天领域专家代表与中外记者见面交流
-http://www.81.cn/yw_208727/16507655.html
-  从甘肃会宁抗震救灾看后备力量体系运用与专业能力建设
-http://www.81.cn/yw_208727/16507631.html
-  新时代基础教育调研行丨面向胜战的自我叩问
-http://www.81.cn/yw_208727/16507647.html
-  奋力开创军事文艺繁荣发展新局面丨用心感受官兵的心灵世界
-http://www.81.cn/yw_208727/16507629.html
-  共话军事医学合作 共筑中非健康防线
-http://www.81.cn/yw_208727/16507630.html
-  日本强推“情报统制”是在开历史倒车
-http://www.81.cn/yw_208727/16507633.html
-  一级做给一级看、一级带着一级干，身体力行是最有效的示范
-http://www.81.cn/yw_208727/16507634.html
-  守住公平公正就是守护兵心士气
-http://www.81.cn/yw_208727/16507641.html
-  “想想前辈是怎样应对严寒的”
+http://www.81.cn/yw_208727/16507837.html
+  从一组热词看我国经济发展动能
+http://www.81.cn/yw_208727/16507828.html
+  武警南阳支队组织“为基层办实事”效果回头看
+http://www.81.cn/yw_208727/16507829.html
+  陆军某综合训练基地以暖心举措帮助新选调官兵加快融入集体
+http://www.81.cn/yw_208727/16507847.html
+  “好故事从哪里来”，一起来听听这个问题的答案
+http://www.81.cn/yw_208727/16507841.html
+  兵眼观潮丨我在空港守“国门”
+http://www.81.cn/yw_208727/16507618.html
+  回望2026·奋斗强军这一年丨我军"智慧联勤"建设跑出加速度
 http://www.81.cn/syjdt/16507799.html
   海报丨以冲锋与坚守 予家国以平安
 http://www.81.cn/syjdt/16507509.html
@@ -311,12 +309,12 @@ http://www.81.cn/xx_207779/16507762.html
   【讲习所·中国与世界】习近平强调要以伙伴精神发展中欧关系
 http://www.81.cn/xx_207779/16507760.html
   央视快评丨努力让广大老干部生活幸福、老有所为
-http://www.81.cn/xx_207779/16507758.html
-  一见·听取述职报告，习近平主席牵挂港澳发展
 http://www.81.cn/xx_207779/16507663.html
   近观2026｜枝叶关情
 http://www.81.cn/xx_207779/16507598.html
   一见·加强全球能源合作，从中国主张到中国贡献
+http://www.81.cn/xx_207779/16507423.html
+  新时代追索返还流失文物工作纪实
 http://tv.81.cn/jbmtd_211970/16507673.html
 https://weibo.com/jfjb
 http://www.81.cn/byds_206407/byds_206410/16507510.html
@@ -353,6 +351,10 @@ http://www.81.cn/fyr/16507393.html
   外交部：愿根据厄瓜多尔灾情继续提供力所能及帮助
 http://www.81.cn/fyr/16507368.html
   外交部：中俄双边贸易额预计再创历史新高
+http://www.81.cn/ss_208539/16507819.html
+  格鲁吉亚总理：中国是值得信赖的伙伴
+http://www.81.cn/ss_208539/16507803.html
+  日本扩军举动对地区及世界稳定构成威胁
 http://www.81.cn/ss_208539/16507800.html
   现场直击｜日法院轻判村田晃大引广泛质疑
 http://www.81.cn/ss_208539/16507798.html
@@ -371,10 +373,6 @@ http://www.81.cn/ss_208539/16507770.html
   高端访谈丨希望伊中关系不断发展——访伊朗议长卡利巴夫
 http://www.81.cn/ss_208539/16507764.html
   民营经济代表人士学习贯彻中央经济工作会议精神专题研讨班在京举办
-http://www.81.cn/ss_208539/16507757.html
-  第172次中老缅泰湄公河联合巡逻执法行动启动
-http://www.81.cn/ss_208539/16507689.html
-  商务部发布《2026年美国履行世贸组织规则义务情况报告》
 http://www.81.cn/zt/2023nzt/xxgcxjpxsdzgtsshzysxztjy/index.html
 http://www.81.cn/zt/2023nzt/flsxjjbnmbjkjcsjyljd/index.html
 http://www.81.cn/bz_208549/jdt_208550/16507145.html
@@ -583,6 +581,8 @@ http://www.81.cn/ll_208543/16506687.html
   用中华优秀传统文化涵养党性
 http://www.81.cn/pl_208541/jdt_208542/16507128.html
   漫评丨国际舞台受冷落？日本网民吵来吵去也没吵明白
+http://www.81.cn/pl_208541/16507822.html
+  聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五
 http://www.81.cn/pl_208541/16507129.html
   八一锐评丨越是棘手，越不能撒手
 http://www.81.cn/pl_208541/16507049.html
@@ -591,8 +591,6 @@ http://www.81.cn/pl_208541/16506937.html
   八一锐评丨年终总结报告贵在实
 http://www.81.cn/pl_208541/16506970.html
   强军论坛丨恢复和弘扬人民军队优良传统
-http://www.81.cn/pl_208541/16506908.html
-  新华社评论员：把准经济工作正确政治方向
 http://www.81.cn/wh_208575/jdt_208576/16506616.html
   走向世界舞台的中国军队丨科技赋能维和 无人装备显威
 http://www.81.cn/wh_208575/16506830.html
@@ -768,6 +766,8 @@ http://www.81.cn/bq_208581/16500392.html
   空天地融合网络无线通信安全认证：未来通信技术发展必答题
 http://www.81.cn/kt/jdt_208603/16503133.html
   带你沉浸式回顾神舟二十四号发射全过程
+http://www.81.cn/kt/16507816.html
+  我国成功发射遥感五十一号01-03星
 http://www.81.cn/kt/16507794.html
   我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务 任务标识向社会公开征集
 http://www.81.cn/kt/16507586.html
@@ -776,8 +776,6 @@ http://www.81.cn/kt/16507554.html
   航天员和有关航天领域专家代表与中外记者见面交流
 http://www.81.cn/kt/16507132.html
   我国成功发射遥感五十号05星
-http://www.81.cn/kt/16506299.html
-  我国成功发射中国移动03星、泰景六号卫星
 http://www.81.cn/wj_208604/jdt_208605/16472973.html
   法国陆军加快推动无人作战力量建设
 http://www.81.cn/wj_208604/16507654.html
@@ -804,6 +802,8 @@ http://www.81.cn/jy_208587/16502584.html
   海军军医大学组织院士专家深入海防一线为官兵巡诊
 http://www.81.cn/lb_208583/jdt_208584/16507466.html
   "这盛世，如咱们所愿"，志愿军老兵触摸国产大飞机激动不已
+http://www.81.cn/lb_208583/16507804.html
+  “只要军号在响，我们使命必达！”
 http://www.81.cn/lb_208583/16507745.html
   安徽省淮南市退役军人事务部门帮助八旬老兵寻访战友
 http://www.81.cn/lb_208583/16507681.html
@@ -812,8 +812,6 @@ http://www.81.cn/lb_208583/16506760.html
   “老兵永远跟党走”主题宣讲活动五年记事
 http://www.81.cn/lb_208583/16506510.html
   循着先辈足迹，老兵在大漠戈壁感悟红色精神
-http://www.81.cn/lb_208583/16506509.html
-  不负老兵泪光里的期盼
 http://www.81.cn/js_208585/jdt_208586/16469323.html
   随军家属安置工作持续提质增效，一系列务实举措为军属解忧
 http://www.81.cn/js_208585/16506859.html
@@ -828,6 +826,10 @@ http://www.81.cn/js_208585/16497332.html
   父亲的荣耀
 http://eng.chinamil.com.cn/2025xb/H_251454/F_251457/16507777.html
   Submarines cruise at surface
+http://www.81.cn/ChinaMilitary/rdxw_208665/16507814.html
+  China vows to continue playing constructive role in restoring peace to Middle East
+http://www.81.cn/ChinaMilitary/rdxw_208665/16507815.html
+  China rescues 4 Malaysian sailors in South China Sea
 http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507781.html
   Chinese PLA Support Base in Djibouti hosts 6th "Horn of East Africa" International Medical Forum
 http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507606.html
@@ -836,10 +838,6 @@ http://www.81.cn/ChinaMilitary/rdxw_208665/16507227.html
   China's aircraft carrier group conducts two-month training in distant waters
 http://eng.chinamil.com.cn/2025xb/M_251449/V_251467/16507535.html
   Multi-type army helicopters conduct strike, rescue training
-http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507235.html
-  Chinese navy hospital ship arrives in Kenya for medical mission
-http://eng.chinamil.com.cn/2025xb/H_251454/L_251456/16507220.html
-  25th Chinese Peacekeeping Contingent to UNIFIL Fully Deployed
 http://eng.chinamil.com.cn/2025xb/B/16507793.html
   Why is Türkiye shifting its arms procurement plans?
 http://eng.chinamil.com.cn/2025xb/B/16507573.html

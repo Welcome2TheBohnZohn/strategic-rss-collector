@@ -1,67 +1,95 @@
 {
-  "issue_date": "2026-12-24",
+  "issue_date": "2026-12-25",
   "issue_pages": [
     {
       "paper_number": "01",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-24&paperName=zggfb&paperNumber=01",
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-25&paperName=zggfb&paperNumber=01",
       "links": 71,
       "article_links": 3
     },
     {
       "paper_number": "02",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-24&paperName=zggfb&paperNumber=02",
-      "links": 75,
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-25&paperName=zggfb&paperNumber=02",
+      "links": 73,
       "article_links": 4
     },
     {
       "paper_number": "03",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-24&paperName=zggfb&paperNumber=03",
-      "links": 51,
-      "article_links": 0
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-25&paperName=zggfb&paperNumber=03",
+      "links": 71,
+      "article_links": 5
     },
     {
       "paper_number": "04",
-      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-24&paperName=zggfb&paperNumber=04",
-      "links": 67,
-      "article_links": 2
+      "url": "http://www.81.cn/szb_223187/gfbszblb/index.html?paperDate=2026-12-25&paperName=zggfb&paperNumber=04",
+      "links": 69,
+      "article_links": 4
     }
   ],
   "candidates": [
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=01&articleid=993116",
-      "anchor_title": "生命通道上的“民兵速度”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=01&articleid=993196",
+      "anchor_title": "走在阳光铺就的大路上"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=01&articleid=993115",
-      "anchor_title": "身边有课堂 浸润于日常"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=01&articleid=993195",
+      "anchor_title": "优中选优，加强梯队建设"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=01&articleid=993118",
-      "anchor_title": "“门外汉”变为“专武能手”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=01&articleid=993199",
+      "anchor_title": "红色名村成为国防课堂"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=02&articleid=993106",
-      "anchor_title": "留住军民同心的红色记忆"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=02&articleid=993186",
+      "anchor_title": "“老兵河长”守护家乡碧水长流"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=02&articleid=993107",
-      "anchor_title": "“见着了，心里就踏实了”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=02&articleid=993185",
+      "anchor_title": "簇簇火把映同心"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=02&articleid=993109",
-      "anchor_title": "人机协同 高效处置"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=02&articleid=993188",
+      "anchor_title": "直指问题 务求实效"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=02&articleid=993111",
-      "anchor_title": "哈达献给“金珠玛米”"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=02&articleid=993189",
+      "anchor_title": "红纸上的牵挂"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=04&articleid=993112",
-      "anchor_title": "雁宿崖歼灭战"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=03&articleid=993200",
+      "anchor_title": "行走在广昌路上"
     },
     {
-      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-24&paperNumber=04&articleid=993113",
-      "anchor_title": "行军手稿里的红军信仰"
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=03&articleid=993201",
+      "anchor_title": "火焰的温度"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=03&articleid=993202",
+      "anchor_title": "老君坡的黎明静悄悄"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=03&articleid=993203",
+      "anchor_title": "留在边防线上的脚印"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=03&articleid=993204",
+      "anchor_title": "一曲映山红"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=04&articleid=993191",
+      "anchor_title": "全球军售额创新高折射安全焦虑"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=04&articleid=993192",
+      "anchor_title": "加拿大谋建海外情报网"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=04&articleid=993193",
+      "anchor_title": "丹麦新巡逻舰造价暴涨"
+    },
+    {
+      "url": "http://www.81.cn/szb_223187/gfbszbxq/index.html?paperName=zggfb&paperDate=2026-12-25&paperNumber=04&articleid=993194",
+      "anchor_title": "欧盟跨境军运规则难保重装畅行"
     }
   ]
 }
