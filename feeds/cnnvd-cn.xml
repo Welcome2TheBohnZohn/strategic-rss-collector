@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Thu, 24 Dec 2026 06:26:13 +0000</lastBuildDate><item><title>CNNVD-2026-91483335 - Samba 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335</guid><description>Samba 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:45
-CNNVD编号: CNNVD-2026-91483335</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335&lt;/p&gt;&lt;pre&gt;Samba 缓冲区错误漏洞
-危害等级: 高危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:45
-CNNVD编号: CNNVD-2026-91483335&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54953877 - Samba 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877</guid><description>Samba 授权问题漏洞
-危害等级: 高危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:14
-CNNVD编号: CNNVD-2026-54953877</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877&lt;/p&gt;&lt;pre&gt;Samba 授权问题漏洞
-危害等级: 高危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:14
-CNNVD编号: CNNVD-2026-54953877&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-78323171 - openstack 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171</guid><description>openstack 授权问题漏洞
-危害等级: 超危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:51:22
-CNNVD编号: CNNVD-2026-78323171</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171&lt;/p&gt;&lt;pre&gt;openstack 授权问题漏洞
-危害等级: 超危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:51:22
-CNNVD编号: CNNVD-2026-78323171&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-99463511 - WordPress Ultimate Member 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511</guid><description>WordPress Ultimate Member 信息泄露漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Thu, 24 Dec 2026 14:15:52 +0000</lastBuildDate><item><title>CNNVD-2026-22027733 - WordPress Appointment Hour Booking 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22027733</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22027733</guid><description>WordPress Appointment Hour Booking 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:47:07
-CNNVD编号: CNNVD-2026-99463511</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511&lt;/p&gt;&lt;pre&gt;WordPress Ultimate Member 信息泄露漏洞
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:46:43
+CNNVD编号: CNNVD-2026-22027733</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-22027733&lt;/p&gt;&lt;pre&gt;WordPress Appointment Hour Booking 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:47:07
-CNNVD编号: CNNVD-2026-99463511&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54081964 - System Security Services Daemon 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964</guid><description>System Security Services Daemon 输入验证错误漏洞
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:46:43
+CNNVD编号: CNNVD-2026-22027733&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-46122878 - Grafana OSS 输出处理不当漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46122878</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46122878</guid><description>Grafana OSS 输出处理不当漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:23:58
+CNNVD编号: CNNVD-2026-46122878</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46122878&lt;/p&gt;&lt;pre&gt;Grafana OSS 输出处理不当漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:23:58
+CNNVD编号: CNNVD-2026-46122878&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-83238597 - WordPress eCommerce Product Catalog SQL注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-83238597</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-83238597</guid><description>WordPress eCommerce Product Catalog SQL注入漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:23:34
+CNNVD编号: CNNVD-2026-83238597</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-83238597&lt;/p&gt;&lt;pre&gt;WordPress eCommerce Product Catalog SQL注入漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:23:34
+CNNVD编号: CNNVD-2026-83238597&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-33927203 - WordPress Gmedia Photo Gallery 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33927203</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33927203</guid><description>WordPress Gmedia Photo Gallery 跨站脚本漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:22:56
+CNNVD编号: CNNVD-2026-33927203</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33927203&lt;/p&gt;&lt;pre&gt;WordPress Gmedia Photo Gallery 跨站脚本漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:22:56
+CNNVD编号: CNNVD-2026-33927203&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-34203661 - Osmocom libosmo-netif 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-34203661</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-34203661</guid><description>Osmocom libosmo-netif 输入验证错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:20:12
+CNNVD编号: CNNVD-2026-34203661</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-34203661&lt;/p&gt;&lt;pre&gt;Osmocom libosmo-netif 输入验证错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:20:12
+CNNVD编号: CNNVD-2026-34203661&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-33996058 - Natural Language Toolkit nltk/nltk 资源管理错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33996058</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33996058</guid><description>Natural Language Toolkit nltk/nltk 资源管理错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:39
+CNNVD编号: CNNVD-2026-33996058</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33996058&lt;/p&gt;&lt;pre&gt;Natural Language Toolkit nltk/nltk 资源管理错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:39
+CNNVD编号: CNNVD-2026-33996058&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-12848401 - infosave2007 Amnezia VPN 会话机制问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12848401</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12848401</guid><description>infosave2007 Amnezia VPN 会话机制问题漏洞
+危害等级: 低危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:35
+CNNVD编号: CNNVD-2026-12848401</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12848401&lt;/p&gt;&lt;pre&gt;infosave2007 Amnezia VPN 会话机制问题漏洞
+危害等级: 低危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:35
+CNNVD编号: CNNVD-2026-12848401&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-28528024 - WordPress Pods SQL注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28528024</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28528024</guid><description>WordPress Pods SQL注入漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:34
+CNNVD编号: CNNVD-2026-28528024</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28528024&lt;/p&gt;&lt;pre&gt;WordPress Pods SQL注入漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:34
+CNNVD编号: CNNVD-2026-28528024&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-33734993 - Natural Language Toolkit nltk/nltk 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33734993</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33734993</guid><description>Natural Language Toolkit nltk/nltk 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:46:52
-CNNVD编号: CNNVD-2026-54081964</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964&lt;/p&gt;&lt;pre&gt;System Security Services Daemon 输入验证错误漏洞
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:33
+CNNVD编号: CNNVD-2026-33734993</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-33734993&lt;/p&gt;&lt;pre&gt;Natural Language Toolkit nltk/nltk 信息泄露漏洞
 危害等级: 中危
-发布时间：2026-12-24 | 更新时间: 2026-12-24 10:46:52
-CNNVD编号: CNNVD-2026-54081964&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16807095 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
-CNNVD编号: CNNVD-2026-16807095</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
-CNNVD编号: CNNVD-2026-16807095&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-59814997 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-24 12:40:32
-CNNVD编号: CNNVD-2026-59814997</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-24 12:40:32
-CNNVD编号: CNNVD-2026-59814997&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-97626460 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:37
-CNNVD编号: CNNVD-2026-97626460</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:37
-CNNVD编号: CNNVD-2026-97626460&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-84093725 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:36
-CNNVD编号: CNNVD-2026-84093725</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-84093725&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:36
-CNNVD编号: CNNVD-2026-84093725&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-95936139 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:35
-CNNVD编号: CNNVD-2026-95936139</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:35
-CNNVD编号: CNNVD-2026-95936139&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:33
+CNNVD编号: CNNVD-2026-33734993&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-55526960 - AIDotNet OpenDeepWiki 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55526960</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55526960</guid><description>AIDotNet OpenDeepWiki 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:32
+CNNVD编号: CNNVD-2026-55526960</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-55526960&lt;/p&gt;&lt;pre&gt;AIDotNet OpenDeepWiki 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 16:14:32
+CNNVD编号: CNNVD-2026-55526960&lt;/pre&gt;</content:encoded></item></channel></rss>

@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 243
+All links discovered: 242
 
 === MATCHED CANDIDATES ===
 
@@ -119,7 +119,6 @@ http://www.mod.gov.cn/zjlm/wzdt_226173/index.html
   网站地图
 http://www.mod.gov.cn/zjlm/ssjgym/index.html
   搜索
-http://www.81.cn/zt/2026nzt/fjxzcjgxsdqzzhrmghgcl77zn/index.html
 http://www.mod.gov.cn
   首页
 http://www.mod.gov.cn/gfbw/gc/index.html
@@ -324,14 +323,14 @@ http://www.mod.gov.cn/gfbw/qwfb/16506712.html
   中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示
 http://www.mod.gov.cn/gfbw/qwfb/16506049.html
   2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16507755.html
+  董军会见沙特国防大臣
 http://www.mod.gov.cn/gfbw/qwfb/16507378.html
   三部门联合下发通知要求做好新年春节期间拥军优属拥政爱民工作
 http://www.mod.gov.cn/gfbw/qwfb/16506043.html
   中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/qwfb/16506045.html
   中国国防部将举办上海合作组织高级军官研讨班
-http://www.mod.gov.cn/gfbw/qwfb/16507524.html
-  人民军队的根和魂全面强固
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16504886.html
@@ -497,7 +496,7 @@ http://www.mod.gov.cn/material/fonts/icomoon.svg?v3lc3l
 http://www.mod.gov.cn/material/js/es5-sham.min.js
 http://www.mod.gov.cn/material/js/es5-shim.min.js
 http://www.mod.gov.cn/ysym_243892/Ibbgdtsy/index.html
-http://www.mod.gov.cn/template/tenant207/t179/img/env-header-xs-2026-10.jpg
+http://www.mod.gov.cn/template/tenant207/t179/img/env-header-xs-2027.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/logo.png
 http://www.mod.gov.cn/template/tenant207/t179/img/logo-i.png
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/21/16507094_46abd89892bff6f0853a7d25853bd848.jpg
