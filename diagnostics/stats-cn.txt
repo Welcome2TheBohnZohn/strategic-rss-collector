@@ -16,6 +16,8 @@ https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html
   《中国妇女发展纲要（2021—2030年）》中期统计监测报告
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html
   《中国儿童发展纲要（2021—2030年）》中期统计监测报告
+https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html
+  2026年12月中旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html
   2026年11月份70个大中城市商品住宅销售价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html
@@ -36,8 +38,6 @@ https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html
   11月份经济运行总体平稳 向新向优态势明显
 https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html
   国家统计局关于2026年粮食产量数据的公告
-https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html
-  2026年11月中国采购经理指数运行情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html
   2026年11月份能源生产情况
 
@@ -71,6 +71,8 @@ https://www.stats.gov.cn/zt_18555/
   专题
 https://www.stats.gov.cn/sj/zxfb/
   数据发布
+https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html
+  2026年12月中旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html
   11月份经济运行总体平稳 向新向优态势明显
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
@@ -99,8 +101,6 @@ https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html
   《中国妇女发展纲要（2021—2030年）》中期统计监测报告
 https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965971.html
   《中国儿童发展纲要（2021—2030年）》中期统计监测报告
-https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html
-  2026年11月中国采购经理指数运行情况
 http://www.gov.cn/
   中央人民政府门户网站
 http://www.fmprc.gov.cn/

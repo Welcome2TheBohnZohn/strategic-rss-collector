@@ -1,5 +1,35 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Wed, 23 Dec 2026 23:15:12 +0000</lastBuildDate><item><title>CNNVD-2026-16807095 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</guid><description>Linux kernel 安全漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Thu, 24 Dec 2026 06:26:13 +0000</lastBuildDate><item><title>CNNVD-2026-91483335 - Samba 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335</guid><description>Samba 缓冲区错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:45
+CNNVD编号: CNNVD-2026-91483335</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-91483335&lt;/p&gt;&lt;pre&gt;Samba 缓冲区错误漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:45
+CNNVD编号: CNNVD-2026-91483335&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54953877 - Samba 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877</guid><description>Samba 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:14
+CNNVD编号: CNNVD-2026-54953877</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54953877&lt;/p&gt;&lt;pre&gt;Samba 授权问题漏洞
+危害等级: 高危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:52:14
+CNNVD编号: CNNVD-2026-54953877&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-78323171 - openstack 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171</guid><description>openstack 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:51:22
+CNNVD编号: CNNVD-2026-78323171</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-78323171&lt;/p&gt;&lt;pre&gt;openstack 授权问题漏洞
+危害等级: 超危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:51:22
+CNNVD编号: CNNVD-2026-78323171&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-99463511 - WordPress Ultimate Member 信息泄露漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511</guid><description>WordPress Ultimate Member 信息泄露漏洞
+危害等级: 中危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:47:07
+CNNVD编号: CNNVD-2026-99463511</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-99463511&lt;/p&gt;&lt;pre&gt;WordPress Ultimate Member 信息泄露漏洞
+危害等级: 中危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:47:07
+CNNVD编号: CNNVD-2026-99463511&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54081964 - System Security Services Daemon 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964</guid><description>System Security Services Daemon 输入验证错误漏洞
+危害等级: 中危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:46:52
+CNNVD编号: CNNVD-2026-54081964</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54081964&lt;/p&gt;&lt;pre&gt;System Security Services Daemon 输入验证错误漏洞
+危害等级: 中危
+发布时间：2026-12-24 | 更新时间: 2026-12-24 10:46:52
+CNNVD编号: CNNVD-2026-54081964&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-16807095 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095</guid><description>Linux kernel 安全漏洞
 危害等级: 超危
 发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
 CNNVD编号: CNNVD-2026-16807095</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-16807095&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
@@ -7,10 +37,10 @@ CNNVD编号: CNNVD-2026-16807095</description><content:encoded>&lt;p&gt;&lt;stro
 发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:44
 CNNVD编号: CNNVD-2026-16807095&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-59814997 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997</guid><description>Linux kernel 安全漏洞
 危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:43
+发布时间：2026-12-23 | 更新时间: 2026-12-24 12:40:32
 CNNVD编号: CNNVD-2026-59814997</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-59814997&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
 危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:43
+发布时间：2026-12-23 | 更新时间: 2026-12-24 12:40:32
 CNNVD编号: CNNVD-2026-59814997&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-97626460 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97626460</guid><description>Linux kernel 安全漏洞
 危害等级: 超危
 发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:37
@@ -29,34 +59,4 @@ CNNVD编号: CNNVD-2026-84093725&lt;/pre&gt;</content:encoded></item><item><titl
 CNNVD编号: CNNVD-2026-95936139</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-95936139&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
 危害等级: 超危
 发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:35
-CNNVD编号: CNNVD-2026-95936139&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-48771334 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:32
-CNNVD编号: CNNVD-2026-48771334</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-48771334&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:32
-CNNVD编号: CNNVD-2026-48771334&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-45159963 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:30
-CNNVD编号: CNNVD-2026-45159963</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45159963&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:30
-CNNVD编号: CNNVD-2026-45159963&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-46848086 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:29
-CNNVD编号: CNNVD-2026-46848086</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-46848086&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:29
-CNNVD编号: CNNVD-2026-46848086&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-28261318 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:27
-CNNVD编号: CNNVD-2026-28261318</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-28261318&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:27
-CNNVD编号: CNNVD-2026-28261318&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-35514168 - Linux kernel 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168</guid><description>Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:23
-CNNVD编号: CNNVD-2026-35514168</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-35514168&lt;/p&gt;&lt;pre&gt;Linux kernel 安全漏洞
-危害等级: 超危
-发布时间：2026-12-23 | 更新时间: 2026-12-23 17:22:23
-CNNVD编号: CNNVD-2026-35514168&lt;/pre&gt;</content:encoded></item></channel></rss>
+CNNVD编号: CNNVD-2026-95936139&lt;/pre&gt;</content:encoded></item></channel></rss>
