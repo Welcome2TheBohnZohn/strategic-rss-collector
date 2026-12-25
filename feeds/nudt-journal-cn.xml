@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>National University of Defense Technology Journal</title><link>https://journal.nudt.edu.cn/</link><description>Generated RSS feed for National University of Defense Technology Journal</description><language>zh-CN</language><lastBuildDate>Fri, 25 Dec 2026 14:06:25 +0000</lastBuildDate><item><title>喜报｜《国防科技大学学报》再度入选“百佳科技期刊”，斩获视频摘要双奖，期刊影响力创历史新高</title><link>https://mp.weixin.qq.com/s/icxaI3VLWZrYlSYNZhWJaw</link><guid isPermaLink="false">https://mp.weixin.qq.com/s/icxaI3VLWZrYlSYNZhWJaw</guid><pubDate>Thu, 12 Nov 2026 01:12:00 +0000</pubDate><description>近日， 中国高校科技期刊研究会第30次学术会议（2026年度）在江苏省苏州市召开 。会议期间公布了多项年度奖项评选结果，国防科技大学学报荣获数项荣誉：入选“ 2026 年度中国高校科技期刊建设示范案例库・百佳科技期刊”，同时在第三届 “中国高校科技期刊建设示范案例库・金钥 / 银钥 / 铜钥视频摘要”评选中斩获金钥、铜钥两项奖项。
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>National University of Defense Technology Journal</title><link>https://journal.nudt.edu.cn/</link><description>Generated RSS feed for National University of Defense Technology Journal</description><language>zh-CN</language><lastBuildDate>Fri, 25 Dec 2026 23:10:36 +0000</lastBuildDate><item><title>喜报｜《国防科技大学学报》再度入选“百佳科技期刊”，斩获视频摘要双奖，期刊影响力创历史新高</title><link>https://mp.weixin.qq.com/s/icxaI3VLWZrYlSYNZhWJaw</link><guid isPermaLink="false">https://mp.weixin.qq.com/s/icxaI3VLWZrYlSYNZhWJaw</guid><pubDate>Thu, 12 Nov 2026 01:12:00 +0000</pubDate><description>近日， 中国高校科技期刊研究会第30次学术会议（2026年度）在江苏省苏州市召开 。会议期间公布了多项年度奖项评选结果，国防科技大学学报荣获数项荣誉：入选“ 2026 年度中国高校科技期刊建设示范案例库・百佳科技期刊”，同时在第三届 “中国高校科技期刊建设示范案例库・金钥 / 银钥 / 铜钥视频摘要”评选中斩获金钥、铜钥两项奖项。
 
 此前，《中国学术期刊影响因子年报（自然科学与工程技术・2026 版）》正式发布，《国防科技大学学报》入选该年报统计源期刊， 期刊影响力数据创历史新高。
 
@@ -3027,7 +3027,8 @@ S
 u
 i
 =
-\begin{equation}λ_{i}\end{equation}
+λ
+i
 u
 i
 ，
@@ -3041,7 +3042,8 @@ a
 i
 =
 p
-\begin{equation}_{i}^{T}\end{equation}
+i
+T
 ·
 u
 1
@@ -3137,25 +3139,36 @@ w
 u
 2
 的坐标值为
-\begin{equation}b_{j}\end{equation}
+b
+j
 =
 p
-\begin{equation}_{j}^{T}\end{equation}
+j
+T
 ·
 u
 2
 =[
-\begin{equation}x_{i}\end{equation}
+x
+i
 ,
-\begin{equation}y_{i}\end{equation}
+y
+i
 ,
-\begin{equation}z_{i}\end{equation}
+z
+i
 ][
-\begin{equation}u_{x2}\end{equation}
+u
+x
+2
 ,
-\begin{equation}u_{y2}\end{equation}
+u
+y
+2
 ,
-\begin{equation}u_{z2}\end{equation}
+u
+z
+2
 ]
 T
 ，
@@ -3193,11 +3206,14 @@ u
 u
 2
 所构成的平面上，计算出所有聚类对应的法向离散度后，将其按降序排列：
-\begin{equation}σ_{1}\end{equation}
+σ
+1
 ≥
-\begin{equation}σ_{2}\end{equation}
+σ
+2
 ≥···≥
-\begin{equation}σ_{N}\end{equation}
+σ
+N
 ，选取离散度最大的前
 n
 个聚类判定为型面聚类，从而在聚类结果中成功分离并排除了流道线测点的干扰，得到聚类分层结果
@@ -3345,7 +3361,8 @@ p
 )
 （7）
 式中，
-\begin{equation}C_{p}\end{equation}
+C
+p
 是最接近质心
 c
 p
@@ -3836,7 +3853,8 @@ i
 m
 -1。
 2）在测点序列遍历过程中，通过计算相邻点间的欧氏距离并与预设阈值进行比较，实现测点段的初步划分。算法将点间距与阈值进行比较，若小于等于阈值，即
-\begin{equation}d_{i}\end{equation}
+d
+i
 ≤
 d
 ，则执行将当前测点
@@ -4071,7 +4089,10 @@ u
 u
 1
 ,···,
-\begin{equation}u_{n+4}\end{equation}
+u
+n
++
+4
 ]为节点矢量，根据皮格尔提出的平均技术，得到节点矢量的方程：
 （13）
 将节点值进一步代入式（12），得到如下方程：
@@ -4330,9 +4351,13 @@ L
 置入初始化队列，从队列中取出边界边，每次迭代中，处理队列首边界边，并通过邻接三角形
 S
 获取候选边
-\begin{equation}e_{i1}\end{equation}
+e
+i
+1
 、
-\begin{equation}e_{i2}\end{equation}
+e
+i
+2
 ，在两个边邻接三角形集合中删除
 S
 。更新这些边的邻接关系后，将新生成的合格边界边重新入队。通过这种动态的边界扩展与更新，最终收敛于能够精确表征点云外轮廓的凹包
@@ -4383,13 +4408,16 @@ LastPt
 2）对
 F
 中点
-\begin{equation}f_{i}\end{equation}
+f
+i
 ：若
-\begin{equation}f_{i}\end{equation}
+f
+i
 的首节点等于
 LastPt
 ，则将
-\begin{equation}f_{i}\end{equation}
+f
+i
 插入
 R
 的最后端，
@@ -4397,13 +4425,16 @@ F
 =
 F
 -
-\begin{equation}f_{i}\end{equation}
+f
+i
 ；若
-\begin{equation}f_{i}\end{equation}
+f
+i
 的尾节点等于
 LastPt
 ，则将
-\begin{equation}f_{i}\end{equation}
+f
+i
 调换方向，插入
 R
 的最后端，
@@ -4411,13 +4442,16 @@ F
 =
 F
 -
-\begin{equation}f_{i}\end{equation}
+f
+i
 ；若
-\begin{equation}f_{i}\end{equation}
+f
+i
 的尾节点等于
 FirstPt
 ，则将
-\begin{equation}f_{i}\end{equation}
+f
+i
 插入
 R
 的最前端，
@@ -4425,13 +4459,16 @@ F
 =
 F
 -
-\begin{equation}f_{i}\end{equation}
+f
+i
 ；若
-\begin{equation}f_{i}\end{equation}
+f
+i
 的首节点等于
 FirstPt
 ，则需先反转该边方向再将
-\begin{equation}f_{i}\end{equation}
+f
+i
 加入
 R
 末端，
@@ -4439,7 +4476,8 @@ F
 =
 F
 -
-\begin{equation}f_{i}\end{equation}
+f
+i
 。重复上述搜索与连接步骤，直至集合
 F
 为空。
@@ -5056,7 +5094,8 @@ F
 ζ
 0
 ,
-\begin{equation}μ_{0}\end{equation}
+μ
+0
 &amp;gt;0,
 k
 =1，程序据此初始点计算目标函数的当前梯度
@@ -5091,7 +5130,8 @@ k
 ζ
 k
 )+
-\begin{equation}μ_{k}\end{equation}
+μ
+k
 I
 ，若
 B
@@ -5166,7 +5206,8 @@ F
 k
 ) 为当前轮迭代目标函数的变化值，
 Δ
-\begin{equation}m_{k}\end{equation}
+m
+k
 (
 ζ
 k
@@ -6045,7 +6086,28 @@ Cai Shuyu, Hao Fengwei, Shi Tao. Partition based on features of neighborhood poi
 苟宸, 廖晓波, 李通, 等. 复杂空心涡轮叶片点云快速配准[J]. 光学精密工程, 2025, 33(5): 829-838.
 Gou Chen, Liao Xiaobo, Li Tong, et al. Fast registration of point cloud of complex hollow turbine blade[J]. Optics and Precision Engineering, 2025, 33(5): 829-838. (in Chinese)
 Xia Zenglong, Fan Zhengjie, Mei Xuesong, et al. Accurate reconstruction of turbine blade point cloud and multiple point cloud registration based on structured light[J]. Measurement, 2025, 242: 115897.
-Ramasubramanian V, Paliwal K K. An efficien&lt;/pre&gt;</content:encoded></item><item><title>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</guid><description>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;
+Ramasubramanian V, Paliwal K K. An efficient approximation-elimination algorithm for fast nearest-neighbour search based on a spherical distance coordinate formulation[J]. Pattern Recognition Letters, 1992, 13(7): 471-480.
+Huang Fuchun, Zhu Yanfei, Zhou Zhili. Irregular euclidean distance constellation design for quadrature index modulation[J]. IEEE Communications Letters, 2023, 27(11): 2928-2932.
+作者投稿
+投稿指南
+联系我们
+公众号
+返回顶部
+扫码关注
+官方微信
+您是今天第
+位访客
+总访问量：
+375546039
+电话：
+0731-87028030
+邮箱:journal@nudt.edu.cn
+地址：湖南省长沙市开福区德雅路109号
+邮政编码：410073
+备案号 
+：
+湘ICP备09019258号
+技术支持：北京勤云科技发展有限公司&lt;/pre&gt;</content:encoded></item><item><title>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;</title><link>http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</link><guid isPermaLink="false">http://journal.nudt.edu.cn/gfkjdxxb/article/html/202306011?tab=abstract</guid><description>低温等离子体用于高功率微波防护研究&lt;sup&gt;&lt;/sup&gt;
 EI•CA•INSPEC•JST•SCOPUS
 中文核心期刊•CSCD•WJCI
 首页
@@ -6911,13 +6973,12 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30335
+30339
 HTML全文浏览量:
-4933
+4937
 PDF下载量:
-10338
+10343
 被引次数:
-0
 图
 1
 高功率微波与柱状等离子体阵列相互作用的仿真计算模型示意图
@@ -6988,7 +7049,7 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-16034
+4143
 位访客
 总访问量：
 375546039
