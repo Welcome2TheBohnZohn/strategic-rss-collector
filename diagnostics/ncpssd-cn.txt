@@ -6,7 +6,7 @@ Include regex: ncpssd\.cn/.+
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 195
+All links discovered: 197
 
 === MATCHED CANDIDATES ===
 
@@ -179,6 +179,7 @@ https://www.ncpssd.cn/message?id=18622
   积极助力现代公共文化服务体系建设 ——国家哲学社会科学文献中心走进贵州省“两会”
 https://www.ncpssd.cn/message?id=18580
   国家哲学社会科学文献中心为贵阳市“两会”提供学术资源服务
+https://thought.ncpssd.cn/
 https://www.ncpssd.cn/journal/secure/details?params=bWhObEFJNkdDQUZWd0Z5RUZkeDM0UEVJUE8yTmpKZDFHMElFUUNUR0MyWT0
   经济研究 2026
   / 11
@@ -319,6 +320,7 @@ https://ft.ncpssd.cn/image/get/npssd/column?url=img/1797384960095.jpg
 https://ft.ncpssd.cn/image/get/npssd/column?url=img/1796272423573.jpg
 https://ft.ncpssd.cn/image/get/npssd/column?url=img/1796272377017.jpg
 https://ft.ncpssd.cn/image/get/npssd/topic?url=img/1758001813519.jpg
+https://www.ncpssd.cn/images/zhuanti/xsx_in_3.png
 https://ft.ncpssd.cn/image/get/npssd/topic?url=img/1763085826266.jpg
 https://www.ncpssd.cn/images/word1.png
 https://ft.ncpssd.cn/image/get/qwcover/2026/11/95645X.jpg

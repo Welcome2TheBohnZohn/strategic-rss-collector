@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-24 23:13:08 UTC
+Generated: 2026-12-25 06:25:24 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -229,28 +229,53 @@ Call log:
   - navigating to "https://norincogroup.com.cn/", waiting until "domcontentloaded"
 
 
-[OK] cssc-cn - China State Shipbuilding Corporation
+[FAILED] cssc-cn - China State Shipbuilding Corporation
   Source type: browser
   Start URL: http://www.cssc.net.cn/n5/n18/index.html
   Resolved URL: http://www.cssc.net.cn/n5/n18/index.html
-  HTTP: 200
-  Links discovered: 290
-  Candidate links/items: 10
-  Attempted items/articles: 10
-  Items/articles with text: 10
-  Items/articles with dates: 10
-  RSS feed items: 10
+  HTTP: None
+  Links discovered: 0
+  Candidate links/items: 0
+  Attempted items/articles: 0
+  Items/articles with text: 0
+  Items/articles with dates: 0
+  RSS feed items: 0
   SSL verification: OFF
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
+  Error: http://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "http://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | http://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "http://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | https://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | https://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
+Call log:
+  - navigating to "https://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | http://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cssc.net.cn/n5/n18/index.html
+Call log:
+  - navigating to "http://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | http://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cssc.net.cn/n5/n18/index.html
+Call log:
+  - navigating to "http://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | https://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cssc.net.cn/n5/n18/index.html
+Call log:
+  - navigating to "https://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+ | https://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cssc.net.cn/n5/n18/index.html
+Call log:
+  - navigating to "https://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
+
 
 [OK] spacechina-cn - China Aerospace Science and Technology Corporation
   Source type: html
   Start URL: https://www.spacechina.com/n25/n2014789/index.html
   Resolved URL: https://www.spacechina.com/n25/n2014789/index.html
   HTTP: 200
-  Links discovered: 172
+  Links discovered: 171
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -329,7 +354,7 @@ Call log:
   HTTP: 200
   Links discovered: 1961
   Candidate links/items: 50
-  Attempted items/articles: 12
+  Attempted items/articles: 13
   Items/articles with text: 12
   Items/articles with dates: 9
   RSS feed items: 12
@@ -343,7 +368,7 @@ Call log:
   Start URL: https://www.ncpssd.cn/
   Resolved URL: https://www.ncpssd.cn/
   HTTP: 200
-  Links discovered: 195
+  Links discovered: 197
   Candidate links/items: 50
   Attempted items/articles: 39
   Items/articles with text: 12
@@ -387,7 +412,7 @@ Call log:
   Retry backoff: 1s
 
 SUMMARY
-Working: 20
+Working: 19
 Fetched but no items: 0
-Failed: 2
+Failed: 3
 Total sources: 22

@@ -6,7 +6,7 @@ Include regex: spacechina\.com/n25/n2014789/.+
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 172
+All links discovered: 171
 
 === MATCHED CANDIDATES ===
 
@@ -14,8 +14,10 @@ https://www.spacechina.com/n25/n2014789/n2014819/c3578292/content.html
   关于有关企业擅自将中国航天科技集团有限公司作为协办单位发布《2022中国（北京）国际航空航天技...
 https://www.spacechina.com/n25/n2014789/n2014799/c4788881/content.html
   《学习时报》刊发航天科技集团党组署名文章《培养造就高素质专业化航天科技人才队伍》
-https://www.spacechina.com/n25/n2014789/n2014804/c4788401/content.html
-  航天科技集团深入学习贯彻习近平总书记对中央企业工作作出的重要指示精神综述
+https://www.spacechina.com/n25/n2014789/n2014809/c4791135/content.html
+  航天科技五院502所贯彻落实“延长线”部署、探索商业航天发展路径侧记
+https://www.spacechina.com/n25/n2014789/n2014809/c4791161/content.html
+  航天科技集团中国卫通5省市卫视4K超高清频道上星保障任务圆满完成
 https://www.spacechina.com/n25/n2014789/n2014809/c4787340/content.html
   航天科技一院一部青年获全国人工智能应用 技术技能大赛一等奖
 https://www.spacechina.com/n25/n2014789/n2014819/c4743261/content.html
@@ -38,22 +40,22 @@ https://www.spacechina.com/n25/n2014789/n2014809/c4789141/content.html
   航天科技集团中国乐凯乐凯胶片举办研讨会深化产教融合
 https://www.spacechina.com/n25/n2014789/n2014809/c4788561/content.html
   航天科技八院806所全力锻造动力领域硬核实力侧记
-https://www.spacechina.com/n25/n2014789/n2014809/c4787281/content.html
-  航天科技四院7414厂工会巡诊送健康 润心护一线
 https://www.spacechina.com/n25/n2014789/n2014814/c4608394/content.html
   航天科技集团长城公司举办青年国际市场营销知识大赛
 https://www.spacechina.com/n25/n2014789/n2014814/c4581068/content.html
   航天科技集团所属长城公司 “十五五”开局攻坚实录
 https://www.spacechina.com/n25/n2014789/n2014809/c4787635/content.html
   航天科技九院6项瞄准技术堵点 打通关键测试环节
-https://www.spacechina.com/n25/n2014789/n2014809/c4787321/content.html
-  航天科技四院43所组织开展交通安全主题宣传活动
 https://www.spacechina.com/n25/n2014789/n2014814/c4699641/content.html
   航天科技集团新研产品亮相2026世界机器人大会
+https://www.spacechina.com/n25/n2014789/n2014809/c4789195/content.html
+  航天科技一院211厂“以柔克刚”破解加工难题
 https://www.spacechina.com/n25/n2014789/n2014814/c4605995/content.html
   航天科技九院最新产业成果亮相汉诺威工业博览会
 https://www.spacechina.com/n25/n2014789/n2014814/c4600529/content.html
   长六火箭成功发射巴基斯坦PRSC-EO3卫星
+https://www.spacechina.com/n25/n2014789/n2014804/c4791261/content.html
+  长二丙火箭成功发射遥感五十一号01-03星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
   长八甲火箭成功发射卫星互联网低轨32组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4782458/content.html
@@ -66,8 +68,12 @@ https://www.spacechina.com/n25/n2014789/n2014814/c4533791/content.html
   航天科技集团长征国际亮相阿布扎比无人系统展
 https://www.spacechina.com/n25/n2014789/n2014819/c3566705/content.html
   关于公布打击假冒国企专项行动举报方式的公告
-https://www.spacechina.com/n25/n2014789/n2014804/c4778569/content.html
-  航天科技集团入选中央企业绿色低碳供...
+https://www.spacechina.com/n25/n2014789/n2014804/c4791175/content.html
+  航天科技集团1团队26名个人获全国...
+https://www.spacechina.com/n25/n2014789/n2014804/c4791201/content.html
+  航天科技集团1人获2026全国科学...
+https://www.spacechina.com/n25/n2014789/n2014804/c4788401/content.html
+  航天科技集团深入学习贯彻习近平总书...
 https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
   航天科技集团党组同志深入基层一线宣...
 https://www.spacechina.com/n25/n2014789/n2014799/c4780861/content.html
@@ -76,12 +82,6 @@ https://www.spacechina.com/n25/n2014789/n2014799/c4759103/content.html
   航天科技集团党组理论学习中心组召开...
 https://www.spacechina.com/n25/n2014789/n2014799/c4750183/content.html
   航天科技集团召开2026年度发展战...
-https://www.spacechina.com/n25/n2014789/n2014809/c4784041/content.html
-  航天科技八院808所冲刺年度任务纪实
-https://www.spacechina.com/n25/n2014789/n2014804/c4767261/content.html
-  神舟二十三号载人飞船返回舱成功着陆
-https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
-  长六改火箭成功发射遥感五十号05星
 https://www.spacechina.com/n25/n2014789/n2014809/c4787621/content.html
   航天科技八院控制所奋战第四季度侧记
 https://www.spacechina.com/n25/n2014789/n2014809/c4787541/content.html
@@ -234,8 +234,8 @@ https://www.spacechina.com/n25/n1995122/n1997293/index.html
   企业信息
 https://www.spacechina.com/n25/n1995122/n1997298/index.html
   人才招聘
-https://www.spacechina.com/n25/n2014789/n2014804/c4788401/content.html
-  航天科技集团深入学习贯彻习近平总书记对中央企业工作作出的重要指示精神综述
+https://www.spacechina.com/n25/n2014789/n2014804/c4791261/content.html
+  长二丙火箭成功发射遥感五十一号01-03星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
   长八甲火箭成功发射卫星互联网低轨32组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4782458/content.html
@@ -244,14 +244,14 @@ https://www.spacechina.com/n25/n2014789/n2014804/c4780021/content.html
   长四乙火箭成功发射高分七号02星
 https://www.spacechina.com/n25/n2014789/n2014804/c4779781/content.html
   长四乙火箭成功发射遥感五十六号22-27星
-https://www.spacechina.com/n25/n2014789/n2014804/c4767261/content.html
-  神舟二十三号载人飞船返回舱成功着陆
+https://www.spacechina.com/n25/n2014789/n2014804/c4791175/content.html
+  航天科技集团1团队26名个人获全国...
+https://www.spacechina.com/n25/n2014789/n2014804/c4791201/content.html
+  航天科技集团1人获2026全国科学...
+https://www.spacechina.com/n25/n2014789/n2014804/c4788401/content.html
+  航天科技集团深入学习贯彻习近平总书...
 https://www.spacechina.com/n25/n2014789/n2014804/c4788381/content.html
   风云三号H星正式投入业务运行
-https://www.spacechina.com/n25/n2014789/n2014804/c4785563/content.html
-  长六改火箭成功发射遥感五十号05星
-https://www.spacechina.com/n25/n2014789/n2014804/c4778569/content.html
-  航天科技集团入选中央企业绿色低碳供...
 https://www.spacechina.com/n25/n2014789/n2014799/c4788881/content.html
   《学习时报》刊发航天科技集团党组署名文章《培养造就高素质专业化航天科技人才队伍》
 https://www.spacechina.com/n25/n2014789/n2014799/c4641081/content.html
@@ -270,6 +270,12 @@ https://www.spacechina.com/n25/n2014789/n2014799/c4759103/content.html
   航天科技集团党组理论学习中心组召开...
 https://www.spacechina.com/n25/n2014789/n2014799/c4750183/content.html
   航天科技集团召开2026年度发展战...
+https://www.spacechina.com/n25/n2014789/n2014809/c4791135/content.html
+  航天科技五院502所贯彻落实“延长线”部署、探索商业航天发展路径侧记
+https://www.spacechina.com/n25/n2014789/n2014809/c4791161/content.html
+  航天科技集团中国卫通5省市卫视4K超高清频道上星保障任务圆满完成
+https://www.spacechina.com/n25/n2014789/n2014809/c4789195/content.html
+  航天科技一院211厂“以柔克刚”破解加工难题
 https://www.spacechina.com/n25/n2014789/n2014809/c4789141/content.html
   航天科技集团中国乐凯乐凯胶片举办研讨会深化产教融合
 https://www.spacechina.com/n25/n2014789/n2014809/c4787635/content.html
@@ -284,12 +290,6 @@ https://www.spacechina.com/n25/n2014789/n2014809/c4787340/content.html
   航天科技一院一部青年获全国人工智能应用 技术技能大赛一等奖
 https://www.spacechina.com/n25/n2014789/n2014809/c4787361/content.html
   航天科技五院西安分院承办空间电子学学术年会
-https://www.spacechina.com/n25/n2014789/n2014809/c4787321/content.html
-  航天科技四院43所组织开展交通安全主题宣传活动
-https://www.spacechina.com/n25/n2014789/n2014809/c4787281/content.html
-  航天科技四院7414厂工会巡诊送健康 润心护一线
-https://www.spacechina.com/n25/n2014789/n2014809/c4784041/content.html
-  航天科技八院808所冲刺年度任务纪实
 https://www.spacechina.com/n25/n2014789/n2014814/c4699641/content.html
   航天科技集团新研产品亮相2026世界机器人大会
 https://mp.weixin.qq.com/s/Yt3B7WiOp9SW3Cy7KSVNBQ
@@ -310,30 +310,29 @@ https://www.spacechina.com/n25/n2014789/n2014814/c4547665/content.html
   援纳米比亚卫星地面数据接收站和处理系统建设项目正式移交
 https://www.spacechina.com/n25/n2014789/n2014814/c4533791/content.html
   航天科技集团长征国际亮相阿布扎比无人系统展
+https://mp.weixin.qq.com/s/AbhIl-uzeiZFwFcgxcJr7g
+  科技日报：长二丙火箭成功发射遥感五十一号01-03星
 https://mp.weixin.qq.com/s/js_OZ_cORkU-eZtOxb3vqA
 https://mp.weixin.qq.com/s/1xehHam_Ba-3RcNzcp3uAA
 https://www.stdaily.com/web/gdxw/2026-12/05/content_625118.html
 https://mp.weixin.qq.com/s/Qx-dlR4Y6MgfjZk0hP16nw
 https://www.news.cn/photo/20261125/077d13a18aa340d994a7d626eeb6f5bf/c.html
-https://www.stdaily.com/web/gdxw/2026-11/09/content_610578.html
 https://www.news.cn/20261224/1cd22ca623b04d7d853c3cf7b764bbe3/c.html
   新华社：航天员和有关航天领域专家代表与中外记者见面交流
 https://www.spacechina.com/n25/n2014789/风云三号H星正式投入业务运行
   科技日报：风云三号H星正式投入业务运行
-https://www.news.cn/photo/20261221/4c2423ae02124627b3383c92b3b0f137/c.html
-  新华社：我国成功发射卫星互联网低轨32组卫星
 http://www.sasac.gov.cn/n2588025/n2643314/c36282021/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c35392672/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c35351188/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34380965/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34041102/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c33954662/content.html
+http://www.sasac.gov.cn/n2588025/n2643314/c36401640/content.html
+  国务院国资委召开中央企业负责人会议
 http://www.sasac.gov.cn/n2588025/n2643314/c36391416/content.html
   国务院国资委党委传达学习贯彻习近平总书记近期重要文章重要指示...
 http://www.sasac.gov.cn/n2588025/n2643314/c36351530/content.html
   国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12...
-http://www.sasac.gov.cn/n2588025/n2643314/c36382892/content.html
-  国务院国资委党委2026年第二轮巡视完成反馈
 http://zhuanti.spacechina.com/n4785046/index.html
 http://zhuanti.spacechina.com/n4772281/index.html
 http://zhuanti.spacechina.com/n4762785/
