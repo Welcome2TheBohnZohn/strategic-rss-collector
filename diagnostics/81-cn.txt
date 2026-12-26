@@ -14,8 +14,6 @@ http://www.81.cn/ChinaMilitary/rdxw_208665/16507814.html
   China vows to continue playing constructive role in restoring peace to Middle East
 http://www.81.cn/ChinaMilitary/rdxw_208665/16507227.html
   China's aircraft carrier group conducts two-month training in distant waters
-http://www.81.cn/ss_208539/16507892.html
-  学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动
 http://www.81.cn/ChinaMilitary/rdxw_208665/16507815.html
   China rescues 4 Malaysian sailors in South China Sea
 http://www.81.cn/jw_208551/16504046.html
@@ -110,6 +108,8 @@ http://www.81.cn/js_208585/jdt_208586/16469323.html
   随军家属安置工作持续提质增效，一系列务实举措为军属解忧
 http://www.81.cn/jw_208551/jdt_208552/16503818.html
   中央军委印发《关于加强和改进选人用人工作的若干措施》
+http://www.81.cn/zq_208553/16506606.html
+  西部战区空军某雷达站与友邻部队完善常态化对抗训练机制
 
 === ALL DISCOVERED LINKS ===
 
@@ -291,6 +291,8 @@ http://www.81.cn/syjdt/16507929.html
   中共中央政治局召开民主生活会 中共中央总书记习近平主持会议并发表重要讲话
 http://www.81.cn/syjdt/16507865.html
   2026，看见冲锋的力量
+http://www.81.cn/syjdt/16508035.html
+  我国成功发射遥感五十六号04-09星
 http://www.81.cn/syjdt/16507893.html
   91年前，窑洞里这场“极关重要的会议”，确定建立抗日民族统一战线新策略
 http://www.81.cn/syjdt/16507799.html
@@ -299,8 +301,6 @@ http://www.81.cn/syjdt/16507509.html
   随时拉得出、上得去、保得好，这就是我们的底气
 http://www.81.cn/syjdt/16507605.html
   76年了，我们依旧铭记长津湖战役
-http://www.81.cn/syjdt/16507558.html
-  我眼中的王戟 | 黄明：王戟是一个人，更是一种精神
 http://www.81.cn/xx_207779/16508031.html
   微视频｜步履不停 民生为要
 http://www.81.cn/xx_207779/16508028.html
@@ -351,8 +351,10 @@ http://www.81.cn/fyr/16507565.html
   国台办：反“独”促统顺应历史潮流，也符合国际社会期待
 http://www.81.cn/fyr/16507538.html
   国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实
+http://www.81.cn/ss_208539/16508036.html
+  我国现存最早的帛书回归祖国
 http://www.81.cn/ss_208539/16508024.html
-  新闻分析丨防卫预算激增　日本扩军路线愈加清晰
+  防卫预算激增 日本扩军路线愈加清晰
 http://www.81.cn/ss_208539/16508022.html
   中共中央纪委印发《关于做好2027年元旦春节期间正风肃纪工作的通知》
 http://www.81.cn/ss_208539/16508014.html
@@ -371,8 +373,6 @@ http://www.81.cn/ss_208539/16507900.html
   民革十四届五中全会在京举行
 http://www.81.cn/ss_208539/16507899.html
   谌贻琴在湖北调研时强调 强化就业优先政策加力稳就业 促进家政服务业提质扩容
-http://www.81.cn/ss_208539/16507892.html
-  学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲活动
 http://www.81.cn/zt/2023nzt/xxgcxjpxsdzgtsshzysxztjy/index.html
 http://www.81.cn/zt/2023nzt/flsxjjbnmbjkjcsjyljd/index.html
 http://www.81.cn/bz_208549/jdt_208550/16507985.html
@@ -964,11 +964,11 @@ http://www.81.cn/wzsy/Banner_207703/ztyc/_attachment/2020/03/03/9757973_0800279e
 http://www.81.cn/template/tenant207/t1774/img/xxqj.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/25/16507929_380f44738ff185194b2f6deaff72c2d7.png
 http://www.81.cn/syjdt/_attachment/2026/12/25/16507865_4ce1ed8e19e4438fd63652a040b26c73.jpg
+http://www.81.cn/syjdt/_attachment/2026/12/26/16508035_2bb75945b0ce8ab1c6038ed7e0051440.png
 http://www.81.cn/syjdt/_attachment/2026/12/25/16507893_9031a3392af464075f80eddb83f587b4.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/24/16507799_cbfab330d03593085e592dc1f188efbc.png
 http://www.81.cn/syjdt/_attachment/2026/12/23/16507509_e7b91d6fa482d350550ebca180ef441f.jpg
 http://www.81.cn/syjdt/_attachment/2026/12/23/16507605_a64dea9f20634d31ee0df96271d5ee9b.png
-http://www.81.cn/syjdt/_attachment/2026/12/23/16507558_b4b9fb252ccd38a10cd6fd94496dc299.jpg
 http://www.81.cn/template/tenant207/t1774/img/brief.jpg
 http://www.plapic.com.cn/jfjhb/wqhg/_attachment/2026/12/23/16507514_6d19ed7828dcad0e0a0215ce07bc523f.jpg
 http://www.81.cn/template/tenant207/t1774/img/gfb.jpg
