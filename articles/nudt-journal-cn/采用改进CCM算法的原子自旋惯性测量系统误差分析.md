@@ -2078,7 +2078,7 @@ Rand D, Young L-S. Dynamical systems and turbulence[M]. Berlin: Springer, 1981: 
 扫码关注
 官方微信
 您是今天第
-12154
+2154
 位访客
 总访问量：
 375546039
