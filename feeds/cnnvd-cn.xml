@@ -1,62 +1,62 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 06:58:29 +0000</lastBuildDate><item><title>CNNVD-2026-13121757 - Osmocom libosmo-sigtran 缓冲区错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13121757</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13121757</guid><description>Osmocom libosmo-sigtran 缓冲区错误漏洞
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>China National Vulnerability Database CNNVD</title><link>https://www.cnnvd.org.cn/</link><description>Generated RSS feed for China National Vulnerability Database CNNVD</description><language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 22:44:47 +0000</lastBuildDate><item><title>CNNVD-2026-27684567 - WordPress DirectoryBuilder 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27684567</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27684567</guid><description>WordPress DirectoryBuilder 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:04:00
+CNNVD编号: CNNVD-2026-27684567</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-27684567&lt;/p&gt;&lt;pre&gt;WordPress DirectoryBuilder 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:04:00
+CNNVD编号: CNNVD-2026-27684567&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-45831049 - WordPress DirectoryBuilder 代码注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45831049</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45831049</guid><description>WordPress DirectoryBuilder 代码注入漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:03:33
+CNNVD编号: CNNVD-2026-45831049</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-45831049&lt;/p&gt;&lt;pre&gt;WordPress DirectoryBuilder 代码注入漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:03:33
+CNNVD编号: CNNVD-2026-45831049&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-30247086 - WordPress DirectoryBuilder 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-30247086</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-30247086</guid><description>WordPress DirectoryBuilder 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:03:08
+CNNVD编号: CNNVD-2026-30247086</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-30247086&lt;/p&gt;&lt;pre&gt;WordPress DirectoryBuilder 跨站脚本漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:03:08
+CNNVD编号: CNNVD-2026-30247086&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-52479157 - Halo 路径遍历漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52479157</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52479157</guid><description>Halo 路径遍历漏洞
 危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:38:38
-CNNVD编号: CNNVD-2026-13121757</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-13121757&lt;/p&gt;&lt;pre&gt;Osmocom libosmo-sigtran 缓冲区错误漏洞
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:02:43
+CNNVD编号: CNNVD-2026-52479157</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-52479157&lt;/p&gt;&lt;pre&gt;Halo 路径遍历漏洞
 危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:38:38
-CNNVD编号: CNNVD-2026-13121757&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-88548033 - Apache Artemis 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88548033</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88548033</guid><description>Apache Artemis 输入验证错误漏洞
-危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:06
-CNNVD编号: CNNVD-2026-88548033</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-88548033&lt;/p&gt;&lt;pre&gt;Apache Artemis 输入验证错误漏洞
-危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:06
-CNNVD编号: CNNVD-2026-88548033&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-14241993 - Open WebUI 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14241993</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14241993</guid><description>Open WebUI 授权问题漏洞
+发布时间：2026-12-28 | 更新时间: 2026-12-28 17:02:43
+CNNVD编号: CNNVD-2026-52479157&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-80345168 - WordPress Elementor Agent Ready Website Builder 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-80345168</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-80345168</guid><description>WordPress Elementor Agent Ready Website Builder 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:05
-CNNVD编号: CNNVD-2026-14241993</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-14241993&lt;/p&gt;&lt;pre&gt;Open WebUI 授权问题漏洞
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:51
+CNNVD编号: CNNVD-2026-80345168</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-80345168&lt;/p&gt;&lt;pre&gt;WordPress Elementor Agent Ready Website Builder 跨站脚本漏洞
 危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:05
-CNNVD编号: CNNVD-2026-14241993&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-90062653 - grunfink snac2 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90062653</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90062653</guid><description>grunfink snac2 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:03
-CNNVD编号: CNNVD-2026-90062653</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-90062653&lt;/p&gt;&lt;pre&gt;grunfink snac2 跨站脚本漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:03
-CNNVD编号: CNNVD-2026-90062653&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-97624995 - Open WebUI 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97624995</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97624995</guid><description>Open WebUI 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:02
-CNNVD编号: CNNVD-2026-97624995</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-97624995&lt;/p&gt;&lt;pre&gt;Open WebUI 输入验证错误漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:02
-CNNVD编号: CNNVD-2026-97624995&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-67693928 - DefaultFuction Sales and Inventory System 输入验证错误漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-67693928</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-67693928</guid><description>DefaultFuction Sales and Inventory System 输入验证错误漏洞
-危害等级: 低危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:00
-CNNVD编号: CNNVD-2026-67693928</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-67693928&lt;/p&gt;&lt;pre&gt;DefaultFuction Sales and Inventory System 输入验证错误漏洞
-危害等级: 低危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:34:00
-CNNVD编号: CNNVD-2026-67693928&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-81033192 - eikek Docspell 路径遍历漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81033192</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81033192</guid><description>eikek Docspell 路径遍历漏洞
-危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:59
-CNNVD编号: CNNVD-2026-81033192</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81033192&lt;/p&gt;&lt;pre&gt;eikek Docspell 路径遍历漏洞
-危害等级: 高危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:59
-CNNVD编号: CNNVD-2026-81033192&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-81610193 - Open WebUI 竞争条件问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81610193</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81610193</guid><description>Open WebUI 竞争条件问题漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 15:57:14
-CNNVD编号: CNNVD-2026-81610193</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-81610193&lt;/p&gt;&lt;pre&gt;Open WebUI 竞争条件问题漏洞
-危害等级: 中危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 15:57:14
-CNNVD编号: CNNVD-2026-81610193&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-73866695 - FlowiseAI Flowise 安全漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73866695</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73866695</guid><description>FlowiseAI Flowise 安全漏洞
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:51
+CNNVD编号: CNNVD-2026-80345168&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-54717189 - WordPress Real Cookie Banner 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54717189</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54717189</guid><description>WordPress Real Cookie Banner 跨站脚本漏洞
 危害等级: 超危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:57
-CNNVD编号: CNNVD-2026-73866695</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-73866695&lt;/p&gt;&lt;pre&gt;FlowiseAI Flowise 安全漏洞
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:47
+CNNVD编号: CNNVD-2026-54717189</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-54717189&lt;/p&gt;&lt;pre&gt;WordPress Real Cookie Banner 跨站脚本漏洞
 危害等级: 超危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:57
-CNNVD编号: CNNVD-2026-73866695&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-39498248 - Agno 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39498248</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39498248</guid><description>Agno 授权问题漏洞
-危害等级: 低危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:56
-CNNVD编号: CNNVD-2026-39498248</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-39498248&lt;/p&gt;&lt;pre&gt;Agno 授权问题漏洞
-危害等级: 低危
-发布时间：2026-12-25 | 更新时间: 2026-12-25 14:33:56
-CNNVD编号: CNNVD-2026-39498248&lt;/pre&gt;</content:encoded></item></channel></rss>
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:47
+CNNVD编号: CNNVD-2026-54717189&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-12794967 - WordPress Beaver Builder Page Builder 反序列化注入漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12794967</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12794967</guid><description>WordPress Beaver Builder Page Builder 反序列化注入漏洞
+危害等级: 高危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:44
+CNNVD编号: CNNVD-2026-12794967</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-12794967&lt;/p&gt;&lt;pre&gt;WordPress Beaver Builder Page Builder 反序列化注入漏洞
+危害等级: 高危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:44
+CNNVD编号: CNNVD-2026-12794967&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-10346341 - YoSmart Raedius 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10346341</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10346341</guid><description>YoSmart Raedius 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:42
+CNNVD编号: CNNVD-2026-10346341</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-10346341&lt;/p&gt;&lt;pre&gt;YoSmart Raedius 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:42
+CNNVD编号: CNNVD-2026-10346341&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-75094910 - WordPress MailerLite 跨站脚本漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75094910</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75094910</guid><description>WordPress MailerLite 跨站脚本漏洞
+危害等级: 高危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:40
+CNNVD编号: CNNVD-2026-75094910</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-75094910&lt;/p&gt;&lt;pre&gt;WordPress MailerLite 跨站脚本漏洞
+危害等级: 高危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:40
+CNNVD编号: CNNVD-2026-75094910&lt;/pre&gt;</content:encoded></item><item><title>CNNVD-2026-23893514 - WordPress Event Tickets 授权问题漏洞</title><link>https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23893514</link><guid isPermaLink="false">https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23893514</guid><description>WordPress Event Tickets 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:38
+CNNVD编号: CNNVD-2026-23893514</description><content:encoded>&lt;p&gt;&lt;strong&gt;Original source:&lt;/strong&gt; https://www.cnnvd.org.cn/home/globalSearch?keyword=CNNVD-2026-23893514&lt;/p&gt;&lt;pre&gt;WordPress Event Tickets 授权问题漏洞
+危害等级: 中危
+发布时间：2026-12-28 | 更新时间: 2026-12-28 16:57:38
+CNNVD编号: CNNVD-2026-23893514&lt;/pre&gt;</content:encoded></item></channel></rss>
