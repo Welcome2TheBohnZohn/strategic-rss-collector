@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-28 22:44:47 UTC
+Generated: 2026-12-29 07:29:31 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -229,53 +229,28 @@ Call log:
   - navigating to "https://norincogroup.com.cn/", waiting until "domcontentloaded"
 
 
-[FAILED] cssc-cn - China State Shipbuilding Corporation
+[OK] cssc-cn - China State Shipbuilding Corporation
   Source type: browser
   Start URL: http://www.cssc.net.cn/n5/n18/index.html
   Resolved URL: http://www.cssc.net.cn/n5/n18/index.html
-  HTTP: None
-  Links discovered: 0
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  HTTP: 200
+  Links discovered: 291
+  Candidate links/items: 10
+  Attempted items/articles: 10
+  Items/articles with text: 10
+  Items/articles with dates: 10
+  RSS feed items: 10
   SSL verification: OFF
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: http://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "http://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | http://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "http://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | https://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | https://www.cssc.net.cn/n5/n18/index.html -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | http://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cssc.net.cn/n5/n18/index.html
-Call log:
-  - navigating to "http://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | http://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://cssc.net.cn/n5/n18/index.html
-Call log:
-  - navigating to "http://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | https://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cssc.net.cn/n5/n18/index.html
-Call log:
-  - navigating to "https://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
- | https://cssc.net.cn/n5/n18/index.html -> Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://cssc.net.cn/n5/n18/index.html
-Call log:
-  - navigating to "https://cssc.net.cn/n5/n18/index.html", waiting until "domcontentloaded"
-
 
 [OK] spacechina-cn - China Aerospace Science and Technology Corporation
   Source type: html
   Start URL: https://www.spacechina.com/n25/n2014789/index.html
   Resolved URL: https://www.spacechina.com/n25/n2014789/index.html
   HTTP: 200
-  Links discovered: 169
+  Links discovered: 170
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -347,46 +322,21 @@ Call log:
   Max retries: 1
   Retry backoff: 1s
 
-[FAILED] nudt-journal-cn - National University of Defense Technology Journal
+[OK] nudt-journal-cn - National University of Defense Technology Journal
   Source type: browser
   Start URL: https://journal.nudt.edu.cn/
-  Resolved URL: https://journal.nudt.edu.cn/
-  HTTP: None
-  Links discovered: 0
-  Candidate links/items: 0
-  Attempted items/articles: 0
-  Items/articles with text: 0
-  Items/articles with dates: 0
-  RSS feed items: 0
+  Resolved URL: http://journal.nudt.edu.cn/
+  HTTP: 200
+  Links discovered: 1961
+  Candidate links/items: 50
+  Attempted items/articles: 12
+  Items/articles with text: 12
+  Items/articles with dates: 9
+  RSS feed items: 12
   SSL verification: OFF
   Request timeout: 12s
   Max retries: 1
   Retry backoff: 1s
-  Error: https://journal.nudt.edu.cn/ -> Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://journal.nudt.edu.cn/
-Call log:
-  - navigating to "https://journal.nudt.edu.cn/", waiting until "domcontentloaded"
- | https://journal.nudt.edu.cn/ -> Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://journal.nudt.edu.cn/
-Call log:
-  - navigating to "https://journal.nudt.edu.cn/", waiting until "domcontentloaded"
- | http://journal.nudt.edu.cn/ -> Error: Page.goto: Navigation to "http://journal.nudt.edu.cn/" is interrupted by another navigation to "chrome-error://chromewebdata/"
-Call log:
-  - navigating to "http://journal.nudt.edu.cn/", waiting until "domcontentloaded"
- | http://journal.nudt.edu.cn/ -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "http://journal.nudt.edu.cn/", waiting until "domcontentloaded"
- | https://journal.nudt.edu.cn/gfkjdxxb/home -> Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://journal.nudt.edu.cn/gfkjdxxb/home
-Call log:
-  - navigating to "https://journal.nudt.edu.cn/gfkjdxxb/home", waiting until "domcontentloaded"
- | https://journal.nudt.edu.cn/gfkjdxxb/home -> Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://journal.nudt.edu.cn/gfkjdxxb/home
-Call log:
-  - navigating to "https://journal.nudt.edu.cn/gfkjdxxb/home", waiting until "domcontentloaded"
- | http://journal.nudt.edu.cn/gfkjdxxb/home -> Error: Page.goto: Navigation to "http://journal.nudt.edu.cn/gfkjdxxb/home" is interrupted by another navigation to "chrome-error://chromewebdata/"
-Call log:
-  - navigating to "http://journal.nudt.edu.cn/gfkjdxxb/home", waiting until "domcontentloaded"
- | http://journal.nudt.edu.cn/gfkjdxxb/home -> TimeoutError: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "http://journal.nudt.edu.cn/gfkjdxxb/home", waiting until "domcontentloaded"
-
 
 [OK] ncpssd-cn - National Center for Philosophy and Social Sciences Documentation
   Source type: html
@@ -437,7 +387,7 @@ Call log:
   Retry backoff: 1s
 
 SUMMARY
-Working: 18
+Working: 20
 Fetched but no items: 0
-Failed: 4
+Failed: 2
 Total sources: 22

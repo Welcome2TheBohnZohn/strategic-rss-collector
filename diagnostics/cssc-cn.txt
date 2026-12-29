@@ -6,30 +6,30 @@ Include regex: cssc\.net\.cn/n5/n18/c\d+/content\.html
 Include text regex: 
 
 Candidate links: 10
-All links discovered: 290
+All links discovered: 291
 
 === MATCHED CANDIDATES ===
 
-http://www.cssc.net.cn/n5/n18/c34515/content.html
-  徐鹏带队赴雄安新区拜访合作伙伴 深化跨行业交流 推动协同发展提质升级
-http://www.cssc.net.cn/n5/n18/c34501/content.html
-  徐鹏与上海电气党委书记、董事长吴磊会谈 进一步深化战略合作伙伴关系
-http://www.cssc.net.cn/n5/n18/c34496/content.html
-  船音访谈｜探寻百年学堂遗址 回望中船集团八院向海图强的奋斗征程
-http://www.cssc.net.cn/n5/n18/c34495/content.html
-  中国共产党中国船舶集团有限公司直属第二次党员代表大会召开
-http://www.cssc.net.cn/n5/n18/c34487/content.html
-  比邻而展，双向奔赴！中船集团与人民海军航展同框
-http://www.cssc.net.cn/n5/n18/c34482/content.html
-  中船集团党组深入学习贯彻中央经济工作会议精神
-http://www.cssc.net.cn/n5/n18/c34484/content.html
-  海天相约 品牌叙事——在中国航展看中船品牌
-http://www.cssc.net.cn/n5/n18/c34491/content.html
-  喜报 中船集团斩获5项作品奖、优秀组织奖
-http://www.cssc.net.cn/n5/n18/c34490/content.html
-  红色中船｜船舶工业开拓者——程望
-http://www.cssc.net.cn/n5/n18/c34512/content.html
-  今日冬至｜中船二十四节气
+http://www.cssc.net.cn/n5/n18/c34531/content.html
+  中共中央纪委印发《关于做好2027年元旦春节期间正风肃纪工作的通知》
+http://www.cssc.net.cn/n5/n18/c34519/content.html
+  喜报！中船集团4人获“中华技能大奖”，17人获“全国技术能手”
+http://www.cssc.net.cn/n5/n18/c34521/content.html
+  徐鹏带队在京拜访合作伙伴 深化产学研融合 拓宽战略合作领域
+http://www.cssc.net.cn/n5/n18/c34527/content.html
+  中华技能大奖｜朱先波：31载持续攻关 淬炼岁月荣光
+http://www.cssc.net.cn/n5/n18/c34532/content.html
+  中华技能大奖｜ 朱宇光：毫厘守初心 匠心铸重器
+http://www.cssc.net.cn/n5/n18/c34528/content.html
+  弘扬科学家精神｜中船集团举办党员院士讲党课活动
+http://www.cssc.net.cn/n5/n18/c34534/content.html
+  中船集团党组传达学习中央企业负责人会议精神
+http://www.cssc.net.cn/n5/n18/c34522/content.html
+  中船集团党组成员宣讲党的二十届五中全会精神
+http://www.cssc.net.cn/n5/n18/c34526/content.html
+  中船集团在沪两家工匠学院揭牌
+http://www.cssc.net.cn/n5/n18/c34533/content.html
+  喜报！全国质量奖+26！
 
 === ALL DISCOVERED LINKS ===
 
@@ -77,26 +77,26 @@ http://www.cssc.net.cn/n5/n1255/index.html
   头条新闻
 http://www.cssc.net.cn/n5/n1390/index.html
   上市公司
-http://www.cssc.net.cn/n5/n18/c34515/content.html
-  徐鹏带队赴雄安新区拜访合作伙伴 深化跨行业交流 推动协同发展提质升级
-http://www.cssc.net.cn/n5/n18/c34512/content.html
-  今日冬至｜中船二十四节气
-http://www.cssc.net.cn/n5/n18/c34501/content.html
-  徐鹏与上海电气党委书记、董事长吴磊会谈 进一步深化战略合作伙伴关系
-http://www.cssc.net.cn/n5/n18/c34496/content.html
-  船音访谈｜探寻百年学堂遗址 回望中船集团八院向海图强的奋斗征程
-http://www.cssc.net.cn/n5/n18/c34495/content.html
-  中国共产党中国船舶集团有限公司直属第二次党员代表大会召开
-http://www.cssc.net.cn/n5/n18/c34491/content.html
-  喜报 中船集团斩获5项作品奖、优秀组织奖
-http://www.cssc.net.cn/n5/n18/c34490/content.html
-  红色中船｜船舶工业开拓者——程望
-http://www.cssc.net.cn/n5/n18/c34487/content.html
-  比邻而展，双向奔赴！中船集团与人民海军航展同框
-http://www.cssc.net.cn/n5/n18/c34484/content.html
-  海天相约 品牌叙事——在中国航展看中船品牌
-http://www.cssc.net.cn/n5/n18/c34482/content.html
-  中船集团党组深入学习贯彻中央经济工作会议精神
+http://www.cssc.net.cn/n5/n18/c34534/content.html
+  中船集团党组传达学习中央企业负责人会议精神
+http://www.cssc.net.cn/n5/n18/c34533/content.html
+  喜报！全国质量奖+26！
+http://www.cssc.net.cn/n5/n18/c34532/content.html
+  中华技能大奖｜ 朱宇光：毫厘守初心 匠心铸重器
+http://www.cssc.net.cn/n5/n18/c34531/content.html
+  中共中央纪委印发《关于做好2027年元旦春节期间正风肃纪工作的通知》
+http://www.cssc.net.cn/n5/n18/c34528/content.html
+  弘扬科学家精神｜中船集团举办党员院士讲党课活动
+http://www.cssc.net.cn/n5/n18/c34527/content.html
+  中华技能大奖｜朱先波：31载持续攻关 淬炼岁月荣光
+http://www.cssc.net.cn/n5/n18/c34526/content.html
+  中船集团在沪两家工匠学院揭牌
+http://www.cssc.net.cn/n5/n18/c34522/content.html
+  中船集团党组成员宣讲党的二十届五中全会精神
+http://www.cssc.net.cn/n5/n18/c34521/content.html
+  徐鹏带队在京拜访合作伙伴 深化产学研融合 拓宽战略合作领域
+http://www.cssc.net.cn/n5/n18/c34519/content.html
+  喜报！中船集团4人获“中华技能大奖”，17人获“全国技术能手”
 http://www.cssc.net.cn/n5/n18/index_6204_1.html
 http://www.cssc.net.cn/n5/n18/index_6204_2.html
 http://www.cssc.net.cn/n5/n18/index_6204_3.html
@@ -314,6 +314,7 @@ http://www.cssc.net.cn/n5/n18/index_6204_214.html
 http://www.cssc.net.cn/n5/n18/index_6204_215.html
 http://www.cssc.net.cn/n5/n18/index_6204_216.html
 http://www.cssc.net.cn/n5/n18/index_6204_217.html
+http://www.cssc.net.cn/n5/n18/index_6204_218.html
 http://www.cssc.net.cn/n129/n131/index.html
   联系我们
 http://www.cssc.net.cn/n129/n133/index.html

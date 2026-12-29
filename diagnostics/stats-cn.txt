@@ -12,14 +12,18 @@ All links discovered: 227
 
 https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html
   2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html
+  2025年全国农业及相关产业增加值占GDP比重为14.98%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html
+  2025年全国数字经济核心产业增加值占GDP比重为11.0%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html
   2026年1—11月份全国规模以上工业企业利润增长14.8%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html
+  2025年全国旅游及相关产业增加值占GDP比重为4.48%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html
+  2025年全国文化及相关产业增加值占GDP比重为4.75%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html
   2026年12月中旬流通领域重要生产资料市场价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html
-  2026年11月份70个大中城市商品住宅销售价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html
-  2026年12月上旬流通领域重要生产资料市场价格变动情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html
   2026年1—11月份社会消费品零售总额增长1.0%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html
@@ -28,14 +32,10 @@ https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
   2026年11月份规模以上工业增加值增长4.6%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html
   2026年1—11月份全国固定资产投资基本情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html
-  2026年11月份居民消费价格同比上涨0.6%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html
   2026年1—11月份全国房地产市场基本情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html
   11月份经济运行总体平稳 向新向优态势明显
-https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html
-  国家统计局关于2026年粮食产量数据的公告
 https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html
   国家统计局关于2026年棉花产量的公告
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html
@@ -71,6 +71,14 @@ https://www.stats.gov.cn/zt_18555/
   专题
 https://www.stats.gov.cn/sj/zxfb/
   数据发布
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html
+  2025年全国农业及相关产业增加值占GDP比重为14.98%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html
+  2025年全国旅游及相关产业增加值占GDP比重为4.48%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html
+  2025年全国文化及相关产业增加值占GDP比重为4.75%
+https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html
+  2025年全国数字经济核心产业增加值占GDP比重为11.0%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html
   2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进
 https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html
@@ -93,14 +101,6 @@ https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html
   2026年1—11月份社会消费品零售总额增长1.0%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html
   2026年11月份能源生产情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html
-  2026年11月份70个大中城市商品住宅销售价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html
-  2026年12月上旬流通领域重要生产资料市场价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html
-  国家统计局关于2026年粮食产量数据的公告
-https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html
-  2026年11月份居民消费价格同比上涨0.6%
 http://www.gov.cn/
   中央人民政府门户网站
 http://www.fmprc.gov.cn/

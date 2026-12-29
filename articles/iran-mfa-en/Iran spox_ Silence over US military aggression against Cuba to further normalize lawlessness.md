@@ -1,0 +1,9 @@
+# Iran spox: Silence over US military aggression against Cuba to further normalize lawlessness
+
+Published: 2026-12-28 00:00:00
+
+Source: https://en.mfa.gov.ir/portal/newsview/800175
+
+Remember the U.S. aggression against Cuba and its trampling of the UN Charter and international law. Remember, too, the silence, indifference, and political expediency of Europe and international institutions. As John Stuart Mill warned in 1867: "Bad men need nothing more to compass their ends, than that good men should look on and do nothing." The message to the world is unmistakable: when international law bends to major powers, and violations are met with silence, power—not law—becomes the sole guarantee of security. Mark this moment. Moral authority isn't earned through empty statements, and it vanishes the second you stay silent in the face of injustice. When you next lecture the world on morality—and when the consequences of your own actions finally catch up with you—history will remind you of this silence. — Esmaeil Baqaei (@IRIMFA_SPOX) December 28, 2026
+
+Remember the U.S. aggression against Cuba and its trampling of the UN Charter and international law. Remember, too, the silence, indifference, and political expediency of Europe and international institutions. As John Stuart Mill warned in 1867: "Bad men need nothing more to compass their ends, than that good men should look on and do nothing." The message to the world is unmistakable: when international law bends to major powers, and violations are met with silence, power—not law—becomes the sole guarantee of security. Mark this moment. Moral authority isn't earned through empty statements, and it vanishes the second you stay silent in the face of injustice. When you next lecture the world on morality—and when the consequences of your own actions finally catch up with you—history will remind you of this silence.
