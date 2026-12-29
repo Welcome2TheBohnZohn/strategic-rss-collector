@@ -708,7 +708,7 @@ Fig.
 Test results in condition of emission power 170 kW, plasma turned off
 下载:
 全尺寸图片
-(58)
+(61)
 图
 6
 发射功率为144 kW、等离子体开启情况下的测试结果
@@ -816,11 +816,11 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30385
+30392
 HTML全文浏览量:
-4987
+4999
 PDF下载量:
-10368
+10374
 被引次数:
 0
 图
@@ -893,10 +893,10 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-7484
+2077
 位访客
 总访问量：
-375546039
+378553336
 电话：
 0731-87028030
 邮箱:journal@nudt.edu.cn
