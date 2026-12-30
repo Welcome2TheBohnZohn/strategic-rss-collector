@@ -10,8 +10,6 @@ All links discovered: 241
 
 === MATCHED CANDIDATES ===
 
-http://www.mod.gov.cn/gfbw/fgwx/16482016.html
-  全国人大常委会表决通过新修订的国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
 http://www.mod.gov.cn/gfbw/sy/rt/16507927.html
@@ -30,8 +28,6 @@ http://www.mod.gov.cn/gfbw/gfjy_index/16507852.html
   强军文化专刊·军史发现|解放军档案馆馆藏长征档案解读摘编
 http://www.mod.gov.cn/gfbw/qwfb/16508436.html
   中央军委发出通知 部署军队出席党的二十一大代表选举工作
-http://www.mod.gov.cn/gfbw/qwfb/16506043.html
-  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/jsxd/16504062.html
   中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/jsxd/16508061.html
@@ -86,7 +82,9 @@ http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508569.html
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16508672.html
+  新年戏曲晚会在京举行 习近平等出席观看
+http://www.mod.gov.cn/gfbw/qwfb/16508673.html
   国家主席习近平将发表二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16506049.html
   2026年12月中旬国防部例行新闻发布
@@ -110,6 +108,8 @@ http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
+http://www.mod.gov.cn/gfbw/tp_214132/16508074.html
+  聚焦演训场丨数智赋能，托举战鹰高飞
 
 === ALL DISCOVERED LINKS ===
 
@@ -297,8 +297,8 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16506964.html
   海军某支队组织海上训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16506842.html
   北部战区海军某大队开展多科目训练
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508569.html
-  国家主席习近平将发表二〇二七年新年贺词
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16508672.html
+  新年戏曲晚会在京举行 习近平等出席观看
 http://www.mod.gov.cn/gfbw/sy/rt/16507927.html
   中共中央政治局召开民主生活会 中共中央总书记习近平主持会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/rt/16507243.html
@@ -309,6 +309,8 @@ http://www.mod.gov.cn/gfbw/sy/rt/16506163.html
   习近平继续出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
   习近平出席美国总统特朗普举行的晚宴
+http://www.mod.gov.cn/gfbw/qwfb/16508673.html
+  国家主席习近平将发表二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16508183.html
   中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16507920.html
@@ -317,18 +319,16 @@ http://www.mod.gov.cn/gfbw/qwfb/16507547.html
   中共中央政治局常务委员会召开会议 习近平主持
 http://www.mod.gov.cn/gfbw/qwfb/16507755.html
   董军会见沙特国防大臣
-http://www.mod.gov.cn/gfbw/qwfb/16508574.html
-  中央军委表彰全军军事训练先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16506049.html
   2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16508574.html
+  中央军委表彰全军军事训练先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16508436.html
   中央军委发出通知 部署军队出席党的二十一大代表选举工作
 http://www.mod.gov.cn/gfbw/qwfb/16508303.html
   中央军委表彰全军装备保障先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16507378.html
   三部门联合下发通知要求做好新年春节期间拥军优属拥政爱民工作
-http://www.mod.gov.cn/gfbw/qwfb/16506043.html
-  中国国防部将举办第6届中非和平安全论坛军事医学专题会议
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/jswj/16508527.html
@@ -392,12 +392,12 @@ http://www.mod.gov.cn/gfbw/gffw/16505735.html
   全国“最美拥军人物”3位藏族老阿妈的44年拥军路
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
+http://www.mod.gov.cn/gfbw/fgwx/16508658.html
+  中华人民共和国反间谍法实施条例
 http://www.mod.gov.cn/gfbw/fgwx/16508217.html
   同心共筑精神长城——专家解读《新时代全民国防教育大纲》
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
-http://www.mod.gov.cn/gfbw/fgwx/16482016.html
-  全国人大常委会表决通过新修订的国防动员法
 http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
 http://www.mod.gov.cn/gfbw/jmsd/16507113.html
