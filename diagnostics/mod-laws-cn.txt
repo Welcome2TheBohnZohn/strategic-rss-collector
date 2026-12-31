@@ -6,7 +6,7 @@ Include regex: /gfbw/fgwx/flfg/
 Include text regex: 
 
 Candidate links: 31
-All links discovered: 172
+All links discovered: 177
 
 === MATCHED CANDIDATES ===
 
@@ -303,18 +303,28 @@ http://www.mod.gov.cn/gfbw/fgwx/flfg/4927099.html
   关于调整规范军人家属随军及落户有关政策意见 2022-11-27 13:46
 http://www.mod.gov.cn/gfbw/fgwx/flfg/16126326.html
   中共中央　国务院　中央军委印发《关于加强和改进新时代全民国防教育工作的意见》 2022-09-01 18:22
-http://www.mod.gov.cn/gfbw/qwfb/16508793.html
-  习近平致信祝贺中国国际电视台开播10周年
-http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16508796.html
+http://www.mod.gov.cn/gfbw/qwfb/16508913.html
+  全国政协举行新年茶话会 习近平发表重要讲话
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16508891.html
   全文
+http://www.mod.gov.cn/gfbw/qwfb/16508959.html
+  中华人民共和国主席令第92、
+http://www.mod.gov.cn/gfbw/qwfb/16508960.html
+  93、
+http://www.mod.gov.cn/gfbw/qwfb/16508961.html
+  94、
+http://www.mod.gov.cn/gfbw/qwfb/16508967.html
+  95、
+http://www.mod.gov.cn/gfbw/qwfb/16508968.html
+  96号
+http://www.mod.gov.cn/gfbw/qwfb/16508835.html
+  《求是》杂志发表习近平总书记重要文章
+http://www.mod.gov.cn/gfbw/sy/tt_214026/16508874.html
+  《深入学习贯彻党的二十届五中全会精神》
 http://www.mod.gov.cn/gfbw/qwfb/16508776.html
   中俄两国元首互致新年贺电
-http://www.mod.gov.cn/gfbw/qwfb/16508673.html
-  国家主席习近平将发表二〇二七年新年贺词
-http://www.mod.gov.cn/gfbw/qwfb/16508183.html
-  中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话
-http://www.mod.gov.cn/gfbw/qwfb/16507755.html
-  董军会见沙特国防大臣
+http://www.mod.gov.cn/gfbw/qwfb/16508823.html
+  新年戏曲晚会在京举行 习近平等出席观看
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/spbb_214126/16495225.html

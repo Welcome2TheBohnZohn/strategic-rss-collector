@@ -816,11 +816,11 @@ LI Zhigang, QIU Zhinan, WANG Jiachun, et al. Study of high-power microwave prote
 Copy
 计量
 文章访问量:
-30414
+30419
 HTML全文浏览量:
-5021
+5025
 PDF下载量:
-10388
+10392
 被引次数:
 0
 图
@@ -893,10 +893,10 @@ HE W, LIU X H, XIAN R C,et al. Kinetics characteristics and bremsstrahlung of ar
 扫码关注
 官方微信
 您是今天第
-8535
+1215
 位访客
 总访问量：
-378553336
+379701840
 电话：
 0731-87028030
 邮箱:journal@nudt.edu.cn

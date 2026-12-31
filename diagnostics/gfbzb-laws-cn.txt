@@ -52,7 +52,7 @@ https://www.gfbzb.gov.cn/ssts/querybyid.action?item=ZCFG_DFFG&artid=2293446166
   江苏省征兵工作条例
 https://www.gfbzb.gov.cn/ssts/querybyid.action?item=ZCFG_DFFG&artid=2293442906
   河南省征兵工作条例
-https://www.gfbzb.gov.cn/wb/common/index?trnd=57283842785036401222885609996085
+https://www.gfbzb.gov.cn/wb/common/index?trnd=14239332584999274664862274197497
   index
 https://www.gfbzb.gov.cn/wb/yzbm/show?st=1
   show
@@ -88,7 +88,7 @@ https://www.gfbzb.gov.cn/wb/yzyc/wdst/
 === ALL DISCOVERED LINKS ===
 
 https://www.gfbzb.gov.cn/
-https://www.gfbzb.gov.cn/wb/common/index?trnd=57283842785036401222885609996085
+https://www.gfbzb.gov.cn/wb/common/index?trnd=14239332584999274664862274197497
   登录
 https://account.chsi.com.cn/account/preregister.action?from=zbbm-login
   注册
