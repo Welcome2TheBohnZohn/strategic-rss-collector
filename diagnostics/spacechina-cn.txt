@@ -6,7 +6,7 @@ Include regex: spacechina\.com/n25/n2014789/.+
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 170
+All links discovered: 171
 
 === MATCHED CANDIDATES ===
 
@@ -14,14 +14,12 @@ https://www.spacechina.com/n25/n2014789/n2014819/c3578292/content.html
   关于有关企业擅自将中国航天科技集团有限公司作为协办单位发布《2022中国（北京）国际航空航天技...
 https://www.spacechina.com/n25/n2014789/n2014804/c4794863/content.html
   航天科技集团扎实开展“传承弘扬‘两弹一星’精神 践行科学家精神 厚植家国情怀”专题大讨论活动（二）
+https://www.spacechina.com/n25/n2014789/n2014809/c4795581/content.html
+  航天科技七院七部8室党支部与兵器工业集团212所系统总体党支部党建联建...
 https://www.spacechina.com/n25/n2014789/n2014809/c4794221/content.html
   航天科技四院7416厂举办“墨香薪传 青春接力”超龄团员离团暨党委书记...
-https://www.spacechina.com/n25/n2014789/n2014809/c4791135/content.html
-  航天科技五院502所贯彻落实“延长线”部署、探索商业航天发展路径侧记
 https://www.spacechina.com/n25/n2014789/n2014809/c4794638/content.html
   航天科技八院航天能源为城市燃气安全稳定运行提供智能化技术支撑侧记
-https://www.spacechina.com/n25/n2014789/n2014809/c4791161/content.html
-  航天科技集团中国卫通5省市卫视4K超高清频道上星保障任务圆满完成
 https://www.spacechina.com/n25/n2014789/n2014809/c4794738/content.html
   航天科技五院西安分院承办集团公司微组装工艺技术中心学术年会
 https://www.spacechina.com/n25/n2014789/n2014809/c4794240/content.html
@@ -52,16 +50,18 @@ https://www.spacechina.com/n25/n2014789/n2014814/c4608394/content.html
   航天科技集团长城公司举办青年国际市场营销知识大赛
 https://www.spacechina.com/n25/n2014789/n2014814/c4581068/content.html
   航天科技集团所属长城公司 “十五五”开局攻坚实录
+https://www.spacechina.com/n25/n2014789/n2014809/c4794726/content.html
+  航天科技八院800所联合高校打造“工科出海班”
 https://www.spacechina.com/n25/n2014789/n2014814/c4699641/content.html
   航天科技集团新研产品亮相2026世界机器人大会
 https://www.spacechina.com/n25/n2014789/n2014809/c4794853/content.html
   航天科技集团中国卫通牵头船载测控试验顺利完成
-https://www.spacechina.com/n25/n2014789/n2014809/c4789195/content.html
-  航天科技一院211厂“以柔克刚”破解加工难题
 https://www.spacechina.com/n25/n2014789/n2014814/c4605995/content.html
   航天科技九院最新产业成果亮相汉诺威工业博览会
 https://www.spacechina.com/n25/n2014789/n2014814/c4600529/content.html
   长六火箭成功发射巴基斯坦PRSC-EO3卫星
+https://www.spacechina.com/n25/n2014789/n2014804/c4793541/content.html
+  捷龙三号运载火箭成功发射吉利星座07组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4791261/content.html
   长二丙火箭成功发射遥感五十一号01-03星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
@@ -84,8 +84,8 @@ https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
   航天科技集团党组同志深入基层一线宣...
 https://www.spacechina.com/n25/n2014789/n2014799/c4780861/content.html
   航天科技集团党组传达学习中央经济工...
-https://www.spacechina.com/n25/n2014789/n2014804/c4793541/content.html
-  捷龙三号火箭成功发射吉利星座07组卫星
+https://www.spacechina.com/n25/n2014789/n2014809/c4794626/content.html
+  航天科技一院 211厂智能化发展侧记
 https://www.spacechina.com/n25/n2014789/n2014804/c4780021/content.html
   长四乙火箭成功发射高分七号02星
 https://www.spacechina.com/n25/n2014789/n2014829/c3847455/content.html
@@ -237,7 +237,7 @@ https://www.spacechina.com/n25/n1995122/n1997298/index.html
 https://www.spacechina.com/n25/n2014789/n2014804/c4794863/content.html
   航天科技集团扎实开展“传承弘扬‘两弹一星’精神 践行科学家精神 厚植家国情怀”专题大讨论活动（二）
 https://www.spacechina.com/n25/n2014789/n2014804/c4793541/content.html
-  捷龙三号火箭成功发射吉利星座07组卫星
+  捷龙三号运载火箭成功发射吉利星座07组卫星
 https://www.spacechina.com/n25/n2014789/n2014804/c4791261/content.html
   长二丙火箭成功发射遥感五十一号01-03星
 https://www.spacechina.com/n25/n2014789/n2014804/c4778555/content.html
@@ -268,6 +268,12 @@ https://www.spacechina.com/n25/n2014789/n2014799/c4783023/content.html
   航天科技集团党组同志深入基层一线宣...
 https://www.spacechina.com/n25/n2014789/n2014799/c4780861/content.html
   航天科技集团党组传达学习中央经济工...
+https://www.spacechina.com/n25/n2014789/n2014809/c4794626/content.html
+  航天科技一院 211厂智能化发展侧记
+https://www.spacechina.com/n25/n2014789/n2014809/c4795581/content.html
+  航天科技七院七部8室党支部与兵器工业集团212所系统总体党支部党建联建...
+https://www.spacechina.com/n25/n2014789/n2014809/c4794726/content.html
+  航天科技八院800所联合高校打造“工科出海班”
 https://www.spacechina.com/n25/n2014789/n2014809/c4794853/content.html
   航天科技集团中国卫通牵头船载测控试验顺利完成
 https://www.spacechina.com/n25/n2014789/n2014809/c4794638/content.html
@@ -282,12 +288,6 @@ https://www.spacechina.com/n25/n2014789/n2014809/c4789155/content.html
   航天科技一院航天工程公司服务国家战略的实践与思考
 https://www.spacechina.com/n25/n2014789/n2014809/c4789181/content.html
   航天科技四院7416厂青年突击队创新工艺攻关路径侧记
-https://www.spacechina.com/n25/n2014789/n2014809/c4791135/content.html
-  航天科技五院502所贯彻落实“延长线”部署、探索商业航天发展路径侧记
-https://www.spacechina.com/n25/n2014789/n2014809/c4791161/content.html
-  航天科技集团中国卫通5省市卫视4K超高清频道上星保障任务圆满完成
-https://www.spacechina.com/n25/n2014789/n2014809/c4789195/content.html
-  航天科技一院211厂“以柔克刚”破解加工难题
 https://www.spacechina.com/n25/n2014789/n2014814/c4699641/content.html
   航天科技集团新研产品亮相2026世界机器人大会
 https://mp.weixin.qq.com/s/Yt3B7WiOp9SW3Cy7KSVNBQ
@@ -309,12 +309,13 @@ https://www.spacechina.com/n25/n2014789/n2014814/c4547665/content.html
 https://www.spacechina.com/n25/n2014789/n2014814/c4533791/content.html
   航天科技集团长征国际亮相阿布扎比无人系统展
 https://mp.weixin.qq.com/s/AbhIl-uzeiZFwFcgxcJr7g
-  科技日报：长二丙火箭成功发射遥感五十一号01-03星
 https://mp.weixin.qq.com/s/js_OZ_cORkU-eZtOxb3vqA
 https://mp.weixin.qq.com/s/1xehHam_Ba-3RcNzcp3uAA
 https://www.stdaily.com/web/gdxw/2026-12/05/content_625118.html
 https://mp.weixin.qq.com/s/Qx-dlR4Y6MgfjZk0hP16nw
 https://www.news.cn/photo/20261125/077d13a18aa340d994a7d626eeb6f5bf/c.html
+https://www.news.cn/20261230/7bb8e83a580e40d08e2ffc4777ba34b9/c.html
+  新华社：太空里的“调色盘”
 https://www.news.cn/tech/20261229/64db235cfd6543c4be229d5543c43b4e/c.html
   新华社：我国形成陆海协同航天发射新局面
 https://www.news.cn/20261227/55e5ad87c2cb40ae98f484d677c91197/c.html
@@ -325,12 +326,12 @@ http://www.sasac.gov.cn/n2588025/n2643314/c35351188/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34380965/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c34041102/content.html
 http://www.sasac.gov.cn/n2588025/n2643314/c33954662/content.html
+http://www.sasac.gov.cn/n2588025/n2643314/c36337682/content.html
+  国务院国资委党委传达学习中央经济工作会议精神
 http://www.sasac.gov.cn/n2588025/n2643314/c36420191/content.html
   程福波到中核集团调研
 http://www.sasac.gov.cn/n2588025/n2643314/c36347545/content.html
   国务院国资委领导出席2026年中央企业规划发展工作培训班
-http://www.sasac.gov.cn/n2588025/n2643314/c36391416/content.html
-  坚持以习近平党建思想为根本遵循持之以恒推进国资央企全面从严治...
 http://zhuanti.spacechina.com/n4789388/index.html
 http://zhuanti.spacechina.com/n4785046/index.html
 http://zhuanti.spacechina.com/n4772281/index.html

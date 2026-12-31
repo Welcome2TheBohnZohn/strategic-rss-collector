@@ -26,18 +26,18 @@ https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html
   2025年全国文化及相关产业增加值占GDP比重为4.75%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html
   2026年12月中旬流通领域重要生产资料市场价格变动情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html
-  2026年1—11月份社会消费品零售总额增长1.0%
 https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html
   国家统计局关于2025年国内生产总值最终核实的公告
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
   2026年11月份规模以上工业增加值增长4.6%
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html
-  2026年1—11月份全国固定资产投资基本情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html
-  2026年1—11月份全国房地产市场基本情况
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html
+  2025年全国体育产业总规模与增加值数据公告
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html
+  2025年全国专利密集型产业增加值数据公告
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html
   11月份经济运行总体平稳 向新向优态势明显
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html
+  2026年12月中国采购经理指数运行情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html
   国家统计局关于2026年棉花产量的公告
 
@@ -71,6 +71,12 @@ https://www.stats.gov.cn/zt_18555/
   专题
 https://www.stats.gov.cn/sj/zxfb/
   数据发布
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html
+  2025年全国专利密集型产业增加值数据公告
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html
+  2025年全国体育产业总规模与增加值数据公告
+https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html
+  2026年12月中国采购经理指数运行情况
 https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html
   协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升
 https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html
@@ -95,12 +101,6 @@ https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html
   11月份经济运行总体平稳 向新向优态势明显
 https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html
   2026年11月份规模以上工业增加值增长4.6%
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html
-  2026年1—11月份全国固定资产投资基本情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html
-  2026年1—11月份全国房地产市场基本情况
-https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html
-  2026年1—11月份社会消费品零售总额增长1.0%
 http://www.gov.cn/
   中央人民政府门户网站
 http://www.fmprc.gov.cn/

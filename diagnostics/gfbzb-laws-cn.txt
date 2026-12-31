@@ -32,8 +32,6 @@ https://www.gfbzb.gov.cn/zbbm/zcfg/byfg/202512/20251216/2293443179.html
   兵役登记工作规定
 https://www.gfbzb.gov.cn/zbbm/zcfg/byfg/202304/20230413/2275695537.html
   征兵工作条例
-https://www.gfbzb.gov.cn/wb/common/index?trnd=79172262201353687004155931737368
-  index
 https://www.gfbzb.gov.cn/zbbm/zcfg/byfg/tjbz.shtml
   《应征公民体格检查标准》摘要
 https://www.gfbzb.gov.cn/ajax/qctoftj.action
@@ -54,6 +52,8 @@ https://www.gfbzb.gov.cn/ssts/querybyid.action?item=ZCFG_DFFG&artid=2293446166
   江苏省征兵工作条例
 https://www.gfbzb.gov.cn/ssts/querybyid.action?item=ZCFG_DFFG&artid=2293442906
   河南省征兵工作条例
+https://www.gfbzb.gov.cn/wb/common/index?trnd=57283842785036401222885609996085
+  index
 https://www.gfbzb.gov.cn/wb/yzbm/show?st=1
   show
 https://www.gfbzb.gov.cn/wb/yzbm/show?st=2
@@ -88,7 +88,7 @@ https://www.gfbzb.gov.cn/wb/yzyc/wdst/
 === ALL DISCOVERED LINKS ===
 
 https://www.gfbzb.gov.cn/
-https://www.gfbzb.gov.cn/wb/common/index?trnd=79172262201353687004155931737368
+https://www.gfbzb.gov.cn/wb/common/index?trnd=57283842785036401222885609996085
   登录
 https://account.chsi.com.cn/account/preregister.action?from=zbbm-login
   注册

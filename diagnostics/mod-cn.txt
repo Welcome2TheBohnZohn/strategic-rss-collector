@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 241
+All links discovered: 242
 
 === MATCHED CANDIDATES ===
 
@@ -18,6 +18,8 @@ http://www.mod.gov.cn/gfbw/jswj/16508055.html
   中国军队积极开展国际军事交流与合作，为维护和平稳定贡献智慧力量
 http://www.mod.gov.cn/gfbw/wzll/16507619.html
   回望2026·奋斗强军这一年|我军"智慧联勤"建设跑出加速度
+http://www.mod.gov.cn/gfbw/wzll/16508706.html
+  回望2026,人民军队全面加强练兵备战,努力答好“胜战之问”
 http://www.mod.gov.cn/gfbw/qwfb/16508183.html
   中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/qwfb/16507378.html
@@ -34,6 +36,10 @@ http://www.mod.gov.cn/gfbw/jsxd/16508061.html
   我第16批赴南苏丹维和工兵分队启动当地主补给线修复任务
 http://www.mod.gov.cn/gfbw/fgwx/16508217.html
   同心共筑精神长城——专家解读《新时代全民国防教育大纲》
+http://www.mod.gov.cn/gfbw/qwfb/16508798.html
+  2026年12月国防部例行记者会将于今日下午3时举行
+http://www.mod.gov.cn/gfbw/gfdy/16508733.html
+  如何跑好国防动员“最后一公里”？4名专武干部这样作答
 http://www.mod.gov.cn/gfbw/gfjy_index/16508220.html
   第八十三集团军某旅“冰雕连”面向驻地学校开展国防教育
 http://www.mod.gov.cn/gfbw/gffw/16505736.html
@@ -44,10 +50,6 @@ http://www.mod.gov.cn/gfbw/jswj/16508527.html
   上海合作组织高级军官研讨班代表坦诚交流、凝聚共识
 http://www.mod.gov.cn/gfbw/xwfyr/16502159.html
   空军33型60余件装备体系化参加第十六届中国航展
-http://www.mod.gov.cn/gfbw/gffw/16505735.html
-  全国“最美拥军人物”3位藏族老阿妈的44年拥军路
-http://www.mod.gov.cn/gfbw/jmsd/16508536.html
-  在其位、谋其政、尽其责，在职责范围内主动担重担难
 http://www.mod.gov.cn/gfbw/tp_214132/16508071.html
   联勤保障部队汽车运输某团重装备运输营奋斗强军影像
 http://www.mod.gov.cn/gfbw/xwfyr/16502165.html
@@ -56,10 +58,6 @@ http://www.mod.gov.cn/gfbw/gfjy_index/16508242.html
   全民国防热潮涌动——2026年国防教育工作回眸
 http://www.mod.gov.cn/gfbw/sy/rt/16506163.html
   习近平继续出席二十国集团领导人第二十一次峰会
-http://www.mod.gov.cn/gfbw/qwfb/16507547.html
-  中共中央政治局常务委员会召开会议 习近平主持
-http://www.mod.gov.cn/gfbw/wzll/16508540.html
-  奔涌的铁流——来自南部战区陆军某旅的观察报告
 http://www.mod.gov.cn/gfbw/spbb_214126/16495168.html
   赴山河 从头越——追随统帅回望长征之路丨接力
 http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
@@ -74,8 +72,16 @@ http://www.mod.gov.cn/gfbw/jswj/16508301.html
   中国海军“吉祥方舟”号医院船结束访问肯尼亚
 http://www.mod.gov.cn/gfbw/wzll/16508538.html
   全军多支部队主官在年终军事训练考核中站排头
+http://www.mod.gov.cn/gfbw/gffw/16508743.html
+  从三晋大地看我国退役军人服务保障工作新图景
+http://www.mod.gov.cn/gfbw/jmsd/16508736.html
+  “布头”之喻，映照着一名共产党人的初心本色
+http://www.mod.gov.cn/gfbw/gfdy/16508735.html
+  2026年解放军和武警部队助力乡村振兴回眸
 http://www.mod.gov.cn/gfbw/gfdy/16507952.html
   郑州联勤保障中心结对帮扶陕西省华阴市竹峪村
+http://www.mod.gov.cn/gfbw/qwfb/16508793.html
+  习近平致信祝贺中国国际电视台开播10周年
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
   中国海军“吉祥方舟”号医院船访问纳米比亚
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
@@ -86,30 +92,24 @@ http://www.mod.gov.cn/gfbw/sy/tt_214026/16508672.html
   新年戏曲晚会在京举行 习近平等出席观看
 http://www.mod.gov.cn/gfbw/qwfb/16508673.html
   国家主席习近平将发表二〇二七年新年贺词
-http://www.mod.gov.cn/gfbw/qwfb/16506049.html
-  2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/wzll/16508740.html
+  陆军某旅从难从严组织海上多课目飞行训练
 http://www.mod.gov.cn/gfbw/jsxd/16505386.html
   我第25批赴黎巴嫩维和部队第一梯队出征
 http://www.mod.gov.cn/gfbw/jsxd/16504883.html
   中柬“金龙-2026”联合演习落下帷幕
-http://www.mod.gov.cn/gfbw/gfdy/16507283.html
-  美丽中国行丨守护雨林秘境 绘就共生图景
-http://www.mod.gov.cn/gfbw/wzll/16508522.html
-  全军军事训练先进单位、先进个人光荣榜
-http://www.mod.gov.cn/gfbw/gfdy/16505974.html
-  安徽省南陵县加强零散烈士纪念设施保护
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16508593.html
   新疆军区某综合训练基地组织驾驶训练
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
   习近平出席美国总统特朗普举行的晚宴
-http://www.mod.gov.cn/gfbw/qwfb/16507920.html
-  习近平对全国老干部工作作出重要指示
 http://www.mod.gov.cn/gfbw/xwfyr/16502172.html
   有关域外国家应停止插手介入南海问题
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
 http://www.mod.gov.cn/gfbw/tp_214132/16508074.html
   聚焦演训场丨数智赋能，托举战鹰高飞
+http://www.mod.gov.cn/gfbw/sy/jt_214028/16506842.html
+  北部战区海军某大队开展多科目训练
 
 === ALL DISCOVERED LINKS ===
 
@@ -309,18 +309,20 @@ http://www.mod.gov.cn/gfbw/sy/rt/16506163.html
   习近平继续出席二十国集团领导人第二十一次峰会
 http://www.mod.gov.cn/gfbw/sy/rt/16506267.html
   习近平出席美国总统特朗普举行的晚宴
+http://www.mod.gov.cn/gfbw/qwfb/16508776.html
+  中俄两国元首互致新年贺电
+http://www.mod.gov.cn/gfbw/qwfb/16508793.html
+  习近平致信祝贺中国国际电视台开播10周年
+http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16508796.html
+  全文
 http://www.mod.gov.cn/gfbw/qwfb/16508673.html
   国家主席习近平将发表二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16508183.html
   中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话
-http://www.mod.gov.cn/gfbw/qwfb/16507920.html
-  习近平对全国老干部工作作出重要指示
-http://www.mod.gov.cn/gfbw/qwfb/16507547.html
-  中共中央政治局常务委员会召开会议 习近平主持
 http://www.mod.gov.cn/gfbw/qwfb/16507755.html
   董军会见沙特国防大臣
-http://www.mod.gov.cn/gfbw/qwfb/16506049.html
-  2026年12月中旬国防部例行新闻发布
+http://www.mod.gov.cn/gfbw/qwfb/16508798.html
+  2026年12月国防部例行记者会将于今日下午3时举行
 http://www.mod.gov.cn/gfbw/qwfb/16508574.html
   中央军委表彰全军军事训练先进单位和先进个人
 http://www.mod.gov.cn/gfbw/qwfb/16508436.html
@@ -339,12 +341,12 @@ http://www.mod.gov.cn/gfbw/jswj/16508055.html
   中国军队积极开展国际军事交流与合作，为维护和平稳定贡献智慧力量
 http://www.mod.gov.cn/gfbw/wzll/16507619.html
   回望2026·奋斗强军这一年|我军"智慧联勤"建设跑出加速度
+http://www.mod.gov.cn/gfbw/wzll/16508740.html
+  陆军某旅从难从严组织海上多课目飞行训练
+http://www.mod.gov.cn/gfbw/wzll/16508706.html
+  回望2026,人民军队全面加强练兵备战,努力答好“胜战之问”
 http://www.mod.gov.cn/gfbw/wzll/16508538.html
   全军多支部队主官在年终军事训练考核中站排头
-http://www.mod.gov.cn/gfbw/wzll/16508540.html
-  奔涌的铁流——来自南部战区陆军某旅的观察报告
-http://www.mod.gov.cn/gfbw/wzll/16508522.html
-  全军军事训练先进单位、先进个人光荣榜
 http://www.mod.gov.cn/gfbw/jsxd/16504062.html
   中柬“金龙-2026”联演海空方向实兵综合演练顺利完成
 http://www.mod.gov.cn/gfbw/jsxd/16508061.html
@@ -384,12 +386,12 @@ http://cbs.81.cn/
 https://weibo.com/u/5611549371
 http://www.mod.gov.cn/gfbw/gffw/16507856.html
   回眸二〇二六年征兵工作：走在阳光铺就的大路上
+http://www.mod.gov.cn/gfbw/gffw/16508743.html
+  从三晋大地看我国退役军人服务保障工作新图景
 http://www.mod.gov.cn/gfbw/gffw/16508046.html
   回望2026·温暖相伴这一年丨跨越2600公里的关爱接力
 http://www.mod.gov.cn/gfbw/gffw/16505736.html
   七省（市）签署退役军人服务保障区域协调联动框架协议
-http://www.mod.gov.cn/gfbw/gffw/16505735.html
-  全国“最美拥军人物”3位藏族老阿妈的44年拥军路
 http://www.mod.gov.cn/gfbw/fgwx/16482045.html
   中华人民共和国国防动员法
 http://www.mod.gov.cn/gfbw/fgwx/16508658.html
@@ -402,20 +404,20 @@ http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
 http://www.mod.gov.cn/gfbw/jmsd/16507113.html
   “十个指头弹钢琴”
-http://www.mod.gov.cn/gfbw/jmsd/16508536.html
-  在其位、谋其政、尽其责，在职责范围内主动担重担难
-http://www.mod.gov.cn/gfbw/jmsd/16508524.html
-  强军论坛丨建强数据链 练强指挥员
-http://www.mod.gov.cn/gfbw/jmsd/16508205.html
-  强军论坛丨常校心中“生物钟”
+http://www.mod.gov.cn/gfbw/jmsd/16508737.html
+  淬火攻坚向强军
+http://www.mod.gov.cn/gfbw/jmsd/16508736.html
+  “布头”之喻，映照着一名共产党人的初心本色
+http://www.mod.gov.cn/gfbw/jmsd/16508695.html
+  刻好战位上的“膛线”
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
+http://www.mod.gov.cn/gfbw/gfdy/16508735.html
+  2026年解放军和武警部队助力乡村振兴回眸
+http://www.mod.gov.cn/gfbw/gfdy/16508733.html
+  如何跑好国防动员“最后一公里”？4名专武干部这样作答
 http://www.mod.gov.cn/gfbw/gfdy/16507952.html
   郑州联勤保障中心结对帮扶陕西省华阴市竹峪村
-http://www.mod.gov.cn/gfbw/gfdy/16507283.html
-  美丽中国行丨守护雨林秘境 绘就共生图景
-http://www.mod.gov.cn/gfbw/gfdy/16505974.html
-  安徽省南陵县加强零散烈士纪念设施保护
 http://www.mod.gov.cn/gfbw/gfjy_index/16508220.html
   第八十三集团军某旅“冰雕连”面向驻地学校开展国防教育
 http://www.mod.gov.cn/gfbw/gfjy_index/16508242.html
@@ -516,7 +518,7 @@ http://www.mod.gov.cn/template/tenant207/t179/img/brief.jpg
 http://www.plapic.com.cn/jfjhb/wqhg/_attachment/2026/12/23/16507514_6d19ed7828dcad0e0a0215ce07bc523f.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/gfb.jpg
 http://www.81.cn/rmjz_203219/jsjz/_attachment/2026/10/19/16494642_a9749e5bc31967671696854c0dfbaee6.jpg
-http://www.81.cn/rmjz_203219/zgmb/_attachment/2026/11/18/16500365_9ef9b680885bfc30f1e8c91371f23c35.jpg
+http://www.81.cn/rmjz_203219/zgmb/_attachment/2026/12/30/16508508_1a966881c66dedcd006e08c6390a6414.jpg
 http://www.81.cn/rmjz_203219/gfjy_203685/_attachment/2026/12/10/16505034_bf1807d73482bc9a0ff0fcb16be143f9.png
 http://www.mod.gov.cn/template/tenant207/t179/img/jfjcc.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/jfjbcbs.png
