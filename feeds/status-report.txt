@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2026-12-31 20:06:01 UTC
+Generated: 2027-01-01 07:13:54 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -27,7 +27,7 @@ FAILED = Source could not be retrieved
   Start URL: http://www.81.cn/?big=jian
   Resolved URL: http://www.81.cn/?big=jian
   HTTP: 200
-  Links discovered: 535
+  Links discovered: 531
   Candidate links/items: 50
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -71,7 +71,7 @@ FAILED = Source could not be retrieved
   Start URL: https://www.mod.gov.cn/gfbw/fgwx/bps/index.html
   Resolved URL: http://www.mod.gov.cn/gfbw/fgwx/bps/index.html
   HTTP: 200
-  Links discovered: 184
+  Links discovered: 185
   Candidate links/items: 28
   Attempted items/articles: 12
   Items/articles with text: 12
@@ -87,7 +87,7 @@ FAILED = Source could not be retrieved
   Start URL: https://www.mod.gov.cn/gfbw/fgwx/flfg/index.html
   Resolved URL: http://www.mod.gov.cn/gfbw/fgwx/flfg/index.html
   HTTP: 200
-  Links discovered: 177
+  Links discovered: 178
   Candidate links/items: 31
   Attempted items/articles: 12
   Items/articles with text: 12
