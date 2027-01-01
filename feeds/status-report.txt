@@ -1,5 +1,5 @@
 Strategic RSS Collector Status
-Generated: 2027-01-01 07:13:54 UTC
+Generated: 2027-01-01 20:08:42 UTC
 
 Status meanings:
 OK = Feed contains one or more items
@@ -311,12 +311,12 @@ Call log:
   Start URL: https://www.gfbzb.gov.cn/news/index.action?item=ZCFG_DFFG
   Resolved URL: https://www.gfbzb.gov.cn/news/index.action?item=ZCFG_DFFG
   HTTP: 200
-  Links discovered: 67
-  Candidate links/items: 37
-  Attempted items/articles: 12
-  Items/articles with text: 12
-  Items/articles with dates: 12
-  RSS feed items: 12
+  Links discovered: 60
+  Candidate links/items: 29
+  Attempted items/articles: 29
+  Items/articles with text: 7
+  Items/articles with dates: 1
+  RSS feed items: 7
   SSL verification: ON
   Request timeout: 12s
   Max retries: 1
