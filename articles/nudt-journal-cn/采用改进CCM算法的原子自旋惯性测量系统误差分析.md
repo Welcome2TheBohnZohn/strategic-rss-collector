@@ -136,7 +136,7 @@ Affiliation:
 摘要
 HTML全文
 图(5)表(10)
-参考文献
+参考文献(19)
 相似文献
 出版信息
 访问统计
@@ -1948,6 +1948,49 @@ The nonlinear test results of the module 2 verification experiment
 Tab.
 10
 Results of module 2 validation experiment
+[1]
+李必军, 郭圆, 周剑, 等. 智能驾驶高精地图发展与展望[J]. 武汉大学学报(信息科学版), 2024, 49(4): 491-505.
+Li Bijun, Guo Yuan, Zhou Jian, et al. Development and prospects of high definition map for intelligent vehicle[J]. Geomatics and Information Science of Wuhan University, 2024, 49(4): 491-505. (in Chinese)
+[2]
+李欣怡, 李秀飞, 全伟. 基于F-P腔的激光频率稳定传递方法[J]. 北京航空航天大学学报, 2019, 45(4): 841-846.
+Li Xinyi, Li Xiufei, Quan Wei. Laser frequency stabilization transmission method based on an F-P cavity[J]. Journal of Beijing University of Aeronautics and Astronautics, 2019, 45(4): 841-846. (in Chinese)
+[3]
+Xue Liyue, Dong Haobin, Luo Wang, et al. Design of the self-oscillating loop of the optically pumped cesium magnetometer[J]. Journal of Physics: Conference Series, 2021, 1754: 012156.
+[4]
+Fang Xiujie, Ma Danyue, Zhao Tian, et al. Accurate and fast measurement of alkali-metal and noble-gas atoms spin polarizability based on frequency response in SERF co-magnetometer[J]. Measurement, 2023, 222: 113562.
+[5]
+Zhang C, Yuan H, Tang Z, et al. Inertial rotation measurement with atomic spins: from angular momentum conservation to quantum phase theory[J]. Applied Physics Reviews, 2016, 3: 041305.
+[6]
+Butler K, Feng Guanchao, Djurić P M. On causal discovery with convergent cross mapping[J]. IEEE Transactions on Signal Processing, 2023, 71: 2595-2607.
+[7]
+邢力, 全伟, 宋天骁, 等. SERF原子自旋惯性测量检测误差分析及抑制[J]. 北京航空航天大学学报, 2023, 49(9): 2345-2350.
+Xing Li, Quan Wei, Song Tianxiao, et al. Error analysis and suppression of probe system for SERF atomic spin co-magnetometer[J]. Journal of Beijing University of Aeronautics and Astronautics, 2023, 49(9): 2345-2350. (in Chinese)
+[8]
+Liu Ye, Fan Wenfeng, Fu Yang, et al. Suppression of low-frequency magnetic drift based on magnetic field sensitivity in K-Rb-
+21
+Ne atomic spin comagnetometer[J]. IEEE Transactions on Instrumentation and Measurement, 2022, 71: 1501708.
+[9]
+Pearl J. Causality: models, reasoning, and inference[M]. 2nd ed. New York: Cambridge University Press, 2009.
+[10]
+Granger C W J. Investigating causal relations by econometric models and cross-spectral methods[J]. Econometrica, 1969, 37(3): 424-438.
+[11]
+Sugihara G, May R, Ye Hao, et al. Detecting causality in complex ecosystems[J]. Science, 2012, 338: 496-500.
+[12]
+Yuan Tao, Qin S J. Root cause diagnosis of plant-wide oscillations using Granger causality[C]//8th IFAC Symposium on Advanced Control of Chemical Processes, 2012: 160-165.
+[13]
+Fan Haidong, Meng Yuwei, Wang Dou, et al. Detecting time-delayed causations in coal mill based on convergent cross mapping[C]//2020 35th Youth Academic Annual Conference of Chinese Association of Automation (YAC), 2020: 347-352.
+[14]
+Zhang Dongbo, Zhang Qian, Bao Junxiao, et al. Research on the Granger causality of pressures in the liquid oxygen kerosene rocket engine start-up process[C]//Advances in guidance, navigation and control (ICGNC 2022), 2023: 2434-2441.
+[15]
+Li Hongyang, Liu Xiaojie, Li Xin, et al. Causality analysis and prediction of blast furnace state based on convergence cross mapping[J]. Ironmaking & Steelmaking, 2022, 49(9): 875-886.
+[16]
+Quan Wei, Shen Kesheng, Zhai Yueyang, et al. Precision measurements of optically thick alkali metal number density within a hybrid alkali metal cell[J]. Applied Optics, 2018, 57(20): 5714-5719.
+[17]
+Wan Shuangai, Fang Jiancheng, Chen Yao. Drift error analysis of atomic spin gyroscope[J]. Applied Mechanics and Materials, 2012, 241/242/243/244: 488-493.
+[18]
+Huang Jiong, Fan Wenfeng, Wang Zhuo, et al. Analysis and suppression of the misalignment error for the pumping laser in the atomic comagnetometer[J]. Optics Express, 2022, 30(4): 6374-6387.
+[19]
+Rand D, Young L-S. Dynamical systems and turbulence[M]. Berlin: Springer, 1981: 366-381.
 PDF下载
 XML下载
 导出引用
@@ -2092,7 +2135,7 @@ Rand D, Young L-S. Dynamical systems and turbulence[M]. Berlin: Springer, 1981: 
 扫码关注
 官方微信
 您是今天第
-1065
+4526
 位访客
 总访问量：
 379701840

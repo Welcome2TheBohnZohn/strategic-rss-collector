@@ -6,7 +6,7 @@ Include regex: /gfbw/fgwx/flfg/
 Include text regex: 
 
 Candidate links: 31
-All links discovered: 178
+All links discovered: 177
 
 === MATCHED CANDIDATES ===
 
@@ -307,6 +307,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16508913.html
   全国政协举行新年茶话会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/tt_214026/16508891.html
   全文
+http://www.mod.gov.cn/gfbw/qwfb/16509254.html
+  习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16509114.html
   习近平向瑞士新任联邦主席卡西斯致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16508959.html
@@ -323,10 +325,6 @@ http://www.mod.gov.cn/gfbw/qwfb/16508793.html
   习近平致信祝贺中国国际电视台开播10周年
 http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16508796.html
   全文
-http://www.mod.gov.cn/gfbw/qwfb/16508835.html
-  《求是》杂志发表习近平总书记重要文章
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508874.html
-  《深入学习贯彻党的二十届五中全会精神》
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/spbb_214126/16495225.html

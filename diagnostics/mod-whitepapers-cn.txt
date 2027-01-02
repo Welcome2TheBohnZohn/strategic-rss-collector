@@ -6,7 +6,7 @@ Include regex: /gfbw/fgwx/bps/
 Include text regex: 
 
 Candidate links: 28
-All links discovered: 185
+All links discovered: 184
 
 === MATCHED CANDIDATES ===
 
@@ -297,6 +297,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16508913.html
   全国政协举行新年茶话会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/tt_214026/16508891.html
   全文
+http://www.mod.gov.cn/gfbw/qwfb/16509254.html
+  习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16509114.html
   习近平向瑞士新任联邦主席卡西斯致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16508959.html
@@ -313,10 +315,6 @@ http://www.mod.gov.cn/gfbw/qwfb/16508793.html
   习近平致信祝贺中国国际电视台开播10周年
 http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16508796.html
   全文
-http://www.mod.gov.cn/gfbw/qwfb/16508835.html
-  《求是》杂志发表习近平总书记重要文章
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508874.html
-  《深入学习贯彻党的二十届五中全会精神》
 http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/spbb_214126/16495225.html
@@ -325,14 +323,14 @@ http://www.mod.gov.cn/gfbw/spbb_214126/16495168.html
   赴山河 从头越——追随统帅回望长征之路丨接力
 http://www.mod.gov.cn/gfbw/spbb_214126/16495158.html
   赴山河 从头越——追随统帅回望长征之路丨本色
+http://www.mod.gov.cn/gfbw/tp_214132/16509251.html
+  陆军某团组织实弹射击训练
+http://www.mod.gov.cn/gfbw/tp_214132/16509248.html
+  海军某大队开展扫雷训练
 http://www.mod.gov.cn/gfbw/tp_214132/16508104.html
   陆军某团开展实弹射击训练
 http://www.mod.gov.cn/gfbw/tp_214132/16508071.html
   联勤保障部队汽车运输某团重装备运输营奋斗强军影像
-http://www.mod.gov.cn/gfbw/tp_214132/16508074.html
-  聚焦演训场丨数智赋能，托举战鹰高飞
-http://www.mod.gov.cn/gfbw/tp_214132/16507986.html
-  海军航空大学某团开展实弹地靶训练
 http://www.81.cn/zt/2026nzt/zmxsdgmjr_252984/index.html
   最美新时代革命军人
 http://www.81.cn/zt/2026nzt/lyyxfcl/index.html
@@ -375,10 +373,10 @@ http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/11/23/16501549_ff7557bd1
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495225_03ad201e897eb6bc107fd826c071a411.jpg
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495168_e53f9f1e19c0a2534a048cf37bba1f22.png
 http://www.mod.gov.cn/gfbw/spbb_214126/_attachment/2026/10/21/16495158_b6d0e92c6023d975bfe0b6c75949eb96.png
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2027/01/02/16509251_675123769f1a0a6473d1c7ba45097340.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2027/01/02/16509248_dd05c8358983ad1fcb57fcc71782bdbb.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508104_36564f94bf02337be840763966656219.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508071_10d9009cab86e492ea2899a7dfa52e47.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508074_6bb430c3ddcecbadecb0fdfe8ba55861.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/26/16507986_a4e97f0e207d4572c93a19e3eb4e9a42.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479152_e288fd2a49976c3aa3a1cb924e979e1f.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479153_4879da2b5c1eb6346b673dd88c16f8c6.jpg

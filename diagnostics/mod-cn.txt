@@ -6,7 +6,7 @@ Include regex: /gfbw/|/xwfyr/|/wzll/
 Include text regex: 
 
 Candidate links: 50
-All links discovered: 247
+All links discovered: 245
 
 === MATCHED CANDIDATES ===
 
@@ -16,6 +16,8 @@ http://www.mod.gov.cn/gfbw/sy/rt/16507927.html
   中共中央政治局召开民主生活会 中共中央总书记习近平主持会议并发表重要讲话
 http://www.mod.gov.cn/gfbw/jmsd/16509076.html
   解放军报社论：奋力实现建军一百年奋斗目标 开创国防和军队现代化新局面
+http://www.mod.gov.cn/gfbw/qwfb/16509257.html
+  习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电
 http://www.mod.gov.cn/gfbw/jswj/16508055.html
   中国军队积极开展国际军事交流与合作，为维护和平稳定贡献智慧力量
 http://www.mod.gov.cn/gfbw/wzll/16507619.html
@@ -76,8 +78,8 @@ http://www.mod.gov.cn/gfbw/gfdy/16508735.html
   2026年解放军和武警部队助力乡村振兴回眸
 http://www.mod.gov.cn/gfbw/gfdy/16507952.html
   郑州联勤保障中心结对帮扶陕西省华阴市竹峪村
-http://www.mod.gov.cn/gfbw/qwfb/16508793.html
-  习近平致信祝贺中国国际电视台开播10周年
+http://www.mod.gov.cn/gfbw/qwfb/16509219.html
+  全军官兵认真学习习主席二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16508911.html
   2026年12月国防部例行记者会文字实录
 http://www.mod.gov.cn/gfbw/jswj/16503600.html
@@ -86,8 +88,6 @@ http://www.mod.gov.cn/gfbw/spbb_214126/16501549.html
   还我净土——中国处理日本遗弃化学武器纪实
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508874.html
-  《深入学习贯彻党的二十届五中全会精神》
 http://www.mod.gov.cn/gfbw/wzll/16508740.html
   陆军某旅从难从严组织海上多课目飞行训练
 http://www.mod.gov.cn/gfbw/jsxd/16505386.html
@@ -100,16 +100,16 @@ http://www.mod.gov.cn/gfbw/sy/rt/16508956.html
   国家主席习近平发表二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16509114.html
   习近平向瑞士新任联邦主席卡西斯致贺电
-http://www.mod.gov.cn/gfbw/qwfb/16508835.html
-  《求是》杂志发表习近平总书记重要文章
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16508593.html
   新疆军区某综合训练基地组织驾驶训练
 http://www.mod.gov.cn/gfbw/fgwx/16500190.html
   《习近平法治思想干部读本》出版发行
 http://www.mod.gov.cn/gfbw/tp_214132/16508074.html
   聚焦演训场丨数智赋能，托举战鹰高飞
-http://www.mod.gov.cn/gfbw/sy/jt_214028/16506842.html
-  北部战区海军某大队开展多科目训练
+http://www.mod.gov.cn/gfbw/xwfyr/lxjzhzt/2026lxjzh/2026n12y/index.html
+  2026年12月例行记者会专题
+http://www.mod.gov.cn/gfbw/fgwx/16508658.html
+  中华人民共和国反间谍法实施条例
 
 === ALL DISCOVERED LINKS ===
 
@@ -287,6 +287,8 @@ http://www.mod.gov.cn/gfbw/zt/index.html
   专题
 http://www.81.cn/xue-xi/102942.htm
   学习
+http://www.mod.gov.cn/gfbw/sy/jt_214028/16509236.html
+  海军某支队开展海上训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16508593.html
   新疆军区某综合训练基地组织驾驶训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16508110.html
@@ -295,8 +297,6 @@ http://www.mod.gov.cn/gfbw/sy/jt_214028/16507094.html
   海军某支队组织海上训练
 http://www.mod.gov.cn/gfbw/sy/jt_214028/16506964.html
   海军某支队组织海上训练
-http://www.mod.gov.cn/gfbw/sy/jt_214028/16506842.html
-  北部战区海军某大队开展多科目训练
 http://www.mod.gov.cn/gfbw/sy/tt_214026/16508951.html
   国家主席习近平发表二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/sy/rt/16508956.html
@@ -313,6 +313,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16508913.html
   全国政协举行新年茶话会 习近平发表重要讲话
 http://www.mod.gov.cn/gfbw/sy/tt_214026/16508891.html
   全文
+http://www.mod.gov.cn/gfbw/qwfb/16509257.html
+  习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16509114.html
   习近平向瑞士新任联邦主席卡西斯致贺电
 http://www.mod.gov.cn/gfbw/qwfb/16508959.html
@@ -325,14 +327,8 @@ http://www.mod.gov.cn/gfbw/qwfb/16508967.html
   95、
 http://www.mod.gov.cn/gfbw/qwfb/16508968.html
   96号
-http://www.mod.gov.cn/gfbw/qwfb/16508793.html
-  习近平致信祝贺中国国际电视台开播10周年
-http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16508796.html
-  全文
-http://www.mod.gov.cn/gfbw/qwfb/16508835.html
-  《求是》杂志发表习近平总书记重要文章
-http://www.mod.gov.cn/gfbw/sy/tt_214026/16508874.html
-  《深入学习贯彻党的二十届五中全会精神》
+http://www.mod.gov.cn/gfbw/qwfb/16509219.html
+  全军官兵认真学习习主席二〇二七年新年贺词
 http://www.mod.gov.cn/gfbw/qwfb/16508911.html
   2026年12月国防部例行记者会文字实录
 http://www.mod.gov.cn/gfbw/qwfb/16509085.html
@@ -414,12 +410,12 @@ http://www.mod.gov.cn/gfbw/jmsd/index.html
   军媒视点
 http://www.mod.gov.cn/gfbw/jmsd/16507113.html
   “十个指头弹钢琴”
+http://www.mod.gov.cn/gfbw/jmsd/16509210.html
+  解放军报评论员：走好新的长征路
 http://www.mod.gov.cn/gfbw/jmsd/16509076.html
   解放军报社论：奋力实现建军一百年奋斗目标 开创国防和军队现代化新局面
 http://www.mod.gov.cn/gfbw/jmsd/16509074.html
   解放军报评论员：积聚向上的力量 成就荣光和梦想
-http://www.mod.gov.cn/gfbw/jmsd/16508737.html
-  淬火攻坚向强军
 http://www.mod.gov.cn/gfbw/gfdy/16503751.html
   河南省西峡县人武部帮扶栗坪村发展特色产业
 http://www.mod.gov.cn/gfbw/gfdy/16508735.html
@@ -460,16 +456,16 @@ http://www.mod.gov.cn/gfbw/tp_214132/jsjs/index.html
   军事纪实
 http://www.mod.gov.cn/gfbw/tp_214132/tsjs/index.html
   图说军史
+http://www.mod.gov.cn/gfbw/tp_214132/16509251.html
+  陆军某团组织实弹射击训练
+http://www.mod.gov.cn/gfbw/tp_214132/16509248.html
+  海军某大队开展扫雷训练
 http://www.mod.gov.cn/gfbw/tp_214132/16508104.html
   陆军某团开展实弹射击训练
 http://www.mod.gov.cn/gfbw/tp_214132/16508071.html
   联勤保障部队汽车运输某团重装备运输营奋斗强军影像
 http://www.mod.gov.cn/gfbw/tp_214132/16508074.html
   聚焦演训场丨数智赋能，托举战鹰高飞
-http://www.mod.gov.cn/gfbw/tp_214132/16507986.html
-  海军航空大学某团开展实弹地靶训练
-http://www.mod.gov.cn/gfbw/tp_214132/16507858.html
-  陆军某旅开展实弹射击考核
 http://www.gfbzb.gov.cn/
   全国征兵网
 http://www.xinhuanet.com/
@@ -509,11 +505,11 @@ http://www.mod.gov.cn/ysym_243892/Ibbgdtsy/index.html
 http://www.mod.gov.cn/template/tenant207/t179/img/env-header-xs-2027.jpg
 http://www.mod.gov.cn/template/tenant207/t179/img/logo.png
 http://www.mod.gov.cn/template/tenant207/t179/img/logo-i.png
+http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2027/01/02/16509236_9892344514d5bbe4185abf9bf9d24aa3.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/30/16508593_9bfa630cf4efe3e0d8974b0f50af1fa2.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/27/16508110_7734916876632b257014cadf31f437bb.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/21/16507094_46abd89892bff6f0853a7d25853bd848.jpg
 http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/20/16506964_26d0c3e8b70b831b497cd4246394a7a4.jpg
-http://www.mod.gov.cn/gfbw/sy/jt_214028/_attachment/2026/12/19/16506842_965571ff38424463324113a4a1fa9cae.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/31/16508956_b474e8421a0f3bcee24271146c0dea01.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/31/16508927_4ebcc0832ec48a27eb7a5803268f8c43.jpg
 http://www.mod.gov.cn/gfbw/sy/rt/_attachment/2026/12/25/16507927_8d47309d0159259f44e814c7529cb04c.jpg
@@ -539,11 +535,11 @@ http://www.mod.gov.cn/gfbw/jmsd/_attachment/2026/12/21/16507113_eb2a294f45938a0d
 http://www.mod.gov.cn/gfbw/gfdy/_attachment/2026/12/04/16503751_01f683e02e9326c4788b6b44bb443bd4.jpg
 http://www.mod.gov.cn/gfbw/gfjy_index/_attachment/2026/12/28/16508220_58ae82bf2c5ba1bee5e8a41afe8a8847.jpg
 http://www.mod.gov.cn/gfbw/zt/_attachment/2026/08/20/16479151_1572281a51f5ab63ef863d55fdea15e0.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2027/01/02/16509251_675123769f1a0a6473d1c7ba45097340.jpg
+http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2027/01/02/16509248_dd05c8358983ad1fcb57fcc71782bdbb.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508104_36564f94bf02337be840763966656219.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508071_10d9009cab86e492ea2899a7dfa52e47.jpg
 http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/27/16508074_6bb430c3ddcecbadecb0fdfe8ba55861.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/26/16507986_a4e97f0e207d4572c93a19e3eb4e9a42.jpg
-http://www.mod.gov.cn/gfbw/tp_214132/_attachment/2026/12/25/16507858_0b2e0b226f6fb5f5beb0dfa57755a107.png
 http://www.81.cn/page/report.htm
 http://www.mod.gov.cn/template/tenant207/t179/js/javascript.js?v=20224291
 http://www.mod.gov.cn/material/js/jquery.s2t.js?v=2022
